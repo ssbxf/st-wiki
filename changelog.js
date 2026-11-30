@@ -256,5 +256,10 @@ const CHANGELOG = [
   "date": "2026-11-20",
   "note": "例行更新：NAR 扫描补 9 篇（Binary-SPA、STAT3D、STAN、CellMap、CROST 2.0 等）",
   "items": []
+ },
+ {
+  "date": "2026-11-30",
+  "note": "例行更新：补 4 篇 NC 方法（3D 重建网络模型、Celcomen、空间染色质可及性推断、邻域偏好方法评测）",
+  "items": []
  }
 ];
