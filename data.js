@@ -2095,7 +2095,7 @@ const DATA = [
   "name": "SpaMode",
   "first": "Xubin Zheng",
   "corr": "Linlin Cheng",
-  "cat": "空间多组学整合",
+  "cat": "多组学解耦",
   "subcat": "多模态混合专家/解耦表征",
   "innov": "用多模态混合专家框架，把不同组学的信息解耦后分别建模，再融合成统一的空间多组学表征。",
   "sig": "不限定组学组合，换数据也能直接用，适合跨模态的空间多组学分析。",
@@ -2107,8 +2107,7 @@ const DATA = [
   "added": "2026-11-07",
   "new": true,
   "extra": [
-   "多组学",
-   "多组学·水平整合"
+   "多组学·垂直整合"
   ],
   "fig": "figs/advs.75478.jpg"
  },
@@ -2495,7 +2494,7 @@ const DATA = [
   "name": "Celcomen",
   "first": "",
   "corr": "",
-  "cat": "生态位与邻域分析",
+  "cat": "多组学解耦",
   "subcat": "空间因果解耦",
   "innov": "在空间层面做因果解耦，分离细胞自身的状态扰动与组织层面的影响。",
   "sig": "",
@@ -2505,7 +2504,9 @@ const DATA = [
   "note": "",
   "added": "2026-11-30",
   "new": true,
-  "extra": []
+  "extra": [
+   "多组学·垂直整合"
+  ]
  },
  {
   "id": 540,
@@ -4022,7 +4023,7 @@ const DATA = [
   "name": "CellUntangler",
   "first": "Chen S",
   "corr": "",
-  "cat": "去噪与插补",
+  "cat": "多组学解耦",
   "subcat": "讨论班记录",
   "innov": "面向单细胞与空转数据的解耦表征与去噪模型。",
   "sig": "",
@@ -4033,7 +4034,9 @@ const DATA = [
   "abs": "Single-cell RNA sequencing has provided new insights into both intracellular and intercellular processes. However, multiple processes, such as cell-type programs, differentiation, and the cell cycle, often occur simultaneously within one cell. Existing methods typically target a single process and impose restrictive assumptions, risking the loss of valuable biological information. We introduce CellUntangler, a deep generative model that embeds cells into a latent space composed of multiple subspaces, each tailored with an appropriate geometry to capture a distinct signal. Applied to datasets of cycling-only and mixed cycling/non-cycling cells, CellUntangler disentangles the cell cycle from other processes such as cell type. The framework generalizes to disentangle additional signals, including spatial, tissue dissociation, interferon response, and cell-type identity. By providing flexibl…",
   "added": "2026-11-06",
   "new": true,
-  "extra": [],
+  "extra": [
+   "多组学·垂直整合"
+  ],
   "fig": "figs/j.xgen.2025.101073.jpg"
  },
  {
@@ -4766,7 +4769,7 @@ const DATA = [
   "name": "DECIPHER",
   "first": "",
   "corr": "",
-  "cat": "基础模型与深度学习表征",
+  "cat": "多组学解耦",
   "subcat": "解耦的细胞嵌入",
   "innov": "在大规模异质空转数据上学解耦的细胞嵌入，分开表示技术噪声与生物学信号。",
   "sig": "",
@@ -4776,7 +4779,9 @@ const DATA = [
   "note": "",
   "added": "2026-11-08",
   "new": true,
-  "extra": [],
+  "extra": [
+   "多组学·垂直整合"
+  ],
   "fig": "figs/s41467-025-63140-8.jpg"
  },
  {
@@ -5551,7 +5556,7 @@ const DATA = [
   "name": "SIMVI",
   "first": "",
   "corr": "",
-  "cat": "基础模型与深度学习表征",
+  "cat": "多组学解耦",
   "subcat": "解耦内在与空间诱导的细胞状态",
   "innov": "把细胞的状态拆成“自身固有的”和“被空间环境诱导出来的”两部分分别建模。",
   "sig": "",
@@ -5561,7 +5566,9 @@ const DATA = [
   "note": "",
   "added": "2026-11-08",
   "new": true,
-  "extra": [],
+  "extra": [
+   "多组学·垂直整合"
+  ],
   "fig": "figs/s41467-025-58089-7.jpg"
  },
  {
@@ -6345,7 +6352,7 @@ const DATA = [
   "name": "Causal disentanglement for single-cell representations and…",
   "first": "Gao Y",
   "corr": "",
-  "cat": "空间轨迹与动力学",
+  "cat": "多组学解耦",
   "subcat": "讨论班记录",
   "innov": "用因果解耦学习得到更可解释的单细胞表征。",
   "sig": "",
@@ -6356,7 +6363,9 @@ const DATA = [
   "abs": "Conducting disentanglement learning on single-cell omics data offers a promising alternative to traditional black-box representation learning by separating the semantic concepts embedded in a biological process. We present CausCell, which incorporates the factual information about causal relationships among disentangled concepts within a diffusion model to generate more reliable disentangled cellular representations, with the aim of increasing the explainability, generalizability and controllability of single-cell data, including spatial-temporal omics data, relative to those of the existing black-box representation learning models. Two quantitative evaluation scenarios, i.e., disentanglement and reconstruction, are presented to conduct the first comprehensive single-cell disentanglement learning benchmark, which demonstrates that CausCell outperforms the state-of-the-art methods in both…",
   "added": "2026-11-06",
   "new": true,
-  "extra": [],
+  "extra": [
+   "多组学·垂直整合"
+  ],
   "fig": "figs/s41467-025-62008-1.jpg"
  },
  {
@@ -8078,7 +8087,7 @@ const DATA = [
   "tool": "scPrisma",
   "first": "Jonathan Karin",
   "corr": "Mor Nitzan",
-  "cat": "空间域识别、聚类与空间表征",
+  "cat": "多组学解耦",
   "subcat": "拓扑信号分离/空间分区",
   "innov": "用拓扑先验的谱模板匹配解耦或增强周期性与线性信号（如空间分带）。",
   "sig": "为空间分区等拓扑信号提供通用的前处理步骤。",
@@ -8088,7 +8097,9 @@ const DATA = [
   "note": "在线首发 2023-02",
   "added": "2026-11-06",
   "name": "scPrisma",
-  "extra": [],
+  "extra": [
+   "多组学·垂直整合"
+  ],
   "fig": "figs/s41587-023-01663-5.jpg",
   "abs": "Single-cell RNA sequencing has been instrumental in uncovering cellular spatiotemporal context. This task is challenging as cells simultaneously encode multiple, potentially cross-interfering, biological signals. Here we propose scPrisma, a spectral computational method that uses topological priors to decouple, enhance and filter different classes of biological processes in single-cell data, such as periodic and linear signals. We apply scPrisma to the analysis of the cell cycle in HeLa cells, circadian rhythm and spatial zonation in liver lobules, diurnal cycle in Chlamydomonas and circadian rhythm in the suprachiasmatic nucleus in the brain. scPrisma can be used to distinguish mixed cellular populations by specific characteristics such as cell type and uncover regulatory networks and cell-cell interactions specific to predefined biological signals, such as the circadian rhythm. We show…"
  },
