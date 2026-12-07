@@ -1599,6 +1599,26 @@ const DATA = [
   "abs": "Spatial transcriptomics lacks standardized metrics for evaluating imaging-based in situ hybridization technologies across sites. In this study, we generated the Spatial Touchstone (ST) dataset from six tissue types across several global sites with centralized sectioning, analyzed on both Xenium and CosMx platforms. These platforms were selected for their widespread use and distinct chemistries. We assessed reproducibility, sensitivity, dynamic ranges, signal-to-noise ratio, false discovery rates, cell type annotation and congruence with single-cell profiling. This study offers ST standardized operating procedures (STSOPs) and an open-source software, SpatialQM, enabling evaluation of samples across all technical metrics and direct imputation of cell annotations. The generated imaging-based spatial transcriptomics data repository comprises 254 spatial profiles, incorporating both public a…"
  },
  {
+  "id": 566,
+  "date": "2026-06",
+  "journal": "Nature Methods",
+  "tool": "Spatio-DARLIN",
+  "name": "Spatio-DARLIN",
+  "first": "",
+  "corr": "",
+  "cat": "空间轨迹与动力学",
+  "subcat": "原位谱系追踪",
+  "innov": "在小鼠组织里做稳健高效的原位谱系追踪，把克隆关系落到单细胞分辨率上。",
+  "sig": "谱系信息与空间位置一起读，能直接看克隆如何铺展开来。",
+  "link": "https://doi.org/10.1038/s41592-026-03151-5",
+  "vol": "Nat Methods 2026",
+  "cite": 3,
+  "note": "",
+  "added": "2026-12-07",
+  "new": true,
+  "extra": []
+ },
+ {
   "id": 548,
   "date": "2026-06",
   "journal": "Genome Biology",
