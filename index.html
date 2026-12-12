@@ -116,7 +116,9 @@
   .side-item.on::before{content:"";position:absolute;left:0;top:7px;bottom:7px;width:2px;background:var(--accent)}
   .side-item em{font-style:normal;font-size:10.5px;color:var(--muted);flex-shrink:0;min-width:20px;text-align:right}
   .side-item .dot{width:6px;height:6px;border-radius:50%;flex-shrink:0}
-  .side-item .bar{position:absolute;left:9px;right:9px;bottom:2px;height:1px;background:var(--line-2)}
+  .side-item.sub{padding-left:26px;font-size:12.5px;opacity:.86}
+.side-item.sub span{font-size:12.5px}
+.side-item .bar{position:absolute;left:9px;right:9px;bottom:2px;height:1px;background:var(--line-2)}
   .side-item .bar i{display:block;height:100%;background:#cdbda4}
   .side-item.on .bar i{background:var(--accent)}
   .seeq{display:grid;grid-template-columns:repeat(auto-fit,minmax(56px,1fr));gap:5px;padding:0 4px}
@@ -446,8 +448,10 @@ const JSTYLE = {
 const jstyle = j => JSTYLE[j] || ['#2f5d8a','#eaf0f6'];
 
 const journals = [...new Set(DATA.map(d=>d.journal))];
+const DIR_ORDER = ['表征学习与空间域','细胞组成解析','预处理与质控','切片整合与三维','多组学整合','微环境与通讯','空间差异与轨迹','数据资源与实验设计','应用与其他模态','综述'];
+const dirs = DIR_ORDER.filter(x=>DATA.some(d=>d.dir===x));
 const cats = [...new Set(DATA.flatMap(d=>[d.cat, ...(d.extra||[])]))];
-const hasCat = (d,c) => d.cat===c || (d.extra||[]).includes(c);
+const hasCat = (d,c) => d.dir===c || d.cat===c || (d.extra||[]).includes(c);
 let curJ='all', curC='all', curQ='', curSort='date', curT='all', curS='all', curD='all';
 
 const TODAY = new Date();
@@ -478,7 +482,7 @@ function countUp(el, target, dur=900){
 }
 countUp(document.getElementById('s-total'), DATA.length);
 countUp(document.getElementById('s-journal'), journals.length, 700);
-countUp(document.getElementById('s-cat'), cats.length, 700);
+countUp(document.getElementById('s-cat'), dirs.length, 700);
 
 function counts(key, val){
   return DATA.filter(d=>d[key]===val).length;
@@ -497,13 +501,18 @@ document.getElementById('dates').innerHTML =
   `<div class="side-item on" data-d="all"><span>全部时间</span><em>${DATA.length}</em></div>` +
   months.map(m=>`<div class="side-item" data-d="${m}"><span>${m}</span><em>${DATA.filter(d=>String(d.date).slice(0,7)===m).length}</em></div>`).join('');
 
-const maxCat = Math.max(...cats.map(c=>catCount(c)),1);
+const maxCat = Math.max(...dirs.map(c=>catCount(c)),1);
 document.getElementById('cats').innerHTML =
   `<div class="side-item on" data-c="all"><span>全部方向</span><em>${DATA.length}</em></div>` +
-  cats.map(c=>{
-    const n=catCount(c), w=Math.max(6,Math.round(n/maxCat*100));
-    return `<div class="side-item" data-c="${c}"><span>${c}</span><em>${n}</em><i class="bar"><i style="width:${w}%"></i></i></div>`;
-  }).join('');
+  dirs.map(dir=>{
+    const n=catCount(dir), w=Math.max(6,Math.round(n/maxCat*100));
+    const subs=[...new Set(DATA.filter(d=>d.dir===dir).map(d=>d.cat))];
+    const head=`<div class="side-item" data-c="${dir}"><span>${dir}</span><em>${n}</em><i class="bar"><i style="width:${w}%"></i></i></div>`;
+    if(subs.length<2) return head;
+    const kids=subs.map(sub=>`<div class="side-item sub" data-c="${sub}"><span>${sub}</span><em>${DATA.filter(d=>d.cat===sub).length}</em></div>`).join('');
+    return head+kids;
+  }).join('') +
+  `<div class="side-item" data-c="微环境创新"><span>交叉 · 微环境创新</span><em>${DATA.filter(d=>(d.extra||[]).includes('微环境创新')).length}</em></div>`;
 
 document.getElementById('times').innerHTML = `<div class="seeq"><div class="side-item on" data-t="all"><span>全部</span><em>${DATA.length}</em></div>` +
   ['latest','day','week','month'].map(k=>{
@@ -570,6 +579,7 @@ function apply(){
       <h3>${d.name}</h3>
       <p>${d.innov}</p>
       <div class="tags">
+        ${d.dir && d.dir!==d.cat ? `<span class="tag">${d.dir}</span>`:''}
         <span class="tag">${d.cat}</span>
         ${d.subcat && d.subcat!==d.cat ? `<span class="tag">${d.subcat}</span>`:''}
         ${(d.extra||[]).map(x=>`<span class="tag">${x}</span>`).join('')}

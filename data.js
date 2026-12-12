@@ -17,6 +17,7 @@ const DATA = [
   "note": "",
   "added": "2026-12-12",
   "new": true,
+  "dir": "数据资源与实验设计",
   "extra": []
  },
  {
@@ -37,6 +38,7 @@ const DATA = [
   "note": "",
   "added": "2026-12-12",
   "new": true,
+  "dir": "细胞组成解析",
   "extra": []
  },
  {
@@ -57,6 +59,7 @@ const DATA = [
   "note": "",
   "added": "2026-12-12",
   "new": true,
+  "dir": "表征学习与空间域",
   "extra": []
  },
  {
@@ -77,6 +80,7 @@ const DATA = [
   "note": "",
   "added": "2026-12-04",
   "new": true,
+  "dir": "空间差异与轨迹",
   "extra": []
  },
  {
@@ -97,6 +101,7 @@ const DATA = [
   "note": "",
   "added": "2026-12-02",
   "new": true,
+  "dir": "微环境与通讯",
   "extra": []
  },
  {
@@ -117,6 +122,7 @@ const DATA = [
   "note": "",
   "added": "2026-12-02",
   "new": true,
+  "dir": "综述",
   "extra": []
  },
  {
@@ -137,6 +143,7 @@ const DATA = [
   "note": "",
   "added": "2026-12-01",
   "new": true,
+  "dir": "综述",
   "extra": []
  },
  {
@@ -157,6 +164,7 @@ const DATA = [
   "note": "",
   "added": "2026-12-01",
   "new": true,
+  "dir": "空间差异与轨迹",
   "extra": []
  },
  {
@@ -177,6 +185,7 @@ const DATA = [
   "note": "",
   "added": "2026-12-01",
   "new": true,
+  "dir": "预处理与质控",
   "extra": []
  },
  {
@@ -197,6 +206,7 @@ const DATA = [
   "note": "",
   "added": "2026-12-01",
   "new": true,
+  "dir": "应用与其他模态",
   "extra": []
  },
  {
@@ -217,6 +227,7 @@ const DATA = [
   "note": "",
   "added": "2026-12-01",
   "new": true,
+  "dir": "空间差异与轨迹",
   "extra": []
  },
  {
@@ -237,6 +248,7 @@ const DATA = [
   "note": "",
   "added": "2026-12-01",
   "new": true,
+  "dir": "微环境与通讯",
   "extra": []
  },
  {
@@ -257,6 +269,7 @@ const DATA = [
   "note": "",
   "added": "2026-12-01",
   "new": true,
+  "dir": "切片整合与三维",
   "extra": []
  },
  {
@@ -277,6 +290,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-20",
   "new": true,
+  "dir": "数据资源与实验设计",
   "extra": []
  },
  {
@@ -297,6 +311,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-19",
   "new": true,
+  "dir": "空间差异与轨迹",
   "extra": []
  },
  {
@@ -317,6 +332,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-19",
   "new": true,
+  "dir": "细胞组成解析",
   "extra": [],
   "abs": "Subcellular spatial transcriptomics can resolve tissue architecture at cellular scale, but sparse gene panels and limited detection sensitivity constrain downstream analysis. Existing enhancement methods often require tissue-matched single-cell RNA sequencing (scRNA-seq) references and dataset-specific retraining. Here we show that stPainter, a conditional generative model pretrained on a pan-cancer scRNA-seq atlas, can enhance spatial transcriptomics data without matched references or retraining. Using a latent diffusion architecture guided by Stochastic Differential Equations (SDE), stPainter reconstructs expanded expression profiles from sparse measurements and produces latent representations for clustering and cell-state analysis. When we apply stPainter upon 6 spatial transcriptomics datasets of different cancer types, we demonstrate that our model empowers downstream biological ana…"
  },
@@ -338,6 +354,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-15",
   "new": true,
+  "dir": "空间差异与轨迹",
   "extra": []
  },
  {
@@ -348,7 +365,7 @@ const DATA = [
   "name": "三维表观联合成像",
   "first": "Yubao Chen",
   "corr": "",
-  "cat": "空间多组学整合",
+  "cat": "垂直整合",
   "subcat": "三维表观/多标记",
   "innov": "在不破坏样本的前提下，对单细胞里多种表观修饰做三维原位成像。",
   "sig": "同一份样本可以反复看多种表观标记，减少样本消耗。",
@@ -358,8 +375,8 @@ const DATA = [
   "note": "",
   "added": "2026-11-09",
   "new": true,
+  "dir": "多组学整合",
   "extra": [
-   "多组学",
    "多组学·垂直整合"
   ],
   "fig": "figs/s41592-026-03253-0.jpg"
@@ -372,7 +389,7 @@ const DATA = [
   "name": "CORAL",
   "first": "Siyu He",
   "corr": "",
-  "cat": "空间多组学整合",
+  "cat": "水平整合",
   "subcat": "深度生成模型/多尺度整合",
   "innov": "用深度生成模型做多尺度、多模态的空间组学整合，在同一框架里处理不同分辨率和不同模态。",
   "sig": "把多尺度和多模态一起建模，适合复杂组织的整合分析。",
@@ -382,8 +399,8 @@ const DATA = [
   "note": "",
   "added": "2026-11-08",
   "new": true,
+  "dir": "多组学整合",
   "extra": [
-   "多组学",
    "多组学·水平整合"
   ],
   "fig": "figs/s41588-026-02821-6.jpg"
@@ -396,7 +413,7 @@ const DATA = [
   "name": "DIRAC",
   "first": "Chang Xu",
   "corr": "",
-  "cat": "空间多组学整合",
+  "cat": "水平整合",
   "subcat": "域自适应/整合与注释",
   "innov": "用域自适应学习的思路把空间多组学数据整合到一起，并在整合的同时完成细胞类型注释。",
   "sig": "把整合和注释放在同一个框架里做，减少两步结果对不上的问题。",
@@ -406,8 +423,8 @@ const DATA = [
   "note": "",
   "added": "2026-11-08",
   "new": true,
+  "dir": "多组学整合",
   "extra": [
-   "多组学",
    "多组学·水平整合"
   ],
   "fig": "figs/s41592-026-03282-9.jpg"
@@ -420,7 +437,7 @@ const DATA = [
   "name": "单细胞与空间多组学过度整合的解耦",
   "first": "",
   "corr": "",
-  "cat": "多组学解耦",
+  "cat": "解耦表征",
   "subcat": "解耦表征/模态共享与特异",
   "innov": "用迁移学习把过度整合的部分拆开，避免不同来源的细胞或位置被强行混到一起。",
   "sig": "",
@@ -430,9 +447,8 @@ const DATA = [
   "note": "",
   "added": "2026-12-07",
   "new": true,
-  "extra": [
-   "多组学·垂直整合"
-  ]
+  "dir": "多组学整合",
+  "extra": []
  },
  {
   "id": 567,
@@ -442,7 +458,7 @@ const DATA = [
   "name": "smiMAD",
   "first": "",
   "corr": "",
-  "cat": "多组学解耦",
+  "cat": "解耦表征",
   "subcat": "解耦表征/模态共享与特异",
   "innov": "用自适应多视图图学习整合配对的空间多组学，兼顾模态共享与模态特有的信息。",
   "sig": "",
@@ -452,9 +468,8 @@ const DATA = [
   "note": "",
   "added": "2026-12-07",
   "new": true,
-  "extra": [
-   "多组学·垂直整合"
-  ]
+  "dir": "多组学整合",
+  "extra": []
  },
  {
   "id": 563,
@@ -474,6 +489,7 @@ const DATA = [
   "note": "",
   "added": "2026-12-03",
   "new": true,
+  "dir": "数据资源与实验设计",
   "extra": []
  },
  {
@@ -494,6 +510,7 @@ const DATA = [
   "note": "",
   "added": "2026-12-03",
   "new": true,
+  "dir": "数据资源与实验设计",
   "extra": []
  },
  {
@@ -514,6 +531,7 @@ const DATA = [
   "note": "",
   "added": "2026-12-01",
   "new": true,
+  "dir": "预处理与质控",
   "extra": []
  },
  {
@@ -534,6 +552,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-20",
   "new": true,
+  "dir": "数据资源与实验设计",
   "extra": []
  },
  {
@@ -554,6 +573,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-19",
   "new": true,
+  "dir": "预处理与质控",
   "extra": []
  },
  {
@@ -574,6 +594,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-12",
   "new": true,
+  "dir": "数据资源与实验设计",
   "extra": []
  },
  {
@@ -595,6 +616,7 @@ const DATA = [
   "abs": "Mapping cell-type-specific spatial gene programs uncovers tissue architecture and microenvironment organization.",
   "added": "2026-11-08",
   "new": true,
+  "dir": "空间差异与轨迹",
   "extra": [],
   "fig": "figs/s41467-026-78447-3.jpg"
  },
@@ -616,6 +638,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-06",
   "new": true,
+  "dir": "预处理与质控",
   "extra": [],
   "abs": "Recent advances in spatial transcriptomics (ST) have achieved subcellular spatial resolution, yet existing platforms either capture sparse transcript counts per spot or measure only a limited number of genes, complicating the extraction of comprehensive single-cell information. Here we introduce CellART, a unified framework for extracting single-cell information across diverse high-resolution ST platforms. By leveraging multimodal data, including staining images, ST data and single-cell RNA sequencing references, CellART simultaneously performs cell segmentation and cell-type annotation through integration of deep learning and probabilistic modeling. CellART is efficient, generalizable and robust, and its outputs are compatible with widely used community tools, facilitating a variety of downstream analyses."
  },
@@ -637,6 +660,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-06",
   "new": true,
+  "dir": "表征学习与空间域",
   "extra": [],
   "abs": "Single-cell resolution spatial transcriptomics provides a great opportunity to explore the complex cellular contents in different tissues. Here we introduce SpatialZoomer, a spectral graph-based method that applies a set of low-pass filters to efficiently extract spatial molecular features from spatial transcriptomics data at multiple resolutions or scales, including the single cell scale, the niche scale with dozens of closely interacting cells and the domain scale with spatially organized cell contents. The corresponding critical scales can be automatically identified by partitioning a cross-scale similarity map. Results show that SpatialZoomer can identify disease-progression signals at specific scales in Alzheimer's disease and spatial context-dependent cell subtypes in tumour microenvironment. The extracted multi-scale features also uncovered spatially heterogeneous niches in cancer…"
  },
@@ -658,6 +682,7 @@ const DATA = [
   "note": "配套 Nextflow 流程",
   "added": "2026-11-06",
   "new": true,
+  "dir": "预处理与质控",
   "extra": [],
   "abs": "Cell segmentation is a critical yet under-standardized step in spatial transcriptomics, directly affecting cell identity assignment, spatial organization and downstream biological interpretation. Despite rapid advances in spatial transcriptomics technologies, systematic evaluations of segmentation methods across platforms and biological contexts remain limited. Here we benchmark 11 image-based, transcriptomics-based and multimodal segmentation methods across 15 datasets generated by 5 spatial transcriptomics technologies, spanning 12 human and mouse tissue types. We introduce biologically informed evaluation metrics that quantify segmentation quality, transcript recovery, cell composition, morphology, expression purity and spatial organization. Benchmarking reveals substantial variation in performance across datasets, technologies and evaluation criteria, highlighting trade-offs among se…"
  },
@@ -679,6 +704,7 @@ const DATA = [
   "note": "",
   "added": "2026-12-12",
   "new": true,
+  "dir": "预处理与质控",
   "extra": []
  },
  {
@@ -689,7 +715,7 @@ const DATA = [
   "name": "SpaMOAL",
   "first": "",
   "corr": "",
-  "cat": "多组学解耦",
+  "cat": "解耦表征",
   "subcat": "解耦表征/模态共享与特异",
   "innov": "从空间多组学数据里识别空间域，并对不同模态做对齐与解耦。",
   "sig": "",
@@ -699,9 +725,8 @@ const DATA = [
   "note": "",
   "added": "2026-12-07",
   "new": true,
-  "extra": [
-   "多组学·垂直整合"
-  ]
+  "dir": "多组学整合",
+  "extra": []
  },
  {
   "id": 571,
@@ -711,7 +736,7 @@ const DATA = [
   "name": "DiST",
   "first": "",
   "corr": "",
-  "cat": "多组学解耦",
+  "cat": "解耦表征",
   "subcat": "解耦表征/模态共享与特异",
   "innov": "用自监督张量分解把结构成分从混杂信号里分离出来，适合异质性强的空转数据。",
   "sig": "",
@@ -721,9 +746,8 @@ const DATA = [
   "note": "",
   "added": "2026-12-07",
   "new": true,
-  "extra": [
-   "多组学·垂直整合"
-  ]
+  "dir": "多组学整合",
+  "extra": []
  },
  {
   "id": 565,
@@ -743,6 +767,7 @@ const DATA = [
   "note": "",
   "added": "2026-12-04",
   "new": true,
+  "dir": "预处理与质控",
   "extra": [],
   "abs": "Technologies for estimating RNA expression at high throughput, in intact tissue slices and with high spatial resolution (spatial transcriptomics) shed new light on how cells communicate and tissues function. A fundamental step in analyzing data generated by subcellular resolution spatial transcriptomics technologies is quantification, namely, segmenting the plane into regions, each approximating a cell, and then collating the molecules inside each region to estimate the cellular expression profile. Despite many advances in this area, a persistent problem is that of the incorrect assignment of molecules to cells, which limits many current applications to the level of a priori-defined cell subsets and complicates the discovery of novel cell states. Here we develop resolVI, a model that operates downstream of any segmentation algorithm to generate a probabilistic representation, correcting …"
  },
@@ -764,6 +789,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-20",
   "new": true,
+  "dir": "细胞组成解析",
   "extra": []
  },
  {
@@ -784,6 +810,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-19",
   "new": true,
+  "dir": "应用与其他模态",
   "extra": []
  },
  {
@@ -804,6 +831,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-19",
   "new": true,
+  "dir": "预处理与质控",
   "extra": [],
   "abs": "Copy number alterations (CNAs), gains or losses of genomic regions, contribute to malignant progression and tumor heterogeneity. Advances in spatial transcriptomics have expanded opportunities to study clonal structure in situ, but direct spatial genomic profiling remains difficult in practice, motivating the increasing use of computational methods to infer CNAs from spatial transcriptomics data. However, their performance across diverse spatial transcriptomics settings remains unclear. Here, we present a benchmark of nine CNA inference methods across 69 spatial transcriptomics tissue sections from six cancer types and four spatial transcriptomics platforms. By evaluating these methods across four key tasks, we show that no single method consistently outperforms all others, with performance depending on the analytical goal and data characteristics. We therefore provide task-specific and …"
  },
@@ -825,6 +853,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-19",
   "new": true,
+  "dir": "预处理与质控",
   "extra": [],
   "abs": "Imaging-based spatial transcriptomics provides single-cell resolution, but remains limited to targeted gene panels, leaving much of the transcriptome and cellular-state variation unobserved. Existing approaches infer unmeasured genes primarily through transcriptional alignment between spatial and reference datasets, which effectively recover broad cell identities, but may not fully capture context-dependent variation within cell types. Here we show that local microenvironmental organization is associated with transcriptional variation beyond cell identity and provides complementary constraints for transcriptome reconstruction. Based on this observation, we present Emerge, a microenvironment-aware framework that integrates transcriptional identity with the local microenvironment to reconstruct transcriptome-scale expression. Across MERFISH and Xenium datasets spanning neural and tumor eco…"
  },
@@ -836,7 +865,7 @@ const DATA = [
   "name": "RamanOmics",
   "first": "",
   "corr": "",
-  "cat": "空间多组学整合",
+  "cat": "垂直整合",
   "subcat": "拉曼振动-分子联合",
   "innov": "把拉曼光谱的振动信息与分子组学结合，刻画衰老组织里的空间结构。",
   "sig": "",
@@ -846,8 +875,8 @@ const DATA = [
   "note": "",
   "added": "2026-11-14",
   "new": true,
+  "dir": "多组学整合",
   "extra": [
-   "多组学",
    "多组学·垂直整合"
   ]
  },
@@ -869,6 +898,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-14",
   "new": true,
+  "dir": "空间差异与轨迹",
   "extra": []
  },
  {
@@ -889,6 +919,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-12",
   "new": true,
+  "dir": "微环境与通讯",
   "extra": []
  },
  {
@@ -899,7 +930,7 @@ const DATA = [
   "name": "空间染色质联合测序",
   "first": "Peng Wang",
   "corr": "",
-  "cat": "空间多组学整合",
+  "cat": "垂直整合",
   "subcat": "染色质构象+可及性",
   "innov": "在同一张组织切片上同时测染色质构象和可及性，把表观层面的空间结构也测出来。",
   "sig": "让空间表观遗传分析能同时看到三维构象与开放程度两个维度。",
@@ -909,8 +940,8 @@ const DATA = [
   "note": "",
   "added": "2026-11-09",
   "new": true,
+  "dir": "多组学整合",
   "extra": [
-   "多组学",
    "多组学·垂直整合"
   ],
   "fig": "figs/s41592-026-03217-4.jpg"
@@ -923,7 +954,7 @@ const DATA = [
   "name": "PRISM",
   "first": "Yajie Meng",
   "corr": "",
-  "cat": "空间多组学整合",
+  "cat": "垂直整合",
   "subcat": "三视图图自编码器/多模态融合",
   "innov": "用三视图的图自编码器把四种模态拼在一起，刻画复杂组织的空间域与异质性。",
   "sig": "在模态多、结构复杂的数据上，靠多视图建模提升空间域识别和异质性的刻画。",
@@ -933,8 +964,8 @@ const DATA = [
   "note": "",
   "added": "2026-11-08",
   "new": true,
+  "dir": "多组学整合",
   "extra": [
-   "多组学",
    "多组学·垂直整合"
   ]
  },
@@ -959,6 +990,7 @@ const DATA = [
   "extra": [
    "微环境创新"
   ],
+  "dir": "细胞组成解析",
   "abs": "Imaging-based spatial transcriptomics provides single-cell resolution, but remains limited to targeted gene panels, leaving much of the transcriptome and cellular-state variation unobserved. Existing approaches infer unmeasured genes primarily through transcriptional alignment between spatial and reference datasets, which effectively recover broad cell identities, but may not fully capture context-dependent variation within cell types. Here we show that local microenvironmental organization is associated with transcriptional variation beyond cell identity and provides complementary constraints for transcriptome reconstruction. Based on this observation, we present Emerge, a microenvironment-aware framework that integrates transcriptional identity with the local microenvironment to reconstruct transcriptome-scale expression. Across MERFISH and Xenium datasets spanning neural and tumor eco…"
  },
  {
@@ -979,6 +1011,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-06",
   "new": true,
+  "dir": "表征学习与空间域",
   "extra": [],
   "abs": "Dimensionality reduction and clustering are instrumental to single-cell and spatial genomics data analysis. Here we show that existing methods tend to fit oversampled classes and miss more unique signals and patterns, such as rare cell types and states. We find that the problem in such cases is not primarily data scarcity per se, but the model equating abundance with importance. Addressing this, we present \"Distributionally Robust and latent Group-AwarE consensus Machine learning\" or DR-GEM, a self-supervised meta-algorithm that uses the reconstruction error to reorient the model attention to patterns it initially missed and applies balanced consensus learning to increase robustness and filter low-quality data. We apply DR-GEM to synthetic and real-world single-cell, spatial transcriptomics, and Perturb-seq datasets and demonstrate that it outperforms existing methods in obtaining reliab…"
  },
@@ -1000,6 +1033,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-06",
   "new": true,
+  "dir": "预处理与质控",
   "extra": [],
   "abs": "Copy number alterations (CNAs), gains or losses of genomic regions, contribute to malignant progression and tumor heterogeneity. Advances in spatial transcriptomics have expanded opportunities to study clonal structure in situ, but direct spatial genomic profiling remains difficult in practice, motivating the increasing use of computational methods to infer CNAs from spatial transcriptomics data. However, their performance across diverse spatial transcriptomics settings remains unclear. Here, we present a benchmark of nine CNA inference methods across 69 spatial transcriptomics tissue sections from six cancer types and four spatial transcriptomics platforms. By evaluating these methods across four key tasks, we show that no single method consistently outperforms all others, with performance depending on the analytical goal and data characteristics. We therefore provide task-specific and …"
  },
@@ -1010,7 +1044,7 @@ const DATA = [
   "tool": "SCIGMA",
   "first": "Seowon Chang",
   "corr": "Ying Ma",
-  "cat": "空间多组学整合",
+  "cat": "垂直整合",
   "subcat": "空间多组学整合＋不确定性量化",
   "innov": "引入不确定性感知的对比学习目标与多视图图神经网络，在保留模态特异信号的同时学习联合表征，并给出空间分辨的不确定性估计。",
   "sig": "支持最多 5 种模态、超过 100 万个空间位点，为整合结果提供可信度评估。",
@@ -1020,8 +1054,8 @@ const DATA = [
   "note": "",
   "added": "2026-11-06",
   "name": "SCIGMA",
+  "dir": "多组学整合",
   "extra": [
-   "多组学",
    "多组学·垂直整合"
   ],
   "abs": "Recent advances in spatial omics technologies have enabled simultaneous profiling of transcriptomic, proteomic, epigenomic, metabolomic and imaging data at high spatial resolution, offering unprecedented opportunities to dissect tissue complexity. However, integrating these diverse and large-scale spatial multimodal datasets remains a major computational challenge. We present SCIGMA, a scalable and generalizable deep learning framework for spatial multiomics integration. SCIGMA introduces an uncertainty-aware contrastive learning objective and multiview graph neural networks to preserve modality-specific signals while learning biologically meaningful joint representations. Unlike previous methods, SCIGMA provides spatially resolved uncertainty estimates, interpretably identifying regions of biological or technical heterogeneity. SCIGMA supports integration of up to five modalities, and i…"
@@ -1043,6 +1077,7 @@ const DATA = [
   "note": "短篇报道（Letter，3 页）",
   "added": "2026-11-06",
   "name": "SpatialVista",
+  "dir": "数据资源与实验设计",
   "extra": [],
   "fig": "figs/s41588-026-02696-7.jpg"
  },
@@ -1063,6 +1098,7 @@ const DATA = [
   "note": "尚无卷期页码",
   "added": "2026-11-06",
   "name": "ResolVI",
+  "dir": "预处理与质控",
   "extra": [],
   "abs": "Technologies for estimating RNA expression at high throughput, in intact tissue slices and with high spatial resolution (spatial transcriptomics) shed new light on how cells communicate and tissues function. A fundamental step in analyzing data generated by subcellular resolution spatial transcriptomics technologies is quantification, namely, segmenting the plane into regions, each approximating a cell, and then collating the molecules inside each region to estimate the cellular expression profile. Despite many advances in this area, a persistent problem is that of the incorrect assignment of molecules to cells, which limits many current applications to the level of a priori-defined cell subsets and complicates the discovery of novel cell states. Here we develop resolVI, a model that operates downstream of any segmentation algorithm to generate a probabilistic representation, correcting …"
  },
@@ -1083,6 +1119,7 @@ const DATA = [
   "note": "在线首发 2026-08",
   "added": "2026-11-06",
   "name": "SACCELERATOR",
+  "dir": "预处理与质控",
   "extra": [],
   "fig": "figs/s41592-026-03194-8.jpg",
   "abs": "Spatial omics technologies have revolutionized the study of tissue architecture and cellular heterogeneity by integrating molecular profiles with spatial localization. In spatially resolved transcriptomics, delineating higher-order anatomical structures is critical for understanding how cellular organization affects function. However, the reliability of current benchmarks of spatially aware clustering (SAC) methods is undermined by their narrow focus on Visium and brain tissue datasets and the incorrect interpretation of manual annotation as ground truth. Here we present SACCELERATOR, a community-driven, extensible framework that standardizes data formatting, method integration and metric evaluation, enabling rapid inclusion of new methods and datasets. Our analysis revealed substantial limitations in the generalizability and reproducibility of SAC methods and shows that anatomical label…"
@@ -1094,7 +1131,7 @@ const DATA = [
   "tool": "DBiTplus（成像引导解卷积流程）",
   "first": "Archibald Enninful",
   "corr": "Mina L Xu; Zongming Ma; Rong Fan",
-  "cat": "空间多组学整合",
+  "cat": "水平整合",
   "subcat": "图像-测序空间多组学整合",
   "innov": "在同一张组织切片上结合测序型空间转录组与多重蛋白成像，并开发“成像引导解卷积”计算流程以生成单细胞分辨率空间转录组图谱。",
   "sig": "提供统一的空间多组学（转录组＋蛋白）整合与解卷积方案。",
@@ -1104,8 +1141,8 @@ const DATA = [
   "note": "论文主体为实验技术，此处仅收录其计算流程部分；在线首发 2026-01",
   "added": "2026-11-06",
   "name": "DBiTplus",
+  "dir": "多组学整合",
   "extra": [
-   "多组学",
    "多组学·水平整合"
   ],
   "abs": "Spatially mapping the transcriptome and proteome in the same tissue section can profoundly advance our understanding of cellular heterogeneity and function. Here we present Deterministic Barcoding in Tissue sequencing plus (DBiTplus), an integrative multimodal spatial omics approach combining sequencing-based spatial transcriptomics and multiplexed protein imaging on the same section, enabling both single-cell-resolution cell typing and transcriptome-wide interrogation of biological pathways. DBiTplus utilizes spatial barcoding and RNase H-mediated cDNA retrieval, preserving tissue architecture for multiplexed protein imaging. We developed computational pipelines to integrate these modalities, allowing imaging-guided deconvolution to generate single-cell-resolved spatial transcriptome atlases. We demonstrate DBiTplus across diverse samples including frozen mouse embryos, and formalin-fix…"
@@ -1128,6 +1165,7 @@ const DATA = [
   "note": "",
   "added": "2026-12-01",
   "new": true,
+  "dir": "预处理与质控",
   "extra": []
  },
  {
@@ -1148,6 +1186,7 @@ const DATA = [
   "note": "",
   "added": "2026-12-01",
   "new": true,
+  "dir": "细胞组成解析",
   "extra": []
  },
  {
@@ -1168,6 +1207,7 @@ const DATA = [
   "note": "",
   "added": "2026-12-01",
   "new": true,
+  "dir": "细胞组成解析",
   "extra": []
  },
  {
@@ -1178,7 +1218,7 @@ const DATA = [
   "name": "DIME",
   "first": "Pengfei Sun",
   "corr": "",
-  "cat": "空间多组学整合",
+  "cat": "水平整合",
   "subcat": "对角线整合/未对齐连续切片",
   "innov": "把来自连续切片、空间上未对齐甚至没有共享模态的数据整合到一起，解决所谓对角线整合问题。",
   "sig": "相邻切片模态对不上时，它是少数能直接处理这种情形的框架。",
@@ -1188,8 +1228,8 @@ const DATA = [
   "note": "",
   "added": "2026-11-30",
   "new": true,
+  "dir": "多组学整合",
   "extra": [
-   "多组学",
    "多组学·水平整合"
   ]
  },
@@ -1211,6 +1251,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-20",
   "new": true,
+  "dir": "细胞组成解析",
   "extra": []
  },
  {
@@ -1231,6 +1272,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-19",
   "new": true,
+  "dir": "切片整合与三维",
   "extra": []
  },
  {
@@ -1251,6 +1293,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-19",
   "new": true,
+  "dir": "切片整合与三维",
   "extra": [],
   "abs": "Spatial transcriptomics technologies have provided invaluable insights by profiling gene expression alongside precise spatial information. However, they encounter high costs, data sparsity, and limited resolution, hindering their broader adoption and utility. Moreover, the lack of flexible simulators capable of generating high-fidelity simulated data has impeded the development of computational tools for spatial transcriptomic data analysis. To this end, we introduce STADiffuser, a versatile deep generative model that leverages diffusion modeling for accurate simulation of spatial transcriptomic data. STADiffuser employs a two-stage architecture: an autoencoder with a graph attention mechanism for learning spot embeddings, followed by a latent diffusion model integrated with a spatial denoising network for data generation. STADiffuser is a simulator designed for spatial transcriptomic da…"
  },
@@ -1262,7 +1305,7 @@ const DATA = [
   "name": "三维基因组与表达的空间联合测序",
   "first": "",
   "corr": "",
-  "cat": "空间多组学整合",
+  "cat": "垂直整合",
   "subcat": "三维基因组+转录组",
   "innov": "在同一组织切片上同时测三维基因组构象与基因表达，把染色质空间组织与表达对齐。",
   "sig": "",
@@ -1272,8 +1315,8 @@ const DATA = [
   "note": "",
   "added": "2026-11-12",
   "new": true,
+  "dir": "多组学整合",
   "extra": [
-   "多组学",
    "多组学·垂直整合"
   ]
  },
@@ -1295,6 +1338,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-09",
   "new": true,
+  "dir": "数据资源与实验设计",
   "extra": [],
   "fig": "figs/s41467-026-75649-7.jpg"
  },
@@ -1306,7 +1350,7 @@ const DATA = [
   "name": "IN-DEPTH",
   "first": "",
   "corr": "",
-  "cat": "空间多组学整合",
+  "cat": "垂直整合",
   "subcat": "同一张切片的多组学整合",
   "innov": "在同一张切片上做多组学整合，避免相邻切片带来的错位问题。",
   "sig": "",
@@ -1316,8 +1360,8 @@ const DATA = [
   "note": "",
   "added": "2026-11-08",
   "new": true,
+  "dir": "多组学整合",
   "extra": [
-   "多组学",
    "多组学·垂直整合"
   ],
   "fig": "figs/2159-8290.cd-25-0775.jpg"
@@ -1340,6 +1384,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-08",
   "new": true,
+  "dir": "细胞组成解析",
   "extra": [],
   "fig": "figs/s41467-026-76404-8.jpg"
  },
@@ -1361,6 +1406,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-08",
   "new": true,
+  "dir": "微环境与通讯",
   "extra": [],
   "fig": "figs/btag609.jpg"
  },
@@ -1382,6 +1428,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-06",
   "new": true,
+  "dir": "预处理与质控",
   "extra": [],
   "abs": "Subcellular spatial transcriptomics can resolve tissue architecture at cellular scale, but sparse gene panels and limited detection sensitivity constrain downstream analysis. Existing enhancement methods often require tissue-matched single-cell RNA sequencing (scRNA-seq) references and dataset-specific retraining. Here we show that stPainter, a conditional generative model pretrained on a pan-cancer scRNA-seq atlas, can enhance spatial transcriptomics data without matched references or retraining. Using a latent diffusion architecture guided by Stochastic Differential Equations (SDE), stPainter reconstructs expanded expression profiles from sparse measurements and produces latent representations for clustering and cell-state analysis. When we apply stPainter upon 6 spatial transcriptomics datasets of different cancer types, we demonstrate that our model empowers downstream biological ana…"
  },
@@ -1403,6 +1450,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-06",
   "new": true,
+  "dir": "数据资源与实验设计",
   "extra": [],
   "abs": "Spatial transcriptomics technologies have provided invaluable insights by profiling gene expression alongside precise spatial information. However, they encounter high costs, data sparsity, and limited resolution, hindering their broader adoption and utility. Moreover, the lack of flexible simulators capable of generating high-fidelity simulated data has impeded the development of computational tools for spatial transcriptomic data analysis. To this end, we introduce STADiffuser, a versatile deep generative model that leverages diffusion modeling for accurate simulation of spatial transcriptomic data. STADiffuser employs a two-stage architecture: an autoencoder with a graph attention mechanism for learning spot embeddings, followed by a latent diffusion model integrated with a spatial denoising network for data generation. STADiffuser is a simulator designed for spatial transcriptomic da…"
  },
@@ -1424,6 +1472,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-06",
   "new": true,
+  "dir": "细胞组成解析",
   "extra": [],
   "abs": "Whole-slide histopathological images (WSIs) constitute a fundamental approach in disease diagnosis and prognosis. Recently emerging spatial transcriptomics (ST) methods can reveal the spatial gene expression landscape behind the histopathological images, but with much higher cost. Here, therefore, we propose HESpotEx, a dual-stream multimodal deep learning framework to predict the spatial gene expression patterns solely from WSI images. Leveraging graph attention autoencoders, an image encoder and a graph convolution network decoder, HESpotEx is capable of predicting expressions of up to 5,457 genes across individual spatial sampling spots from WSIs. HESpotEx exhibits superior performance and better robustness on ST datasets from various cancer and noncancer samples as well as on a large-scale The Cancer Genome Atlas WSI dataset. Moreover, on our in-house WSI dataset, HESpotEx also under…"
  },
@@ -1445,6 +1494,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-06",
   "new": true,
+  "dir": "应用与其他模态",
   "extra": [],
   "abs": "Copy number variations (CNV) are key drivers of cancer progression, yet methods for predicting spatial CNVs directly from haematoxylin and eosin (H&E) images are currently lacking. We introduce HisToSpatialCNV, a multiscale deep-learning framework that integrates histopathological features from H&E-stained images to infer spatial CNV patterns. Combining interpretable feature extraction with graph neural networks and multihead self-attention, our approach captures both local and global tissue contexts. Applied to HER2+ breast cancer, skin cancer and brain cancer datasets, HisToSpatialCNV outperformed existing methods for spatial gene expression inference and showed strong concordance between predicted CNVs and gene expression. In addition, it enabled tumour subclone identification, phylogenetic reconstruction and detection of pathway alterations linked to tumour progression. HisToSpatialC…"
  },
@@ -1465,6 +1515,7 @@ const DATA = [
   "note": "工具名未在标题中体现；在线首发 2026-07",
   "added": "2026-11-06",
   "name": "分泌蛋白活性推断",
+  "dir": "微环境与通讯",
   "extra": [],
   "abs": "The human genome encodes ~1,900 secreted proteins, many of which mediate intercellular communication. Secreted proteins do not act cell-autonomously, limiting systematic approaches to characterize their functions. Here we introduce SecAct (Secreted Activity, https://secact.ccr.cancer.gov ), a computational framework that infers the signaling activities of 1,170 human secreted proteins from spatial, single-cell and bulk transcriptomic data. The inference model harnesses precomputed intercellular signaling signatures trained on 1,258 spatial transcriptomics samples spanning 37 cancer types. Transcriptomics data from antisecreted protein therapies validate SecAct's accuracy in predicting the repression of secreted protein activity following treatment. For spatial and single-cell transcriptomics data, SecAct provides interactive modules for analyzing secreted protein-mediated cell-cell commu…"
  },
@@ -1475,7 +1526,7 @@ const DATA = [
   "tool": "NicheTrans",
   "first": "Zhikang Wang",
   "corr": "Jiangning Song; Zhiyuan Yuan",
-  "cat": "空间多组学整合",
+  "cat": "水平整合",
   "subcat": "空间跨组学翻译",
   "innov": "空间感知的 Transformer 多模态框架，把易获取的单组学测量翻译为空间多组学，纳入细胞微环境与多模态信息。",
   "sig": "让空间多组学分析在仅有单组学数据时也可及。",
@@ -1485,8 +1536,8 @@ const DATA = [
   "note": "在线首发 2026-07",
   "added": "2026-11-06",
   "name": "NicheTrans",
+  "dir": "多组学整合",
   "extra": [
-   "多组学",
    "多组学·水平整合"
   ],
   "abs": "While spatial multiomics offers insights into complex biological systems, its widespread adoption is hindered by technical challenges, specialized requirements and limited accessibility. Here we present NicheTrans, a spatially aware cross-omics translation method and a flexible Transformer-based multimodal framework. Unlike existing single-cell translation methods, NicheTrans incorporates both cellular microenvironment information and multimodal data. We validated the advantage of NicheTrans across diverse biological cases. Through NicheTrans, we uncovered spatial multiomics domains that were not detectable through single-omics analysis alone. Model interpretation revealed key molecular relationships, including gene programs associated with dopamine metabolism and amyloid β-associated cell states. In addition, using translated protein markers as spatial landmarks, we quantified the spati…"
@@ -1498,7 +1549,7 @@ const DATA = [
   "tool": "SpaMTP",
   "first": "Andrew Causer",
   "corr": "Saskia Freytag; Quan Nguyen",
-  "cat": "空间多组学整合",
+  "cat": "垂直整合",
   "subcat": "空间代谢组＋转录组整合",
   "innov": "以 Seurat 为架构的端到端框架，提供代谢物注释、联合聚类、富集检验、空间对齐、多模态整合与可视化。",
   "sig": "填补空间代谢组与转录组联合分析的软件空白。",
@@ -1508,8 +1559,8 @@ const DATA = [
   "note": "在线首发 2026-07",
   "added": "2026-11-06",
   "name": "SpaMTP",
+  "dir": "多组学整合",
   "extra": [
-   "多组学",
    "多组学·垂直整合"
   ],
   "fig": "figs/s41592-026-03140-8.jpg",
@@ -1533,6 +1584,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-19",
   "new": true,
+  "dir": "细胞组成解析",
   "extra": [],
   "abs": "Spatial transcriptomics enables genome-wide measurement of gene expression in intact tissues, but typically captures mixtures of multiple cell types at each spatial location. Deconvolving these mixtures is essential for resolving cell-type-specific spatial organization and transcriptional programs. Existing approaches often rely on matched single-cell references or curated marker genes, which may be unavailable, incomplete, or difficult to integrate across platforms. We present RETROFIT, a Bayesian framework for reference-free deconvolution of spatial transcriptomics data that operates directly on sequencing measurements and incorporates external information only at a post hoc annotation stage when available. Across extensive simulations and multiple real datasets, RETROFIT demonstrates robust performance, outperforming existing reference-free methods and matching or exceeding reference-…"
  },
@@ -1554,6 +1606,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-15",
   "new": true,
+  "dir": "微环境与通讯",
   "extra": [],
   "abs": "The human genome encodes ~1,900 secreted proteins, many of which mediate intercellular communication. Secreted proteins do not act cell-autonomously, limiting systematic approaches to characterize their functions. Here we introduce SecAct (Secreted Activity, https://secact.ccr.cancer.gov ), a computational framework that infers the signaling activities of 1,170 human secreted proteins from spatial, single-cell and bulk transcriptomic data. The inference model harnesses precomputed intercellular signaling signatures trained on 1,258 spatial transcriptomics samples spanning 37 cancer types. Transcriptomics data from antisecreted protein therapies validate SecAct's accuracy in predicting the repression of secreted protein activity following treatment. For spatial and single-cell transcriptomics data, SecAct provides interactive modules for analyzing secreted protein-mediated cell-cell commu…"
  },
@@ -1575,6 +1628,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-12",
   "new": true,
+  "dir": "细胞组成解析",
   "extra": []
  },
  {
@@ -1595,6 +1649,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-11",
   "new": true,
+  "dir": "切片整合与三维",
   "extra": []
  },
  {
@@ -1605,7 +1660,7 @@ const DATA = [
   "name": "SpaMV",
   "first": "",
   "corr": "",
-  "cat": "空间多组学整合",
+  "cat": "水平整合",
   "subcat": "可解释降维与整合",
   "innov": "做可解释的空间多组学整合与降维，每个隐维度能对应到具体模态的贡献。",
   "sig": "",
@@ -1615,8 +1670,8 @@ const DATA = [
   "note": "",
   "added": "2026-11-11",
   "new": true,
+  "dir": "多组学整合",
   "extra": [
-   "多组学",
    "多组学·水平整合"
   ]
  },
@@ -1638,6 +1693,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-11",
   "new": true,
+  "dir": "应用与其他模态",
   "extra": []
  },
  {
@@ -1658,6 +1714,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-10",
   "new": true,
+  "dir": "综述",
   "extra": [],
   "fig": "figs/bbag417.jpg"
  },
@@ -1679,6 +1736,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-10",
   "new": true,
+  "dir": "综述",
   "extra": [],
   "fig": "figs/bbag387.jpg"
  },
@@ -1700,6 +1758,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-09",
   "new": true,
+  "dir": "空间差异与轨迹",
   "extra": [],
   "fig": "figs/s41592-026-03174-y.jpg"
  },
@@ -1721,6 +1780,7 @@ const DATA = [
   "note": "Bioconductor 包 retrofit",
   "added": "2026-11-06",
   "new": true,
+  "dir": "细胞组成解析",
   "extra": [],
   "abs": "Spatial transcriptomics enables genome-wide measurement of gene expression in intact tissues, but typically captures mixtures of multiple cell types at each spatial location. Deconvolving these mixtures is essential for resolving cell-type-specific spatial organization and transcriptional programs. Existing approaches often rely on matched single-cell references or curated marker genes, which may be unavailable, incomplete, or difficult to integrate across platforms. We present RETROFIT, a Bayesian framework for reference-free deconvolution of spatial transcriptomics data that operates directly on sequencing measurements and incorporates external information only at a post hoc annotation stage when available. Across extensive simulations and multiple real datasets, RETROFIT demonstrates robust performance, outperforming existing reference-free methods and matching or exceeding reference-…"
  },
@@ -1742,6 +1802,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-06",
   "new": true,
+  "dir": "预处理与质控",
   "extra": [],
   "abs": "Advances in imaging- and sequencing-based spatial transcriptomics have increased molecular throughput and resolution, enabling the measurement and analysis of spatial transcriptomes at single-cell resolution. However, accurate cell segmentation remains challenging because cell morphology, tissue processing and staining methods vary across samples and platforms, limiting the accuracy and generalizability of existing algorithms. Here we show that DISSECT, a cell segmentation model integrating cytological images with spatial transcriptomic profiles, improves spatial single-cell transcriptome reconstruction. DISSECT uses a pretrained deep generative model to denoise multiscale image features, predicts cell instances with an instance-aware detection module and applies image- and transcriptome-derived gradient fields to refine segmentation masks. Benchmarking across multiple datasets showed th…"
  },
@@ -1762,6 +1823,7 @@ const DATA = [
   "note": "在线首发 2025-12",
   "added": "2026-11-06",
   "name": "SpatialQM 基准",
+  "dir": "预处理与质控",
   "extra": [],
   "fig": "figs/s41587-025-02811-9.jpg",
   "abs": "Spatial transcriptomics lacks standardized metrics for evaluating imaging-based in situ hybridization technologies across sites. In this study, we generated the Spatial Touchstone (ST) dataset from six tissue types across several global sites with centralized sectioning, analyzed on both Xenium and CosMx platforms. These platforms were selected for their widespread use and distinct chemistries. We assessed reproducibility, sensitivity, dynamic ranges, signal-to-noise ratio, false discovery rates, cell type annotation and congruence with single-cell profiling. This study offers ST standardized operating procedures (STSOPs) and an open-source software, SpatialQM, enabling evaluation of samples across all technical metrics and direct imputation of cell annotations. The generated imaging-based spatial transcriptomics data repository comprises 254 spatial profiles, incorporating both public a…"
@@ -1784,6 +1846,7 @@ const DATA = [
   "note": "",
   "added": "2026-12-07",
   "new": true,
+  "dir": "空间差异与轨迹",
   "extra": []
  },
  {
@@ -1804,6 +1867,7 @@ const DATA = [
   "note": "",
   "added": "2026-12-01",
   "new": true,
+  "dir": "切片整合与三维",
   "extra": []
  },
  {
@@ -1814,7 +1878,7 @@ const DATA = [
   "name": "空间染色质可及性推断",
   "first": "",
   "corr": "",
-  "cat": "空间多组学整合",
+  "cat": "水平整合",
   "subcat": "空转+单细胞多组学",
   "innov": "整合空间转录组与单细胞多组学，推断空间上的染色质可及性。",
   "sig": "",
@@ -1824,8 +1888,8 @@ const DATA = [
   "note": "",
   "added": "2026-11-30",
   "new": true,
+  "dir": "多组学整合",
   "extra": [
-   "多组学",
    "多组学·水平整合"
   ]
  },
@@ -1847,6 +1911,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-20",
   "new": true,
+  "dir": "数据资源与实验设计",
   "extra": []
  },
  {
@@ -1867,6 +1932,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-19",
   "new": true,
+  "dir": "空间差异与轨迹",
   "extra": []
  },
  {
@@ -1887,6 +1953,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-15",
   "new": true,
+  "dir": "预处理与质控",
   "extra": [],
   "fig": "figs/s41592-026-03089-8.jpg",
   "abs": "Spatial transcriptomics enables high-resolution gene expression mapping in intact tissues. Xenium is widely adopted for its reliability, accessibility and data quality, yet the properties and limitations of Xenium-derived data remain poorly characterized. Here we present one of the most comprehensive Xenium datasets so far, encompassing over 40 breast and lung tumor sections profiled using diverse gene panels. Leveraging this resource, we systematically dissect technical noise-including transcript spillover-along with assay specificity, panel performance and segmentation strategies. We demonstrate that single-nucleus RNA sequencing enables precise quantification of transcript contamination. Building on these insights, we introduce SPLIT (Spatial Purification of Layered Intracellular Transcripts), a method that improves signal purity by resolving mixed transcriptomic signals. SPLIT enhanc…"
@@ -1899,7 +1966,7 @@ const DATA = [
   "name": "原位石墨烯测序",
   "first": "",
   "corr": "",
-  "cat": "空间多组学整合",
+  "cat": "垂直整合",
   "subcat": "测序+电生理同步",
   "innov": "把空间转录组测序和慢性电生理记录放在同一组织上同步采集。",
   "sig": "",
@@ -1909,8 +1976,8 @@ const DATA = [
   "note": "",
   "added": "2026-11-14",
   "new": true,
+  "dir": "多组学整合",
   "extra": [
-   "多组学",
    "多组学·垂直整合"
   ]
  },
@@ -1932,6 +1999,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-13",
   "new": true,
+  "dir": "空间差异与轨迹",
   "extra": []
  },
  {
@@ -1952,6 +2020,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-13",
   "new": true,
+  "dir": "细胞组成解析",
   "extra": []
  },
  {
@@ -1972,6 +2041,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-09",
   "new": true,
+  "dir": "预处理与质控",
   "extra": [],
   "fig": "figs/s41467-026-74464-4.jpg"
  },
@@ -1993,6 +2063,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-08",
   "new": true,
+  "dir": "空间差异与轨迹",
   "extra": [],
   "fig": "figs/btag450.jpg"
  },
@@ -2013,6 +2084,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-06",
   "name": "CytoSignal",
+  "dir": "微环境与通讯",
   "extra": [],
   "fig": "figs/s41588-026-02624-9.jpg",
   "abs": "Cells communicate through ligand-receptor (LR) signaling interactions, but identifying when and where these interactions are active remains challenging. We developed CytoSignal to infer the locations and dynamics of cell-cell communication at cellular resolution from spatial transcriptomic data. Here we show that our cellular resolution, spatially resolved signaling scores enable several important analyses-identifying spatial gradients in signaling strength, quantifying the locations of contact-dependent and diffusible interactions, detecting signaling-associated genes and identifying differential signaling across multisample data. Additionally, we can predict the temporal dynamics of a signaling interaction at each spatial location. We experimentally validate our results in situ by proximity ligation assay, confirming that CytoSignal predicts the locations of LR interactions more accura…"
@@ -2034,6 +2106,7 @@ const DATA = [
   "note": "在线首发 2026-05",
   "added": "2026-11-06",
   "name": "Cellist",
+  "dir": "预处理与质控",
   "extra": [],
   "abs": "Recent advances in spatial transcriptomics (ST) have brought unprecedented insights into cellular diversity and cell-cell interactions within their spatial context. High-resolution ST techniques, including barcoding-based and imaging-based platforms, have achieved remarkable subcellular resolution. However, precise cell segmentation remains a major challenge, hampering effective single-cell spatial analysis. Existing methods are often platform specific and lack scalability for datasets with large fields of view. Here we introduce Cellist, a new, multi-modal, cell-segmentation method that combines image and expression information, enabling comprehensive cell-level analyses. Applied to mouse brain Stereo-seq data, Cellist improves within-cell transcriptomic coherence compared to existing approaches. It further enhances spatial domain identification and cell-type annotation. Importantly, Ce…"
  },
@@ -2054,6 +2127,7 @@ const DATA = [
   "note": "工具名未在标题中体现；在线首发 2026-04",
   "added": "2026-11-06",
   "name": "SPLIT",
+  "dir": "预处理与质控",
   "extra": [],
   "fig": "figs/s41592-026-03089-8.jpg",
   "abs": "Spatial transcriptomics enables high-resolution gene expression mapping in intact tissues. Xenium is widely adopted for its reliability, accessibility and data quality, yet the properties and limitations of Xenium-derived data remain poorly characterized. Here we present one of the most comprehensive Xenium datasets so far, encompassing over 40 breast and lung tumor sections profiled using diverse gene panels. Leveraging this resource, we systematically dissect technical noise-including transcript spillover-along with assay specificity, panel performance and segmentation strategies. We demonstrate that single-nucleus RNA sequencing enables precise quantification of transcript contamination. Building on these insights, we introduce SPLIT (Spatial Purification of Layered Intracellular Transcripts), a method that improves signal purity by resolving mixed transcriptomic signals. SPLIT enhanc…"
@@ -2065,7 +2139,7 @@ const DATA = [
   "tool": "空间生态型（spatial ecotypes, SEs）",
   "first": "Wubing Zhang",
   "corr": "Aadel A Chaudhuri; Aaron M Newman",
-  "cat": "空间多组学整合",
+  "cat": "水平整合",
   "subcat": "多组学机器学习/空间生态型",
   "innov": "整合超过 1000 万单细胞与 spot 级空间转录组，定义 9 种保守的空间多细胞生态系统（空间生态型），并用深度学习从血浆 cfDNA 甲基化中无创恢复空间生态型。",
   "sig": "建立可经液体活检无创读取的肿瘤微环境空间组织单元，用于免疫治疗应答分层。",
@@ -2075,9 +2149,9 @@ const DATA = [
   "note": "工具名未在标题中体现；在线首发 2026-05",
   "added": "2026-11-06",
   "name": "空间生态型",
+  "dir": "多组学整合",
   "extra": [
    "微环境创新",
-   "多组学",
    "多组学·水平整合"
   ],
   "fig": "figs/s41586-026-10452-4.jpg",
@@ -2091,7 +2165,7 @@ const DATA = [
   "name": "自监督图学习的空间多组学整合",
   "first": "",
   "corr": "",
-  "cat": "空间多组学整合",
+  "cat": "水平整合",
   "subcat": "自监督图学习/域与异质性",
   "innov": "用自监督图学习整合空间多组学数据，同时划分空间域并刻画细胞异质性。",
   "sig": "",
@@ -2101,8 +2175,8 @@ const DATA = [
   "note": "",
   "added": "2026-11-19",
   "new": true,
+  "dir": "多组学整合",
   "extra": [
-   "多组学",
    "多组学·水平整合"
   ]
  },
@@ -2124,6 +2198,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-19",
   "new": true,
+  "dir": "细胞组成解析",
   "extra": []
  },
  {
@@ -2144,6 +2219,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-19",
   "new": true,
+  "dir": "微环境与通讯",
   "extra": []
  },
  {
@@ -2164,6 +2240,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-19",
   "new": true,
+  "dir": "微环境与通讯",
   "extra": []
  },
  {
@@ -2174,7 +2251,7 @@ const DATA = [
   "name": "空间CRISPR筛选测序",
   "first": "",
   "corr": "",
-  "cat": "空间多组学整合",
+  "cat": "垂直整合",
   "subcat": "空间功能基因组学",
   "innov": "把 CRISPR 筛选和空间测序结合起来，在保留组织位置的前提下读出基因功能。",
   "sig": "",
@@ -2184,8 +2261,8 @@ const DATA = [
   "note": "",
   "added": "2026-11-11",
   "new": true,
+  "dir": "多组学整合",
   "extra": [
-   "多组学",
    "多组学·垂直整合"
   ]
  },
@@ -2207,6 +2284,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-09",
   "new": true,
+  "dir": "数据资源与实验设计",
   "extra": [],
   "fig": "figs/s41467-026-73404-6.jpg"
  },
@@ -2218,7 +2296,7 @@ const DATA = [
   "name": "跨模态表征与多样本整合",
   "first": "",
   "corr": "",
-  "cat": "空间多组学整合",
+  "cat": "水平整合",
   "subcat": "跨模态表征/多样本",
   "innov": "面向空间组学数据学跨模态表征，并支持多样本整合。",
   "sig": "",
@@ -2228,8 +2306,8 @@ const DATA = [
   "note": "",
   "added": "2026-11-08",
   "new": true,
+  "dir": "多组学整合",
   "extra": [
-   "多组学",
    "多组学·水平整合"
   ],
   "fig": "figs/bbag214.jpg"
@@ -2252,6 +2330,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-07",
   "new": true,
+  "dir": "微环境与通讯",
   "extra": [],
   "fig": "figs/s41540-026-00735-x.jpg"
  },
@@ -2263,7 +2342,7 @@ const DATA = [
   "name": "SpaMode",
   "first": "Xubin Zheng",
   "corr": "Linlin Cheng",
-  "cat": "多组学解耦",
+  "cat": "解耦表征",
   "subcat": "多模态混合专家/解耦表征",
   "innov": "用多模态混合专家框架，把不同组学的信息解耦后分别建模，再融合成统一的空间多组学表征。",
   "sig": "不限定组学组合，换数据也能直接用，适合跨模态的空间多组学分析。",
@@ -2274,6 +2353,7 @@ const DATA = [
   "abs": "Spatial multi-omic technologies enable simultaneous multi-omic profiling within native tissue context. We present SpaMode, a broadly applicable framework for deciphering spatial multi-omics using a multimodal mixture of disentangled experts.",
   "added": "2026-11-07",
   "new": true,
+  "dir": "多组学整合",
   "extra": [
    "多组学·垂直整合"
   ],
@@ -2297,6 +2377,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-06",
   "new": true,
+  "dir": "预处理与质控",
   "extra": [],
   "abs": "Reconstructing the three-dimensional molecular architecture of tissues from two-dimensional spatial transcriptomics slices is a central goal in spatial biology. Spatial alignment, the computational registration of multiple tissue slices using their spatial coordinates and gene expression profiles, provides the foundational framework for this integrative perspective. Although numerous alignment methods have emerged, a comprehensive benchmark to guide their application has been notably absent. Here we address this by systematically evaluating a diverse suite of leading methods. Executing 295 distinct alignment tasks across diverse datasets and technologies, our framework quantifies method accuracy, efficiency, usability and robustness, while also assessing the downstream impact of alignment quality. Crucially, our study systematically investigates performance in challenging real-world scen…"
  },
@@ -2317,6 +2398,7 @@ const DATA = [
   "note": "在线首发 2026-04",
   "added": "2026-11-06",
   "name": "INSPIRE",
+  "dir": "切片整合与三维",
   "extra": [],
   "fig": "figs/s41588-026-02579-x.jpg",
   "abs": "Recent advances in spatial transcriptomics (ST) have generated an expanding collection of heterogeneous datasets, offering unprecedented opportunities to investigate tissue organizations and functions. However, effective interpretation and integration of data originating from diverse sources and conditions remain a major challenge. We present INSPIRE, a deep-learning method for interpretable, integrative analysis of multiple ST datasets. INSPIRE adopts an adversarial learning strategy with graph neural networks to achieve spatially informed and adaptive data integration. By incorporating non-negative matrix factorization, INSPIRE identifies interpretable spatial factors and associated gene programs that characterize tissue architecture, cell-type organization and biological processes. Across a broad range of applications, INSPIRE demonstrates superior performance in resolving fine-graine…"
@@ -2328,7 +2410,7 @@ const DATA = [
   "tool": "SpaMosaic",
   "first": "Xuhua Yan",
   "corr": "Min Li; Jinmiao Chen",
-  "cat": "空间多组学整合",
+  "cat": "水平整合",
   "subcat": "空间多组学镶嵌式整合＋缺失模态插补",
   "innov": "用对比学习＋图神经网络构建模态无关、批次校正的隐空间，用于空间域识别与缺失模态插补，支持 RNA、蛋白、染色质可及性与组蛋白修饰等模态。",
   "sig": "可整合 100 余张切片、单切片 80 万以上 spot，实现异构空间多组学的图集级统一。",
@@ -2338,8 +2420,8 @@ const DATA = [
   "note": "在线首发 2026-04",
   "added": "2026-11-06",
   "name": "SpaMosaic",
+  "dir": "多组学整合",
   "extra": [
-   "多组学",
    "多组学·水平整合"
   ],
   "abs": "With the advent of spatial multi-omics, mosaic integration of diverse datasets with partially overlapping modalities enables the construction of comprehensive multimodal spatial atlases from heterogeneous sources. Here we present SpaMosaic, a tool that uses contrastive learning and graph neural networks to build a modality-agnostic, batch-corrected latent space for spatial domain identification and missing-modality imputation. We systematically benchmarked SpaMosaic against existing integration methods using simulated data and experimentally acquired datasets spanning RNA and protein abundance, chromatin accessibility and histone modifications from brain, embryo, tonsil and lymph node tissues. SpaMosaic consistently outperformed other methods in identifying coherent spatial domains by reducing noise and mitigating batch effects. We further challenged SpaMosaic with heterogeneous real-wor…"
@@ -2361,6 +2443,7 @@ const DATA = [
   "note": "在线首发 2025-07",
   "added": "2026-11-06",
   "name": "TopoVelo",
+  "dir": "空间差异与轨迹",
   "extra": [],
   "abs": "Incorporating space and time into models of cell fate transition will be a key step toward characterizing how interactions among neighboring cells, local niche factors and cell migration contribute to tissue development. Here we propose Topological Velocity Inference (TopoVelo), a model for jointly inferring spatial and temporal dynamics of cell fate transition from spatial transcriptomic data. TopoVelo extends the RNA velocity framework to model single-cell gene expression dynamics of an entire tissue with spatially coupled differential equations. TopoVelo estimates cell velocity from developing mouse cerebral cortex, learns interpretable spatial cell state dependencies that correlate with the expression of ligand-receptor genes and reveals spatial signatures of mouse neural tube closure. Finally, we generate Slide-seq data from an in vitro model of human development and use TopoVelo to…"
  },
@@ -2382,6 +2465,7 @@ const DATA = [
   "note": "",
   "added": "2026-12-02",
   "new": true,
+  "dir": "微环境与通讯",
   "extra": []
  },
  {
@@ -2402,6 +2486,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-30",
   "new": true,
+  "dir": "预处理与质控",
   "extra": []
  },
  {
@@ -2422,6 +2507,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-19",
   "new": true,
+  "dir": "微环境与通讯",
   "extra": []
  },
  {
@@ -2442,6 +2528,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-18",
   "new": true,
+  "dir": "综述",
   "extra": []
  },
  {
@@ -2462,6 +2549,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-17",
   "new": true,
+  "dir": "切片整合与三维",
   "extra": []
  },
  {
@@ -2482,6 +2570,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-13",
   "new": true,
+  "dir": "细胞组成解析",
   "extra": []
  },
  {
@@ -2502,6 +2591,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-11",
   "new": true,
+  "dir": "综述",
   "extra": []
  },
  {
@@ -2522,6 +2612,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-10",
   "new": true,
+  "dir": "综述",
   "extra": [],
   "fig": "figs/s43018-026-01142-1.jpg"
  },
@@ -2543,6 +2634,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-09",
   "new": true,
+  "dir": "预处理与质控",
   "extra": [],
   "fig": "figs/s41467-026-71720-5.jpg"
  },
@@ -2564,6 +2656,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-09",
   "new": true,
+  "dir": "应用与其他模态",
   "extra": [],
   "fig": "figs/s41467-026-72284-0.jpg"
  },
@@ -2575,7 +2668,7 @@ const DATA = [
   "name": "CANDIES",
   "first": "Yu Liu",
   "corr": "",
-  "cat": "空间多组学整合",
+  "cat": "水平整合",
   "subcat": "跨模态去噪与整合",
   "innov": "把跨模态去噪和整合放进一个框架，先把各模态的噪声压下去再做融合。",
   "sig": "多模态空间数据噪声大时，先降噪再整合能明显改善下游分析。",
@@ -2585,8 +2678,8 @@ const DATA = [
   "note": "",
   "added": "2026-11-09",
   "new": true,
+  "dir": "多组学整合",
   "extra": [
-   "多组学",
    "多组学·水平整合"
   ],
   "fig": "figs/advs.202523754.jpg"
@@ -2609,6 +2702,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-08",
   "new": true,
+  "dir": "表征学习与空间域",
   "extra": [],
   "fig": "figs/smtd.202600006.jpg"
  },
@@ -2630,6 +2724,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-06",
   "new": true,
+  "dir": "细胞组成解析",
   "extra": [],
   "abs": "Spatial transcriptomics has transformed the mapping of gene expression within intact tissues, yet current sequencing-based platforms are limited by coarse spot-level resolution and sparse sampling that leaves large interspot regions unmeasured. Here we introduce PanoSpace, a computational framework that integrates low-resolution spatial transcriptomics with high-resolution histology and matched single-cell RNA sequencing to reconstruct a continuous, single-cell-level map across entire tissue sections. Originally developed for tumors, PanoSpace accurately reconstructs cellular locations, cell identities and gene expression profiles, enabling detailed characterization of intracell-type heterogeneity and spatially organized cell-cell interactions. Application to breast and prostate cancers reveals complex cellular architectures and tumor microenvironment dynamics mediated by cancer-associat…"
  },
@@ -2650,6 +2745,7 @@ const DATA = [
   "note": "在线首发 2026-03",
   "added": "2026-11-06",
   "name": "3d-OT",
+  "dir": "切片整合与三维",
   "extra": [],
   "fig": "figs/s41592-026-03034-9.jpg",
   "abs": "The rapid advancement of spatial multi-omics technologies has unveiled opportunities for deciphering the intricate spatial heterogeneity; however, current computational approaches struggle to comprehensively integrate diverse molecular and spatial information. Here we propose 3d-OT, a deep geometry-aware framework that leverages spatial geometric and multi-omics information for feature extraction, spatial domains identification and heterogeneous slices alignment. 3d-OT utilizes modality fusion representation to align spatial slices, bridging the gap in spatial multi-omics alignment methods. Meanwhile, we handle nonrigid deformations in heterogeneous slice alignment through soft correspondence optimal transport, and the chamfer distance is introduced to quantify its performance. 3d-OT outperforms existing methods in capturing anatomical details of mouse brain cortex layers and tracking no…"
@@ -2662,7 +2758,7 @@ const DATA = [
   "name": "Celcomen",
   "first": "",
   "corr": "",
-  "cat": "多组学解耦",
+  "cat": "解耦表征",
   "subcat": "空间因果解耦",
   "innov": "在空间层面做因果解耦，分离细胞自身的状态扰动与组织层面的影响。",
   "sig": "",
@@ -2672,6 +2768,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-30",
   "new": true,
+  "dir": "多组学整合",
   "extra": [
    "多组学·垂直整合"
   ]
@@ -2694,6 +2791,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-30",
   "new": true,
+  "dir": "切片整合与三维",
   "extra": []
  },
  {
@@ -2714,6 +2812,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-19",
   "new": true,
+  "dir": "细胞组成解析",
   "extra": []
  },
  {
@@ -2734,6 +2833,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-19",
   "new": true,
+  "dir": "微环境与通讯",
   "extra": []
  },
  {
@@ -2754,6 +2854,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-19",
   "new": true,
+  "dir": "细胞组成解析",
   "extra": []
  },
  {
@@ -2774,6 +2875,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-18",
   "new": true,
+  "dir": "综述",
   "extra": []
  },
  {
@@ -2794,6 +2896,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-15",
   "new": true,
+  "dir": "空间差异与轨迹",
   "extra": [],
   "fig": "figs/s41592-025-02855-4.jpg",
   "abs": "In dynamic biological processes such as development, spatial transcriptomics is revolutionizing the study of the mechanisms underlying spatial organization within tissues. Inferring cell fate trajectories from spatial transcriptomics profiled at several time points has thus emerged as a critical goal, requiring novel computational methods. Wasserstein gradient flow learning is a promising framework for analyzing sequencing data across time, built around a neural network representing the differentiation potential. However, existing gradient flow learning methods face challenges in analyzing spatially resolved transcriptomic data. Here, we propose STORIES, a method that uses an extension of Optimal Transport to learn a spatially informed potential. We benchmark our approach using three large Stereo-seq spatiotemporal atlases and demonstrate superior spatial coherence compared to existing a…"
@@ -2816,6 +2919,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-15",
   "new": true,
+  "dir": "空间差异与轨迹",
   "extra": [],
   "abs": "Time-series spatial transcriptomics with single-cell resolution provides an opportunity to study cell differentiation, proliferation and migration in physical space over time. However, because sequencing is destructive, reconstructing spatiotemporal dynamics from snapshots remains challenging. In particular, inferring migration is difficult because samples collected at different time points often lie in different coordinate systems across biological replicates. Here we show that spatiotemporal video cassette recorder (stVCR), a generative deep-learning framework, can reconstruct continuous cell differentiation, proliferation, physical-space migration and spatial alignment in an end-to-end manner. The model integrates dynamical optimal transport in an unbalanced setting, density matching that is invariant to rigid transformations, and biologically informed priors to preserve spatial struc…"
  },
@@ -2837,6 +2941,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-14",
   "new": true,
+  "dir": "综述",
   "extra": []
  },
  {
@@ -2857,6 +2962,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-09",
   "new": true,
+  "dir": "表征学习与空间域",
   "extra": [],
   "fig": "figs/qzaf085.jpg"
  },
@@ -2878,6 +2984,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-08",
   "new": true,
+  "dir": "表征学习与空间域",
   "extra": [],
   "fig": "figs/j.crmeth.2026.101376.jpg"
  },
@@ -2899,6 +3006,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-07",
   "new": true,
+  "dir": "表征学习与空间域",
   "extra": [],
   "fig": "figs/s12539-025-00811-6.jpg"
  },
@@ -2920,6 +3028,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-07",
   "new": true,
+  "dir": "切片整合与三维",
   "extra": [],
   "fig": "figs/j.xinn.2025.101220.jpg"
  },
@@ -2931,7 +3040,7 @@ const DATA = [
   "name": "SMART（多组学聚合）",
   "first": "Zheng Du",
   "corr": "Xuefeng Zheng",
-  "cat": "空间多组学整合",
+  "cat": "水平整合",
   "subcat": "图神经网络+度量学习",
   "innov": "用图神经网络配合度量学习，把同一张切片上的空间多组学数据对齐聚合，得到统一表示。",
   "sig": "与解卷积那个 SMART 不是同一个工具，这个专做多组学数据的空间聚合。",
@@ -2942,8 +3051,8 @@ const DATA = [
   "abs": "SMART: spatial multi-omic aggregation using graph neural networks and metric learning.",
   "added": "2026-11-07",
   "new": true,
+  "dir": "多组学整合",
   "extra": [
-   "多组学",
    "多组学·水平整合"
   ],
   "fig": "figs/s41467-026-70821-5.jpg"
@@ -2965,6 +3074,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-06",
   "name": "stVCR",
+  "dir": "空间差异与轨迹",
   "extra": [],
   "abs": "Time-series spatial transcriptomics with single-cell resolution provides an opportunity to study cell differentiation, proliferation and migration in physical space over time. However, because sequencing is destructive, reconstructing spatiotemporal dynamics from snapshots remains challenging. In particular, inferring migration is difficult because samples collected at different time points often lie in different coordinate systems across biological replicates. Here we show that spatiotemporal video cassette recorder (stVCR), a generative deep-learning framework, can reconstruct continuous cell differentiation, proliferation, physical-space migration and spatial alignment in an end-to-end manner. The model integrates dynamical optimal transport in an unbalanced setting, density matching that is invariant to rigid transformations, and biologically informed priors to preserve spatial struc…"
  },
@@ -2985,6 +3095,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-06",
   "name": "DECODE",
+  "dir": "细胞组成解析",
   "extra": [],
   "fig": "figs/s41592-026-03007-y.jpg",
   "abs": "Deconvolution algorithms estimate cell-type abundances from tissue-level data, enabling systematic cellular analysis of large cohorts. However, most deconvolution algorithms are specifically designed for single-omics data, thereby limiting their generalizability and scalability for various omics data from different cohorts. Here we present DECODE, a universal deconvolution framework for both cell types and cell states that can be applied to transcriptomic, proteomic and metabolomic data, and that seamlessly integrates diverse multiomics tissue datasets at the cellular level. DECODE fills the gap in metabolomics deconvolution and significantly outperformed state-of-the-art methods on different omics data across donors, disease conditions, healthy states, datasets and measurement platforms. In addition, DECODE exhibits high robustness in scenarios that are closer to real applications so it…"
@@ -3006,6 +3117,7 @@ const DATA = [
   "note": "在线首发 2025-11",
   "added": "2026-11-06",
   "name": "STORIES",
+  "dir": "空间差异与轨迹",
   "extra": [],
   "fig": "figs/s41592-025-02855-4.jpg",
   "abs": "In dynamic biological processes such as development, spatial transcriptomics is revolutionizing the study of the mechanisms underlying spatial organization within tissues. Inferring cell fate trajectories from spatial transcriptomics profiled at several time points has thus emerged as a critical goal, requiring novel computational methods. Wasserstein gradient flow learning is a promising framework for analyzing sequencing data across time, built around a neural network representing the differentiation potential. However, existing gradient flow learning methods face challenges in analyzing spatially resolved transcriptomic data. Here, we propose STORIES, a method that uses an extension of Optimal Transport to learn a spatially informed potential. We benchmark our approach using three large Stereo-seq spatiotemporal atlases and demonstrate superior spatial coherence compared to existing a…"
@@ -3028,6 +3140,7 @@ const DATA = [
   "note": "",
   "added": "2026-12-03",
   "new": true,
+  "dir": "应用与其他模态",
   "extra": []
  },
  {
@@ -3048,6 +3161,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-19",
   "new": true,
+  "dir": "表征学习与空间域",
   "extra": []
  },
  {
@@ -3068,6 +3182,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-19",
   "new": true,
+  "dir": "预处理与质控",
   "extra": []
  },
  {
@@ -3088,6 +3203,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-15",
   "new": true,
+  "dir": "空间差异与轨迹",
   "extra": [],
   "abs": "Imaging-based spatial transcriptomics methods allow for the measurement of spatial determinants of cellular phenotypes but are incompatible with random barcode-based clone-tracing methods, preventing the simultaneous detection of clonal and spatial drivers. Here we report SpaceBar, which enables simultaneous clone tracing and spatial gene expression profiling with standard imaging-based spatial transcriptomics pipelines. Our approach uses a library of 96 synthetic barcode sequences that combinatorially labels each cell. Thus, SpaceBar can distinguish between clonal dynamics and environmentally driven transcriptional regulation in complex tissue contexts."
  },
@@ -3109,6 +3225,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-13",
   "new": true,
+  "dir": "综述",
   "extra": []
  },
  {
@@ -3129,6 +3246,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-13",
   "new": true,
+  "dir": "预处理与质控",
   "extra": []
  },
  {
@@ -3149,6 +3267,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-13",
   "new": true,
+  "dir": "空间差异与轨迹",
   "extra": []
  },
  {
@@ -3169,6 +3288,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-12",
   "new": true,
+  "dir": "微环境与通讯",
   "extra": []
  },
  {
@@ -3189,6 +3309,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-12",
   "new": true,
+  "dir": "表征学习与空间域",
   "extra": []
  },
  {
@@ -3209,6 +3330,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-11",
   "new": true,
+  "dir": "应用与其他模态",
   "extra": []
  },
  {
@@ -3229,6 +3351,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-11",
   "new": true,
+  "dir": "微环境与通讯",
   "extra": []
  },
  {
@@ -3249,6 +3372,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-10",
   "new": true,
+  "dir": "综述",
   "extra": [],
   "fig": "figs/s41551-025-01602-6.jpg"
  },
@@ -3260,7 +3384,7 @@ const DATA = [
   "name": "CRI 分析流程",
   "first": "Jahangir Kriel",
   "corr": "",
-  "cat": "空间多组学整合",
+  "cat": "水平整合",
   "subcat": "实验+分析一体化流程",
   "innov": "给出一套从实验到分析的空间多组学整合流程，用于肿瘤组织的统一分析。",
   "sig": "想上手做空间多组学的人可以先照这套流程走一遍。",
@@ -3270,8 +3394,8 @@ const DATA = [
   "note": "",
   "added": "2026-11-09",
   "new": true,
+  "dir": "多组学整合",
   "extra": [
-   "多组学",
    "多组学·水平整合"
   ],
   "fig": "figs/j.crmeth.2026.101306.jpg"
@@ -3294,6 +3418,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-08",
   "new": true,
+  "dir": "数据资源与实验设计",
   "extra": [],
   "fig": "figs/s41467-026-69677-6.jpg"
  },
@@ -3315,6 +3440,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-07",
   "new": true,
+  "dir": "预处理与质控",
   "extra": [],
   "fig": "figs/journal.pcbi.1013954.jpg"
  },
@@ -3335,6 +3461,7 @@ const DATA = [
   "note": "工具名未在标题中体现；在线首发 2026-01",
   "added": "2026-11-06",
   "name": "分割误差校正",
+  "dir": "预处理与质控",
   "extra": [],
   "abs": "Spatial transcriptomics aims to elucidate how cells coordinate within tissues by connecting cellular states to their native microenvironments. Imaging-based assays are especially promising, capturing molecular and cellular features at subcellular resolution in three dimensions. Interpretation of such data, however, hinges on accurate cell segmentation. Assigning individual molecules to the correct cells remains challenging. Here we re-analyze data from multiple tissues and platforms to find that segmentation errors currently confound most downstream analysis of cellular state, including differential expression, neighbor influence and ligand-receptor interactions. The extent to which misassigned molecules impact the results can be striking, frequently dominating the results. Thus, we show that matrix factorization of local molecular neighborhoods can effectively identify and isolate such …"
  },
@@ -3355,6 +3482,7 @@ const DATA = [
   "note": "工具名未在标题中体现；在线首发 2025-12",
   "added": "2026-11-06",
   "name": "平面→3D 重建",
+  "dir": "切片整合与三维",
   "extra": [],
   "abs": "Spatial transcriptomics (ST) has revolutionized our understanding of tissue architecture, yet constructing comprehensive three-dimensional (3D) cell atlases remains challenging due to technical limitations and high cost. Current approaches typically capture only sparsely sampled two-dimensional sections, leaving substantial gaps that limit our understanding of continuous organ organization. Here, we present SpatialZ, a computational framework that bridges these gaps by generating virtual slices between experimentally measured sections, enabling the construction of dense 3D cell atlases from planar ST data. SpatialZ is designed to operate at single-cell resolution and function independently of gene coverage limitations inherent to specific spatial technologies. Comprehensive validation demonstrates that SpatialZ accurately preserves cell identities, gene expression patterns and spatial re…"
  },
@@ -3375,6 +3503,7 @@ const DATA = [
   "note": "在线首发 2025-12",
   "added": "2026-11-06",
   "name": "SpaceBar",
+  "dir": "应用与其他模态",
   "extra": [],
   "abs": "Imaging-based spatial transcriptomics methods allow for the measurement of spatial determinants of cellular phenotypes but are incompatible with random barcode-based clone-tracing methods, preventing the simultaneous detection of clonal and spatial drivers. Here we report SpaceBar, which enables simultaneous clone tracing and spatial gene expression profiling with standard imaging-based spatial transcriptomics pipelines. Our approach uses a library of 96 synthetic barcode sequences that combinatorially labels each cell. Thus, SpaceBar can distinguish between clonal dynamics and environmentally driven transcriptional regulation in complex tissue contexts."
  },
@@ -3385,7 +3514,7 @@ const DATA = [
   "tool": "组织学锚定的高参数空间多组学整合",
   "first": "Yonghao Liu",
   "corr": "Xiaoyue Feng; Renchu Guan; Zhiyuan Yuan",
-  "cat": "空间多组学整合",
+  "cat": "水平整合",
   "subcat": "空间多组学整合",
   "innov": "通过组织学锚定的整合方法，把连续切片上互补 panel 的高参数空间多组学数据对齐融合，解决切片间的“空间对角”不一致问题。",
   "sig": "在不牺牲参数量的前提下实现多组学共定位分析。",
@@ -3395,8 +3524,8 @@ const DATA = [
   "note": "工具名未在标题中体现；在线首发 2025-12",
   "added": "2026-11-06",
   "name": "组织学锚定多组学",
+  "dir": "多组学整合",
   "extra": [
-   "多组学",
    "多组学·水平整合"
   ],
   "abs": "Spatial omics face challenges in achieving high-parameter, multi-omics coprofiling. Serial-section profiling of complementary panels mitigates technical trade-offs but introduces the spatial diagonal integration problem. To address this, here we present SpatialEx and its extension SpatialEx+, computational frameworks leveraging histology as a universal anchor to integrate spatial molecular data across tissue sections. SpatialEx combines a pretrained hematoxylin and eosin foundation model with hypergraph and contrastive learning to predict single-cell omics from histology, encoding multi-neighborhood spatial dependencies and global tissue context. SpatialEx+ further introduces an omics cycle module that encourages cross-omics consistency via slice-invariant mappings, enabling seamless integration without comeasured training data. Extensive validations show superior hematoxylin and eosin-t…"
@@ -3418,6 +3547,7 @@ const DATA = [
   "note": "尚无卷期页码",
   "added": "2026-11-06",
   "name": "ovrlpy",
+  "dir": "预处理与质控",
   "extra": [],
   "abs": "Imaging-based spatially resolved transcriptomics can localize transcripts within tissue sections in three dimensions. However, cell segmentation, which assigns transcripts to cells, is usually performed in two dimensions and spatial doublets in the vertical dimension result in segmented cells containing transcripts originating from multiple cell types. Here we present a computational tool called ovrlpy that identifies overlapping cells, tissue folds and inaccurate cell segmentation by analyzing transcript localization in three dimensions."
  },
@@ -3438,6 +3568,7 @@ const DATA = [
   "note": "工具名未在标题中体现；在线首发 2025-04",
   "added": "2026-11-06",
   "name": "计算阵列重建",
+  "dir": "切片整合与三维",
   "extra": [],
   "abs": "Spatial transcriptomics enables gene expression mapping within tissues but is often limited by imaging constraints. We present an imaging-free approach that reconstructs spatial barcode locations using molecular diffusion and dimensionality reduction. Validated against ground truth imaging, our method achieves high fidelity and scales to centimeter-sized tissues. This approach enhances spatial transcriptomics' accessibility and throughput, enabling large-scale studies without specialized imaging equipment."
  },
@@ -3459,6 +3590,7 @@ const DATA = [
   "note": "",
   "added": "2026-12-12",
   "new": true,
+  "dir": "综述",
   "extra": []
  },
  {
@@ -3479,6 +3611,7 @@ const DATA = [
   "note": "",
   "added": "2026-12-12",
   "new": true,
+  "dir": "综述",
   "extra": []
  },
  {
@@ -3499,6 +3632,7 @@ const DATA = [
   "note": "",
   "added": "2026-12-12",
   "new": true,
+  "dir": "综述",
   "extra": []
  },
  {
@@ -3519,6 +3653,7 @@ const DATA = [
   "note": "",
   "added": "2026-12-12",
   "new": true,
+  "dir": "综述",
   "extra": []
  },
  {
@@ -3539,6 +3674,7 @@ const DATA = [
   "note": "",
   "added": "2026-12-12",
   "new": true,
+  "dir": "综述",
   "extra": []
  },
  {
@@ -3559,6 +3695,7 @@ const DATA = [
   "note": "",
   "added": "2026-12-12",
   "new": true,
+  "dir": "综述",
   "extra": []
  },
  {
@@ -3579,6 +3716,7 @@ const DATA = [
   "note": "",
   "added": "2026-12-12",
   "new": true,
+  "dir": "综述",
   "extra": []
  },
  {
@@ -3599,6 +3737,7 @@ const DATA = [
   "note": "",
   "added": "2026-12-12",
   "new": true,
+  "dir": "综述",
   "extra": []
  },
  {
@@ -3609,7 +3748,7 @@ const DATA = [
   "name": "S3RL",
   "first": "",
   "corr": "",
-  "cat": "多组学解耦",
+  "cat": "解耦表征",
   "subcat": "解耦表征/模态共享与特异",
   "innov": "可分离表征学习，把空间单细胞数据里可分离的成分单独学出来。",
   "sig": "",
@@ -3619,9 +3758,8 @@ const DATA = [
   "note": "",
   "added": "2026-12-07",
   "new": true,
-  "extra": [
-   "多组学·垂直整合"
-  ]
+  "dir": "多组学整合",
+  "extra": []
  },
  {
   "id": 560,
@@ -3641,6 +3779,7 @@ const DATA = [
   "note": "",
   "added": "2026-12-02",
   "new": true,
+  "dir": "空间差异与轨迹",
   "extra": [],
   "abs": "Transcript diversity including splicing and alternative 3' end usage is crucial for cellular identity and adaptation, yet its spatial coordination remains poorly understood. Here we present SPLISOSM (spatial isoform statistical modeling), a method for detecting isoform-resolution patterns from spatial transcriptomics data. SPLISOSM uses multivariate testing with nonparametric kernels to account for spot-level and isoform-level dependencies, achieving high statistical power on sparse data. In the mouse brain, we identify over 1,000 spatially variable transcript diversity events, primarily in synaptic signaling pathways linked to neuropsychiatric disorders, and uncover both known and previously unknown regulatory relationships with region-specific RNA binding proteins. We further show that these patterns are evolutionarily conserved between mouse and human prefrontal cortex. Analysis of hu…"
  },
@@ -3662,6 +3801,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-20",
   "new": true,
+  "dir": "细胞组成解析",
   "extra": []
  },
  {
@@ -3682,6 +3822,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-20",
   "new": true,
+  "dir": "表征学习与空间域",
   "extra": []
  },
  {
@@ -3702,6 +3843,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-20",
   "new": true,
+  "dir": "空间差异与轨迹",
   "extra": []
  },
  {
@@ -3722,6 +3864,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-19",
   "new": true,
+  "dir": "表征学习与空间域",
   "extra": []
  },
  {
@@ -3742,6 +3885,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-14",
   "new": true,
+  "dir": "预处理与质控",
   "extra": []
  },
  {
@@ -3762,6 +3906,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-14",
   "new": true,
+  "dir": "细胞组成解析",
   "extra": []
  },
  {
@@ -3782,6 +3927,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-13",
   "new": true,
+  "dir": "细胞组成解析",
   "extra": []
  },
  {
@@ -3802,6 +3948,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-13",
   "new": true,
+  "dir": "数据资源与实验设计",
   "extra": []
  },
  {
@@ -3822,6 +3969,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-13",
   "new": true,
+  "dir": "空间差异与轨迹",
   "extra": []
  },
  {
@@ -3842,6 +3990,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-12",
   "new": true,
+  "dir": "微环境与通讯",
   "extra": []
  },
  {
@@ -3862,6 +4011,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-11",
   "new": true,
+  "dir": "空间差异与轨迹",
   "extra": []
  },
  {
@@ -3882,6 +4032,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-09",
   "new": true,
+  "dir": "细胞组成解析",
   "extra": [],
   "fig": "figs/s41467-026-68500-6.jpg"
  },
@@ -3903,6 +4054,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-09",
   "new": true,
+  "dir": "表征学习与空间域",
   "extra": [],
   "fig": "figs/gkaf1456.jpg"
  },
@@ -3914,7 +4066,7 @@ const DATA = [
   "name": "转录+代谢空间整合",
   "first": "Emma C Williams",
   "corr": "",
-  "cat": "空间多组学整合",
+  "cat": "水平整合",
   "subcat": "转录组+代谢组/损伤模型",
   "innov": "把空间转录组和空间代谢组放在一起做整合分析，用于组织损伤研究。",
   "sig": "给出了转录与代谢两类空间数据整合的具体做法和解读思路。",
@@ -3924,8 +4076,8 @@ const DATA = [
   "note": "",
   "added": "2026-11-09",
   "new": true,
+  "dir": "多组学整合",
   "extra": [
-   "多组学",
    "多组学·水平整合"
   ],
   "fig": "figs/s41467-025-68003-w.jpg"
@@ -3948,6 +4100,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-09",
   "new": true,
+  "dir": "预处理与质控",
   "extra": [],
   "fig": "figs/s13059-026-03937-y.jpg"
  },
@@ -3969,6 +4122,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-08",
   "new": true,
+  "dir": "综述",
   "extra": []
  },
  {
@@ -3990,6 +4144,7 @@ const DATA = [
   "abs": "Robust and interpretable prediction of gene markers and cell types from spatial transcriptomics data.",
   "added": "2026-11-08",
   "new": true,
+  "dir": "细胞组成解析",
   "extra": [],
   "fig": "figs/s41467-026-68487-0.jpg"
  },
@@ -4011,6 +4166,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-08",
   "new": true,
+  "dir": "空间差异与轨迹",
   "extra": [],
   "fig": "figs/bbag201.jpg"
  },
@@ -4022,7 +4178,7 @@ const DATA = [
   "name": "stGCL",
   "first": "Ning Yu",
   "corr": "",
-  "cat": "空间多组学整合",
+  "cat": "水平整合",
   "subcat": "多模态图对比学习",
   "innov": "用多模态图对比学习做跨模态融合，把组织学图像与空转表达对齐。",
   "sig": "",
@@ -4032,8 +4188,8 @@ const DATA = [
   "note": "",
   "added": "2026-11-07",
   "new": true,
+  "dir": "多组学整合",
   "extra": [
-   "多组学",
    "多组学·水平整合"
   ],
   "fig": "figs/s13059-025-03896-w.jpg"
@@ -4056,6 +4212,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-07",
   "new": true,
+  "dir": "数据资源与实验设计",
   "extra": [],
   "fig": "figs/btaf562.jpg"
  },
@@ -4077,6 +4234,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-07",
   "new": true,
+  "dir": "预处理与质控",
   "extra": [],
   "fig": "figs/s13059-025-03908-9.jpg"
  },
@@ -4097,6 +4255,7 @@ const DATA = [
   "note": "尚无卷期页码",
   "added": "2026-11-06",
   "name": "SPLISOSM",
+  "dir": "空间差异与轨迹",
   "extra": [],
   "abs": "Transcript diversity including splicing and alternative 3' end usage is crucial for cellular identity and adaptation, yet its spatial coordination remains poorly understood. Here we present SPLISOSM (spatial isoform statistical modeling), a method for detecting isoform-resolution patterns from spatial transcriptomics data. SPLISOSM uses multivariate testing with nonparametric kernels to account for spot-level and isoform-level dependencies, achieving high statistical power on sparse data. In the mouse brain, we identify over 1,000 spatially variable transcript diversity events, primarily in synaptic signaling pathways linked to neuropsychiatric disorders, and uncover both known and previously unknown regulatory relationships with region-specific RNA binding proteins. We further show that these patterns are evolutionarily conserved between mouse and human prefrontal cortex. Analysis of hu…"
  },
@@ -4119,6 +4278,7 @@ const DATA = [
   "added": "2026-11-06",
   "new": true,
   "id": 330,
+  "dir": "预处理与质控",
   "extra": [],
   "fig": "figs/bbag144.jpg"
  },
@@ -4141,6 +4301,7 @@ const DATA = [
   "added": "2026-11-06",
   "new": true,
   "id": 329,
+  "dir": "预处理与质控",
   "extra": []
  },
  {
@@ -4162,6 +4323,7 @@ const DATA = [
   "added": "2026-11-06",
   "new": true,
   "id": 328,
+  "dir": "预处理与质控",
   "extra": [],
   "fig": "figs/gkag434.jpg"
  },
@@ -4184,6 +4346,7 @@ const DATA = [
   "added": "2026-11-06",
   "new": true,
   "id": 327,
+  "dir": "预处理与质控",
   "extra": [],
   "fig": "figs/s13059-026-04063-5.jpg"
  },
@@ -4206,6 +4369,7 @@ const DATA = [
   "added": "2026-11-06",
   "new": true,
   "id": 326,
+  "dir": "预处理与质控",
   "extra": [],
   "fig": "figs/s41592-026-03194-8.jpg"
  },
@@ -4217,7 +4381,7 @@ const DATA = [
   "name": "Continual integration of single-cell multimodal data…",
   "first": "Zhou J",
   "corr": "",
-  "cat": "空间多组学整合",
+  "cat": "水平整合",
   "subcat": "讨论班记录",
   "innov": "用持续学习整合不断新增的单细胞多模态数据。",
   "sig": "",
@@ -4228,8 +4392,8 @@ const DATA = [
   "abs": "Single-cell sequencing has transformed our understanding of cellular heterogeneity, enabling the construction of multi-omics atlases through data integration. However, conventional atlas updates require full reintegration of all datasets, creating scalability challenges that limit the timeliness and adaptability of biomedical research. Here we present multimodal integration with continual learning (MIRACLE), an online learning framework for scalable multimodal integration. Using dynamic architecture adaptation and data rehearsal, MIRACLE continually integrates diverse datasets while preserving biological fidelity. Across evaluations, MIRACLE achieves accurate online integration with substantially improved efficiency, refining and expanding atlases with new cross-modal, cross-tissue and cross-disease data. Applied to respiratory infections, it reveals both shared and pathogen-specific imm…",
   "added": "2026-11-06",
   "new": true,
+  "dir": "多组学整合",
   "extra": [
-   "多组学",
    "多组学·水平整合"
   ],
   "fig": "figs/s43588-026-01030-9.jpg"
@@ -4253,6 +4417,7 @@ const DATA = [
   "abs": "Understanding the spatial organization of individual cell types within tissue and how this organization is disrupted in disease, is a central question in biology and medicine. Hematoxylin and eosin-stained slides are widely available and provide detailed morphological context, while spatial gene expression profiling offers complementary molecular insights, though it remains costly and limited in accessibility. Predicting gene expression directly from histological images is therefore an attractive goal. However, existing approaches typically rely on small image patches, limiting resolution and the ability to capture fine-grained morphological variation. Here, we introduce a deep learning approach that predicts single-cell gene expression from morphology, matching patch-based methods on spot level prediction tasks. The model recovers biologically meaningful expression patterns across two c…",
   "added": "2026-11-06",
   "new": true,
+  "dir": "细胞组成解析",
   "extra": [],
   "fig": "figs/s41467-025-67965-1.jpg"
  },
@@ -4275,6 +4440,7 @@ const DATA = [
   "abs": "Spatial transcriptomics (ST) technologies provide genome-wide transcriptomic profiles in tissue context but lack direct protein-level measurements, which are critical for interpreting cellular function and microenvironmental organization. To bridge this gap, we develop DGAT (Dual-Graph Attention Network), a deep learning framework that imputes spatial protein expression from ST data by learning RNA-protein relationships from spatial transcriptomic and proteomic datasets. The model constructs heterogeneous graphs integrating transcriptomic, proteomic, and spatial information, encoded using graph attention networks. Task-specific decoders reconstruct mRNA and predict protein abundance from a shared latent representation. Benchmarking across public and in-house datasets demonstrates that DGAT outperforms existing methods in protein imputation accuracy. Applied to ST datasets lacking protein…",
   "added": "2026-11-06",
   "new": true,
+  "dir": "微环境与通讯",
   "extra": [],
   "fig": "figs/s41467-026-73114-z.jpg"
  },
@@ -4297,6 +4463,7 @@ const DATA = [
   "abs": "Spatial transcriptomics (ST) enables the study of tissue architecture by resolving gene expression in space, but current ST platforms are constrained by limited sequencing depth and indirect single-cell identification. Existing deconvolution methods that integrate single-cell RNA sequencing (scRNA-seq) data with ST often overlook the biological principle that cells in communication with each other tend to be closer spatially. Here we introduce SPADE, a deep learning framework that aligns scRNA-seq data to spatial locations by jointly modeling expression similarity between scRNA-seq and ST data and concordance between the spot distance and cell-cell communication (CCC) patterns. SPADE also enables quantitative characterization of CCC across spots and regions. Evaluations on 55 simulated and real datasets show that SPADE achieves strong performance in recovering region-specific cell-type p…",
   "added": "2026-11-06",
   "new": true,
+  "dir": "细胞组成解析",
   "extra": [],
   "fig": "figs/advs.76142.jpg"
  },
@@ -4319,6 +4486,7 @@ const DATA = [
   "abs": "Accurately predicting cellular responses to genetic perturbations is essential for understanding disease mechanisms and designing effective therapies. Yet, exhaustively exploring the space of possible perturbations (for example, multigene perturbations or across tissues and cell types) is prohibitively expensive, motivating methods that can generalize to unseen conditions. We present TxPert, a latent-transfer-based deep learning method that uses multiple knowledge graphs of gene (product)-gene (product) relationships to predict transcriptomic perturbation effects. Different knowledge graphs encode complementary information and we show that a combination of graphs derived from biological databases and high-throughput perturbation screens yields the best performance. For predictions of single unseen perturbations, TxPert approaches the performance of split-half experimental reproducibility…",
   "added": "2026-11-06",
   "new": true,
+  "dir": "细胞组成解析",
   "extra": [],
   "fig": "figs/s41587-026-03113-4.jpg"
  },
@@ -4341,6 +4509,7 @@ const DATA = [
   "abs": "The arrangement patterns and spatial distribution features of cells within tissues are key regulators of drug actions and cellular responses; however, the specific spatial microenvironment that mediates drug actions and efficacy remains to be elucidated. Here, we introduce SDMap (http://bio-bigdata.hrbmu.edu.cn/SDMap/), a database to dissect the spatial distributions of drug-associated cells and spatial contexts that contribute to drug actions. SDMap establishes connections between 5 490 079 spatial locations (spots/cells) derived from 989 slices of 35 human tissues (including disease-state slices) and 538 419 instances across 33 149 drugs. It also offers 10 user-friendly tools for retrieving and analyzing: (i) associations between drug-associated instances and spatial spots/cells, niches, or cell types; (ii) the influence of spatial drug target activity on drug actions; (iii) drug-assoc…",
   "added": "2026-11-06",
   "new": true,
+  "dir": "微环境与通讯",
   "extra": [],
   "fig": "figs/gkaf1046.jpg"
  },
@@ -4363,6 +4532,7 @@ const DATA = [
   "abs": "The tumor immune microenvironment (TIME) critically impacts cancer progression and immunotherapy response. Multiplex immunofluorescence (mIF) is a powerful imaging modality for deciphering TIME, but its applicability is limited by high cost and low throughput. We propose GigaTIME, a multimodal AI framework for population-scale TIME modeling by bridging cell morphology and states. GigaTIME learns a cross-modal translator to generate virtual mIF images from hematoxylin and eosin (H&E) slides by training on 40 million cells with paired H&E and mIF data across 21 proteins. We applied GigaTIME to 14,256 patients from 51 hospitals and over 1,000 clinics across seven US states in Providence Health, generating 299,376 virtual mIF slides spanning 24 cancer types and 306 subtypes. This virtual population uncovered 1,234 statistically significant associations linking proteins, biomarkers, staging, …",
   "added": "2026-11-06",
   "new": true,
+  "dir": "微环境与通讯",
   "extra": []
  },
  {
@@ -4373,7 +4543,7 @@ const DATA = [
   "name": "CellUntangler",
   "first": "Chen S",
   "corr": "",
-  "cat": "多组学解耦",
+  "cat": "解耦表征",
   "subcat": "讨论班记录",
   "innov": "面向单细胞与空转数据的解耦表征与去噪模型。",
   "sig": "",
@@ -4384,6 +4554,7 @@ const DATA = [
   "abs": "Single-cell RNA sequencing has provided new insights into both intracellular and intercellular processes. However, multiple processes, such as cell-type programs, differentiation, and the cell cycle, often occur simultaneously within one cell. Existing methods typically target a single process and impose restrictive assumptions, risking the loss of valuable biological information. We introduce CellUntangler, a deep generative model that embeds cells into a latent space composed of multiple subspaces, each tailored with an appropriate geometry to capture a distinct signal. Applied to datasets of cycling-only and mixed cycling/non-cycling cells, CellUntangler disentangles the cell cycle from other processes such as cell type. The framework generalizes to disentangle additional signals, including spatial, tissue dissociation, interferon response, and cell-type identity. By providing flexibl…",
   "added": "2026-11-06",
   "new": true,
+  "dir": "多组学整合",
   "extra": [
    "多组学·垂直整合"
   ],
@@ -4408,6 +4579,7 @@ const DATA = [
   "abs": "In multicellular systems, cell fate determination emerges from the integration of intracellular signaling and intercellular communication. Spatial transcriptomics (ST) provides opportunities to elucidate these regulatory processes, yet inferring the spatiotemporal dynamics of cell state transitions (CSTs) governed by cell-cell communication (CCC) remains a challenge. Here we introduce CCCvelo to reconstruct CCC-driven CST dynamics by jointly optimizing a dynamic CCC signaling network and a latent CST clock. CCCvelo formulates a unified multiscale nonlinear kinetic model that integrates intercellular ligand-receptor signaling gradients with intracellular transcription-factor activation cascades to capture gene expression dynamics encoding CSTs. Moreover, we devise PINN-CELL, a physics-informed neural-network-based coevolution learning algorithm, which simultaneously optimizes model parame…",
   "added": "2026-11-06",
   "new": true,
+  "dir": "微环境与通讯",
   "extra": [],
   "fig": "figs/s43588-025-00934-2.jpg"
  },
@@ -4430,6 +4602,7 @@ const DATA = [
   "abs": "Spatial transcriptomics (ST) technologies revolutionized tissue architecture studies by capturing gene expression with spatial context. However, high-dimensional ST data often have limited spatial resolution and exhibit considerable noise and sparsity, posing substantial challenges in deciphering subtle spatial structures and underlying biological activities. Here we introduce 'spatial high-definition embedding mapping' (SpaHDmap), an interpretable dimension reduction framework that enhances spatial resolution by integrating ST gene expression with high-resolution histology images. SpaHDmap incorporates non-negative matrix factorization into a deep learning framework, enabling the identification of high-resolution spatial metagenes (embeddings). Furthermore, SpaHDmap can simultaneously analyse multiple samples and is compatible with various types of histology images. Extensive evaluation…",
   "added": "2026-11-06",
   "new": true,
+  "dir": "预处理与质控",
   "extra": [],
   "fig": "figs/s41556-025-01838-z.jpg"
  },
@@ -4451,6 +4624,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-09",
   "new": true,
+  "dir": "预处理与质控",
   "extra": [],
   "fig": "figs/s41467-025-67421-0.jpg"
  },
@@ -4462,7 +4636,7 @@ const DATA = [
   "name": "超图多模态融合",
   "first": "",
   "corr": "",
-  "cat": "空间多组学整合",
+  "cat": "垂直整合",
   "subcat": "超图建模/域划分",
   "innov": "用超图刻画高阶邻域关系，融合多模态空间数据做空间域划分。",
   "sig": "",
@@ -4472,8 +4646,8 @@ const DATA = [
   "note": "",
   "added": "2026-11-08",
   "new": true,
+  "dir": "多组学整合",
   "extra": [
-   "多组学",
    "多组学·垂直整合"
   ],
   "fig": "figs/s42003-025-09312-0.jpg"
@@ -4496,6 +4670,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-08",
   "new": true,
+  "dir": "综述",
   "extra": [],
   "fig": "figs/j.ccell.2025.12.009.jpg"
  },
@@ -4517,6 +4692,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-07",
   "new": true,
+  "dir": "表征学习与空间域",
   "extra": [],
   "fig": "figs/journal.pcbi.1013759.jpg"
  },
@@ -4539,6 +4715,7 @@ const DATA = [
   "abs": "Smart spatial omics (S2-omics) optimizes region of interest selection to capture molecular heterogeneity in diverse tissues.",
   "added": "2026-11-07",
   "new": true,
+  "dir": "数据资源与实验设计",
   "extra": [],
   "fig": "figs/s41556-025-01811-w.jpg"
  },
@@ -4559,6 +4736,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-06",
   "name": "Novae",
+  "dir": "表征学习与空间域",
   "extra": [],
   "abs": "Spatial transcriptomics is advancing molecular biology by providing high-resolution insights into gene expression within the spatial context of tissues. This context is essential for identifying spatial domains, enabling the understanding of microenvironment organizations and their implications for tissue function and disease progression. To improve current model limitations on multiple slides, we have designed Novae ( https://github.com/MICS-Lab/novae ), a graph-based foundation model that extracts representations of cells within their spatial contexts. Our model was trained on a large dataset of nearly 30 million cells across 18 tissues, allowing Novae to perform zero-shot domain inference across multiple gene panels, tissues and technologies. Unlike other models, it also natively corrects batch effects and constructs a nested hierarchy of spatial domains. Furthermore, Novae supports v…"
  },
@@ -4579,6 +4757,7 @@ const DATA = [
   "note": "在线首发 2025-10",
   "added": "2026-11-06",
   "name": "Nicheformer",
+  "dir": "表征学习与空间域",
   "extra": [
    "微环境创新"
   ],
@@ -4603,6 +4782,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-09",
   "new": true,
+  "dir": "空间差异与轨迹",
   "extra": [],
   "fig": "figs/s41467-025-64867-0.jpg"
  },
@@ -4624,6 +4804,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-08",
   "new": true,
+  "dir": "切片整合与三维",
   "extra": [],
   "fig": "figs/j.crmeth.2025.101241.jpg"
  },
@@ -4645,6 +4826,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-07",
   "new": true,
+  "dir": "表征学习与空间域",
   "extra": []
  },
  {
@@ -4665,6 +4847,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-07",
   "new": true,
+  "dir": "表征学习与空间域",
   "extra": [],
   "fig": "figs/advs.202513210.jpg"
  },
@@ -4686,6 +4869,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-07",
   "new": true,
+  "dir": "切片整合与三维",
   "extra": [],
   "fig": "figs/s13059-025-03850-w.jpg"
  },
@@ -4707,6 +4891,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-07",
   "new": true,
+  "dir": "表征学习与空间域",
   "extra": [],
   "fig": "figs/s41746-025-02020-3.jpg"
  },
@@ -4728,6 +4913,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-06",
   "new": true,
+  "dir": "预处理与质控",
   "extra": [],
   "fig": "figs/s41467-025-64990-y.jpg",
   "abs": "Emerging imaging spatial transcriptomics (iST) platforms and coupled analytical methods can recover cell-to-cell interactions, groups of spatially covarying genes, and gene signatures associated with pathological features, and are thus particularly well-suited for applications in formalin fixed paraffin embedded (FFPE) tissues. Here, we benchmark the performance of three commercial iST platforms-10X Xenium, Vizgen MERSCOPE, and Nanostring CosMx-on serial sections from tissue microarrays (TMAs) containing 17 tumor and 16 normal tissue types for both relative technical and biological performance. On matched genes, we find that Xenium consistently generates higher transcript counts per gene without sacrificing specificity. Xenium and CosMx measure RNA transcripts in concordance with orthogonal single-cell transcriptomics. All three platforms can perform spatially resolved cell typing with v…"
@@ -4740,7 +4926,7 @@ const DATA = [
   "name": "SpaBalance",
   "first": "",
   "corr": "",
-  "cat": "多组学解耦",
+  "cat": "解耦表征",
   "subcat": "解耦表征/模态共享与特异",
   "innov": "用平衡学习高效解码空间多组学，缓解模态间信息量不均衡的问题。",
   "sig": "",
@@ -4750,9 +4936,8 @@ const DATA = [
   "note": "",
   "added": "2026-12-07",
   "new": true,
-  "extra": [
-   "多组学·垂直整合"
-  ]
+  "dir": "多组学整合",
+  "extra": []
  },
  {
   "id": 500,
@@ -4772,6 +4957,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-17",
   "new": true,
+  "dir": "细胞组成解析",
   "extra": []
  },
  {
@@ -4782,7 +4968,7 @@ const DATA = [
   "name": "MultiGATE",
   "first": "",
   "corr": "",
-  "cat": "空间多组学整合",
+  "cat": "水平整合",
   "subcat": "图表示学习/调控推断",
   "innov": "用图表示学习整合空间多组学数据，并顺带推断调控关系。",
   "sig": "",
@@ -4792,8 +4978,8 @@ const DATA = [
   "note": "",
   "added": "2026-11-08",
   "new": true,
+  "dir": "多组学整合",
   "extra": [
-   "多组学",
    "多组学·水平整合"
   ],
   "fig": "figs/s41467-025-63418-x.jpg"
@@ -4816,6 +5002,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-08",
   "new": true,
+  "dir": "数据资源与实验设计",
   "extra": [],
   "fig": "figs/gkaf1047.jpg"
  },
@@ -4837,6 +5024,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-07",
   "new": true,
+  "dir": "空间差异与轨迹",
   "extra": [],
   "fig": "figs/btaf554.jpg"
  },
@@ -4858,6 +5046,7 @@ const DATA = [
   "note": "数据见 SPATCH",
   "added": "2026-11-06",
   "new": true,
+  "dir": "预处理与质控",
   "extra": [],
   "fig": "figs/s41467-025-64292-3.jpg",
   "abs": "Recent advancements in spatial transcriptomics technologies have significantly enhanced resolution and throughput, underscoring an urgent need for systematic benchmarking. Here, we generate serial tissue sections from colon adenocarcinoma, hepatocellular carcinoma, and ovarian cancer samples for systematic evaluation. Using these uniformly processed samples, we generate spatial transcriptomics data across four high-throughput platforms with subcellular resolution: Stereo-seq v1.3, Visium HD FFPE, CosMx 6K, and Xenium 5K. To establish ground truth datasets, we profile proteins on tissue sections adjacent to all platforms using CODEX and perform single-cell RNA sequencing on the same samples. Leveraging manual nuclear segmentation and detailed annotations, we systematically assess each platform's performance across capture sensitivity, specificity, diffusion control, cell segmentation, cel…"
@@ -4879,6 +5068,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-06",
   "name": "Giotto Suite",
+  "dir": "数据资源与实验设计",
   "extra": [],
   "starter": true,
   "fig": "figs/s41592-025-02817-w.jpg",
@@ -4902,6 +5092,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-09",
   "new": true,
+  "dir": "预处理与质控",
   "extra": [],
   "fig": "figs/s41467-025-63414-1.jpg"
  },
@@ -4923,6 +5114,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-09",
   "new": true,
+  "dir": "切片整合与三维",
   "extra": [],
   "fig": "figs/advs.202509090.jpg"
  },
@@ -4944,6 +5136,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-08",
   "new": true,
+  "dir": "预处理与质控",
   "extra": [],
   "fig": "figs/s13059-025-03731-2.jpg"
  },
@@ -4965,6 +5158,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-07",
   "new": true,
+  "dir": "细胞组成解析",
   "extra": [],
   "fig": "figs/gkaf865.jpg"
  },
@@ -4985,6 +5179,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-06",
   "name": "GHIST",
+  "dir": "细胞组成解析",
   "extra": [],
   "fig": "figs/s41592-025-02795-z.jpg",
   "abs": "The increased use of spatially resolved transcriptomics provides new biological insights into disease mechanisms. However, the high cost and complexity of these methods are barriers to broader application. Consequently, methods have been created to predict spot-based gene expression from routinely collected histology images. Recent benchmarking showed that current methodologies have limited accuracy and spatial resolution, constraining translational capacity. Here, we introduce GHIST, a deep learning-based framework that predicts spatial gene expression at single-cell resolution by leveraging subcellular spatial transcriptomics and synergistic relationships between multiple layers of biological information. We validated GHIST using public datasets and The Cancer Genome Atlas data, demonstrating its flexibility across different spatial resolutions and superior performance. Our results und…"
@@ -5006,6 +5201,7 @@ const DATA = [
   "note": "工具名未在标题中体现",
   "added": "2026-11-06",
   "name": "拷贝数亚克隆",
+  "dir": "应用与其他模态",
   "extra": [],
   "abs": "Somatic mutations such as copy number alterations accumulate during cancer progression, driving intratumor heterogeneity that impacts therapy effectiveness. Understanding the characteristics and spatial distribution of genetically distinct subclones is essential for unraveling tumor evolution and improving cancer treatment. Here we present Clonalscope, a subclone detection method using copy number profiles, applicable to spatial transcriptomics and single-cell sequencing data. Clonalscope implements a nested Chinese Restaurant Process to identify de novo tumor subclones, which can incorporate prior information from matched bulk DNA sequencing data for improved subclone detection and malignant cell labeling. On single-cell RNA sequencing and single-cell assay for transposase-accessible chromatin using sequencing data from gastrointestinal tumors, Clonalscope successfully labeled malignant…"
  },
@@ -5026,6 +5222,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-06",
   "name": "iSCALE",
+  "dir": "细胞组成解析",
   "extra": [],
   "fig": "figs/s41592-025-02770-8.jpg",
   "abs": "Recent advances in spatial transcriptomics (ST) technologies have transformed our ability to profile gene expression while preserving crucial spatial context within tissues. However, existing ST platforms are constrained by high costs, long turnaround times, low resolution, limited gene coverage and inherently small tissue capture areas, which hinder their broad applications. Here we present iSCALE, a method that reconstructs large-scale, super-resolution gene expression landscapes and automatically annotates cellular-level tissue architecture in samples exceeding capture areas of current ST platforms. The performance of iSCALE was assessed by comprehensive evaluations involving benchmarking experiments, immunohistochemistry staining and manual annotations by pathologists. When applied to multiple sclerosis human brain samples, iSCALE uncovered lesion-associated cellular characteristics …"
@@ -5048,6 +5245,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-19",
   "new": true,
+  "dir": "细胞组成解析",
   "extra": []
  },
  {
@@ -5068,6 +5266,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-09",
   "new": true,
+  "dir": "微环境与通讯",
   "extra": [],
   "fig": "figs/s41467-025-63141-7.jpg"
  },
@@ -5089,6 +5288,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-09",
   "new": true,
+  "dir": "预处理与质控",
   "extra": [],
   "fig": "figs/s41467-025-63185-9.jpg"
  },
@@ -5110,6 +5310,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-09",
   "new": true,
+  "dir": "预处理与质控",
   "extra": [],
   "fig": "figs/s41598-025-08733-5.jpg"
  },
@@ -5131,6 +5332,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-08",
   "new": true,
+  "dir": "预处理与质控",
   "extra": []
  },
  {
@@ -5141,7 +5343,7 @@ const DATA = [
   "name": "DECIPHER",
   "first": "",
   "corr": "",
-  "cat": "多组学解耦",
+  "cat": "解耦表征",
   "subcat": "解耦的细胞嵌入",
   "innov": "在大规模异质空转数据上学解耦的细胞嵌入，分开表示技术噪声与生物学信号。",
   "sig": "",
@@ -5151,6 +5353,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-08",
   "new": true,
+  "dir": "多组学整合",
   "extra": [
    "多组学·垂直整合"
   ],
@@ -5174,6 +5377,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-08",
   "new": true,
+  "dir": "数据资源与实验设计",
   "extra": [],
   "fig": "figs/gkaf870.jpg"
  },
@@ -5195,6 +5399,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-17",
   "new": true,
+  "dir": "细胞组成解析",
   "extra": []
  },
  {
@@ -5215,6 +5420,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-09",
   "new": true,
+  "dir": "细胞组成解析",
   "extra": [],
   "fig": "figs/s41467-025-61142-0.jpg"
  },
@@ -5236,6 +5442,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-09",
   "new": true,
+  "dir": "预处理与质控",
   "extra": [],
   "fig": "figs/s12915-025-02290-z.jpg"
  },
@@ -5257,6 +5464,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-09",
   "new": true,
+  "dir": "预处理与质控",
   "extra": [],
   "fig": "figs/s41467-025-60898-9.jpg"
  },
@@ -5268,7 +5476,7 @@ const DATA = [
   "name": "spaLLM",
   "first": "",
   "corr": "",
-  "cat": "空间多组学整合",
+  "cat": "水平整合",
   "subcat": "大语言模型辅助/空间域分析",
   "innov": "把大语言模型接进多组学空转的空间域分析流程，用语言模型的知识补充特征。",
   "sig": "",
@@ -5278,8 +5486,8 @@ const DATA = [
   "note": "",
   "added": "2026-11-08",
   "new": true,
+  "dir": "多组学整合",
   "extra": [
-   "多组学",
    "多组学·水平整合"
   ]
  },
@@ -5301,6 +5509,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-08",
   "new": true,
+  "dir": "预处理与质控",
   "extra": []
  },
  {
@@ -5321,6 +5530,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-08",
   "new": true,
+  "dir": "细胞组成解析",
   "extra": [],
   "fig": "figs/s13059-025-03608-4.jpg"
  },
@@ -5342,6 +5552,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-08",
   "new": true,
+  "dir": "切片整合与三维",
   "extra": [],
   "fig": "figs/btaf403.jpg"
  },
@@ -5362,6 +5573,7 @@ const DATA = [
   "note": "在线首发 2025-06",
   "added": "2026-11-06",
   "name": "CellNEST",
+  "dir": "微环境与通讯",
   "extra": [],
   "fig": "figs/s41592-025-02721-3.jpg",
   "abs": "Dysregulation of communication between cells mediates complex diseases such as cancer and diabetes; however, detecting cell-cell communication at scale remains one of the greatest challenges in transcriptomics. Most current single-cell RNA sequencing and spatial transcriptomics computational approaches exhibit high false-positive rates, do not detect signals between individual cells and only identify single ligand-receptor communication. To overcome these challenges, we developed Cell Neural Networks on Spatial Transcriptomics (CellNEST) to decipher patterns of communication. Our model introduces a new type of relay-network communication detection that identifies putative ligand-receptor-ligand-receptor communication. CellNEST detects T cell homing signals in human lymph nodes, identifies aggressive cancer communication in lung adenocarcinoma and colorectal cancer, and predicts new patte…"
@@ -5383,6 +5595,7 @@ const DATA = [
   "note": "在线首发 2025-06",
   "added": "2026-11-06",
   "name": "SpotSweeper",
+  "dir": "预处理与质控",
   "extra": [],
   "abs": "Quality control (QC) is a crucial step to ensure the reliability of data obtained from RNA sequencing experiments, including spatially resolved transcriptomics (SRT). Existing QC approaches for SRT that have been adopted from single-cell or single-nucleus RNA sequencing methods are confounded by spatial biology and are inappropriate for SRT data. In addition, no methods currently exist for identifying histological tissue artifacts that are unique to SRT. Here, we introduce SpotSweeper, a spatially aware QC method that leverages local neighborhoods to correct for spatial confounding in order to identify both local outliers and regional artifacts in SRT. Using SpotSweeper on publicly available data, we identify a consistent set of Visium barcoded spots as systematically low quality and demonstrate that SpotSweeper accurately identifies two distinct types of regional artifacts. SpotSweeper …"
  },
@@ -5403,6 +5616,7 @@ const DATA = [
   "note": "在线首发 2025-05",
   "added": "2026-11-06",
   "name": "OmiCLIP / Loki",
+  "dir": "细胞组成解析",
   "extra": [],
   "fig": "figs/s41592-025-02707-1.jpg",
   "abs": "Artificial intelligence has revolutionized computational biology. Recent developments in omics technologies, including single-cell RNA sequencing and spatial transcriptomics, provide detailed genomic data alongside tissue histology. However, current computational models focus on either omics or image analysis, lacking their integration. To address this, we developed OmiCLIP, a visual-omics foundation model linking hematoxylin and eosin images and transcriptomics using tissue patches from Visium data. We transformed transcriptomic data into 'sentences' by concatenating top-expressed gene symbols from each patch. We curated a dataset of 2.2 million paired tissue images and transcriptomic data across 32 organs to train OmiCLIP integrating histology and transcriptomics. Building on OmiCLIP, our Loki platform offers five key functions: tissue alignment, annotation via bulk RNA sequencing or m…"
@@ -5425,6 +5639,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-17",
   "new": true,
+  "dir": "应用与其他模态",
   "extra": []
  },
  {
@@ -5445,6 +5660,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-17",
   "new": true,
+  "dir": "应用与其他模态",
   "extra": []
  },
  {
@@ -5465,6 +5681,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-09",
   "new": true,
+  "dir": "表征学习与空间域",
   "extra": [],
   "fig": "figs/s13059-025-03637-z.jpg"
  },
@@ -5486,6 +5703,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-08",
   "new": true,
+  "dir": "微环境与通讯",
   "extra": [],
   "fig": "figs/s41467-025-60575-x.jpg"
  },
@@ -5506,6 +5724,7 @@ const DATA = [
   "note": "工具名未在标题中体现；在线首发 2025-05",
   "added": "2026-11-06",
   "name": "细胞模拟分割",
+  "dir": "预处理与质控",
   "extra": [],
   "abs": "Single-cell spatial transcriptomics promises a highly detailed view of a cell's transcriptional state and microenvironment, yet inaccurate cell segmentation can render these data murky by misattributing large numbers of transcripts to nearby cells or conjuring nonexistent cells. We adopt methods from ab initio cell simulation, in a method called Proseg (probabilistic segmentation), to rapidly infer morphologically plausible cell boundaries. Benchmarking applied to datasets generated by three commercial platforms shows superior performance and computational efficiency of Proseg when compared to existing methods. We show that improved accuracy in cell segmentation aids greatly in detection of difficult-to-segment tumor-infiltrating immune cells such as neutrophils and T cells. Last, through improvements in our ability to delineate subsets of tumor-infiltrating T cells, we show that CXCL13-…"
  },
@@ -5527,6 +5746,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-09",
   "new": true,
+  "dir": "细胞组成解析",
   "extra": [],
   "fig": "figs/s41467-025-59839-3.jpg"
  },
@@ -5548,6 +5768,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-08",
   "new": true,
+  "dir": "空间差异与轨迹",
   "extra": [],
   "fig": "figs/s13059-025-03588-5.jpg"
  },
@@ -5569,6 +5790,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-08",
   "new": true,
+  "dir": "细胞组成解析",
   "extra": [],
   "fig": "figs/s41590-025-02163-1.jpg"
  },
@@ -5590,6 +5812,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-07",
   "new": true,
+  "dir": "数据资源与实验设计",
   "extra": [],
   "fig": "figs/qzaf002.jpg"
  },
@@ -5611,6 +5834,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-07",
   "new": true,
+  "dir": "细胞组成解析",
   "extra": []
  },
  {
@@ -5632,6 +5856,7 @@ const DATA = [
   "added": "2026-11-06",
   "new": true,
   "extra": [],
+  "dir": "综述",
   "fig": "figs/s41467-025-58989-8.jpg",
   "abs": "Spatial transcriptomics has transformed our understanding of tissue architecture by preserving the spatial context of gene expression patterns. Simultaneously, advances in imaging AI have enabled extraction of morphological features describing the tissue. This review introduces a framework for categorizing methods that combine spatial transcriptomics with tissue morphology, focusing on either translating or integrating morphological features into spatial transcriptomics. Translation involves using morphology to predict gene expression, creating super-resolution maps or inferring genetic information from H&E-stained samples. Integration enriches spatial transcriptomics by identifying morphological features that complement gene expression. We also explore learning strategies and future directions for this emerging field."
  },
@@ -5652,6 +5877,7 @@ const DATA = [
   "note": "在线首发 2025-03",
   "added": "2026-11-06",
   "name": "gsMap",
+  "dir": "数据资源与实验设计",
   "extra": [],
   "fig": "figs/s41586-025-08757-x.jpg",
   "abs": "Depicting spatial distributions of disease-relevant cells is crucial for understanding disease pathology<sup>1,2</sup>. Here we present genetically informed spatial mapping of cells for complex traits (gsMap), a method that integrates spatial transcriptomics data with summary statistics from genome-wide association studies to map cells to human complex traits, including diseases, in a spatially resolved manner. Using embryonic spatial transcriptomics datasets covering 25 organs, we benchmarked gsMap through simulation and by corroborating known trait-associated cells or regions in various organs. Applying gsMap to brain spatial transcriptomics data, we reveal that the spatial distribution of glutamatergic neurons associated with schizophrenia more closely resembles that for cognitive traits than that for mood traits such as depression. The schizophrenia-associated glutamatergic neurons w…"
@@ -5674,6 +5900,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-09",
   "new": true,
+  "dir": "表征学习与空间域",
   "extra": [],
   "fig": "figs/s41467-025-59139-w.jpg"
  },
@@ -5695,6 +5922,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-09",
   "new": true,
+  "dir": "细胞组成解析",
   "extra": [],
   "fig": "figs/s41467-025-58874-4.jpg"
  },
@@ -5706,7 +5934,7 @@ const DATA = [
   "name": "空间表观转录与谱系联合方法",
   "first": "",
   "corr": "",
-  "cat": "空间多组学整合",
+  "cat": "垂直整合",
   "subcat": "表观组+转录组+谱系",
   "innov": "在一套流程里同时测空间表观组、转录组和细胞谱系，把三种信息对齐到同一张切片上。",
   "sig": "",
@@ -5716,8 +5944,8 @@ const DATA = [
   "note": "",
   "added": "2026-11-08",
   "new": true,
+  "dir": "多组学整合",
   "extra": [
-   "多组学",
    "多组学·垂直整合"
   ],
   "fig": "figs/pnas.2424070122.jpg"
@@ -5740,6 +5968,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-08",
   "new": true,
+  "dir": "表征学习与空间域",
   "extra": [],
   "fig": "figs/s41467-025-59448-0.jpg"
  },
@@ -5761,6 +5990,7 @@ const DATA = [
   "note": "BGI 出品",
   "added": "2026-11-06",
   "new": true,
+  "dir": "数据资源与实验设计",
   "extra": [],
   "fig": "figs/s41467-025-58079-9.jpg",
   "abs": "Understanding complex biological systems requires tracing cellular dynamic changes across conditions, time, and space. However, integrating multi-sample data in a unified way to explore cellular heterogeneity remains challenging. Here, we present Stereopy, a flexible framework for modeling and dissecting comparative and spatiotemporal patterns in multi-sample spatial transcriptomics with interactive data visualization. To optimize this framework, we devise a universal container, a scope controller, and an integrative transformer tailored for multi-sample multimodal data storage, management, and processing. Stereopy showcases three representative applications: investigating specific cell communities and genes responsible for pathological changes, detecting spatiotemporal gene patterns by considering spatial and temporal features, and inferring three-dimensional niche-based cell-gene inter…"
@@ -5783,6 +6013,7 @@ const DATA = [
   "note": "在线首发 2025-03",
   "added": "2026-11-06",
   "new": true,
+  "dir": "细胞组成解析",
   "extra": [],
   "fig": "figs/s41592-025-02618-1.jpg",
   "abs": "Advances in spatial profiling technologies are providing insights into how molecular programs are influenced by local signaling and environmental cues. However, cell fate specification and tissue patterning involve the interplay of biochemical and mechanical feedback. Here we develop a computational framework that enables the joint statistical analysis of transcriptional and mechanical signals in the context of spatial transcriptomics. To illustrate the application and utility of the approach, we use spatial transcriptomics data from the developing mouse embryo to infer the forces acting on individual cells, and use these results to identify mechanical, morphometric and gene expression signatures that are predictive of tissue compartment boundaries. In addition, we use geoadditive structural equation modeling to identify gene modules that predict the mechanical behavior of cells in an un…"
@@ -5804,6 +6035,7 @@ const DATA = [
   "note": "共同通讯作者可能还包括 F. J. Theis、O. A. Bayraktar；在线首发 2025-03",
   "added": "2026-11-06",
   "name": "NicheCompass",
+  "dir": "微环境与通讯",
   "extra": [
    "微环境创新"
   ],
@@ -5827,6 +6059,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-06",
   "name": "MESA",
+  "dir": "数据资源与实验设计",
   "extra": [
    "微环境创新"
   ],
@@ -5850,6 +6083,7 @@ const DATA = [
   "note": "在线首发 2025-03",
   "added": "2026-11-06",
   "name": "Spotiphy",
+  "dir": "细胞组成解析",
   "extra": [],
   "fig": "figs/s41592-025-02622-5.jpg",
   "abs": "Spatial transcriptomics (ST) has advanced our understanding of tissue regionalization by enabling the visualization of gene expression within whole-tissue sections, but current approaches remain plagued by the challenge of achieving single-cell resolution without sacrificing whole-genome coverage. Here we present Spotiphy (spot imager with pseudo-single-cell-resolution histology), a computational toolkit that transforms sequencing-based ST data into single-cell-resolved whole-transcriptome images. Spotiphy delivers the most precise cellular proportions in extensive benchmarking evaluations. Spotiphy-derived inferred single-cell profiles reveal astrocyte and disease-associated microglia regional specifications in Alzheimer's disease and healthy mouse brains. Spotiphy identifies multiple spatial domains and alterations in tumor-tumor microenvironment interactions in human breast ST data. S…"
@@ -5871,6 +6105,7 @@ const DATA = [
   "note": "工具名未在标题中体现；在线首发 2025-03",
   "added": "2026-11-06",
   "name": "Xenium 质控流程",
+  "dir": "预处理与质控",
   "extra": [],
   "fig": "figs/s41592-025-02617-2.jpg",
   "abs": "The Xenium In Situ platform is a new spatial transcriptomics product commercialized by 10x Genomics, capable of mapping hundreds of genes in situ at subcellular resolution. Given the multitude of commercially available spatial transcriptomics technologies, recommendations in choice of platform and analysis guidelines are increasingly important. Herein, we explore 25 Xenium datasets generated from multiple tissues and species, comparing scalability, resolution, data quality, capacities and limitations with eight other spatially resolved transcriptomics technologies and commercial platforms. In addition, we benchmark the performance of multiple open-source computational tools, when applied to Xenium datasets, in tasks including preprocessing, cell segmentation, selection of spatially variable features and domain identification. This study serves as an independent analysis of the performanc…"
@@ -5883,7 +6118,7 @@ const DATA = [
   "name": "染色质转录蛋白联合",
   "first": "Peng Guo",
   "corr": "",
-  "cat": "空间多组学整合",
+  "cat": "垂直整合",
   "subcat": "三种模态同位测量",
   "innov": "在同一张切片上同时测染色质特征、转录组和蛋白，实现三模态的原位联合测量。",
   "sig": "把表观、表达和蛋白三层信息放到同一空间坐标上比较。",
@@ -5893,8 +6128,8 @@ const DATA = [
   "note": "",
   "added": "2026-11-09",
   "new": true,
+  "dir": "多组学整合",
   "extra": [
-   "多组学",
    "多组学·垂直整合"
   ],
   "fig": "figs/s41592-024-02576-0.jpg"
@@ -5917,6 +6152,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-09",
   "new": true,
+  "dir": "表征学习与空间域",
   "extra": [],
   "fig": "figs/bbaf086.jpg"
  },
@@ -5928,7 +6164,7 @@ const DATA = [
   "name": "SIMVI",
   "first": "",
   "corr": "",
-  "cat": "多组学解耦",
+  "cat": "解耦表征",
   "subcat": "解耦内在与空间诱导的细胞状态",
   "innov": "把细胞的状态拆成“自身固有的”和“被空间环境诱导出来的”两部分分别建模。",
   "sig": "",
@@ -5938,6 +6174,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-08",
   "new": true,
+  "dir": "多组学整合",
   "extra": [
    "多组学·垂直整合"
   ],
@@ -5961,6 +6198,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-07",
   "new": true,
+  "dir": "表征学习与空间域",
   "extra": [],
   "fig": "figs/gkaf251.jpg"
  },
@@ -5982,6 +6220,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-06",
   "new": true,
+  "dir": "细胞组成解析",
   "extra": [],
   "fig": "figs/s42003-025-07942-y.jpg",
   "abs": "Single-cell RNA sequencing (scRNA-seq) is a powerful tool for characterizing tumor heterogeneity, yet accurately identifying malignant cells remains challenging. Here, we propose scMalignantFinder, a machine learning tool specifically designed to distinguish malignant cells from their normal counterparts using a data- and knowledge-driven strategy. To develop the tool, multiple cancer datasets were collected, and the initially annotated malignant cells were calibrated using nine carefully curated pan-cancer gene signatures, resulting in over 400,000 single-cell transcriptomes for training. The union of differentially expressed genes across datasets was taken as the features for model construction to comprehensively capture tumor transcriptional diversity. scMalignantFinder outperformed existing automated methods across two gold-standard and eleven patient-derived scRNA-seq datasets. The …"
@@ -5993,7 +6232,7 @@ const DATA = [
   "tool": "MISO",
   "first": "Kyle Coleman",
   "corr": "Kyle Coleman; Jian Hu; Mingyao Li",
-  "cat": "空间多组学整合",
+  "cat": "垂直整合",
   "subcat": "多模态空间组学联合建模",
   "innov": "用多模态变分自编码器联合建模空间转录组与组织学图像等模态，学习共享隐空间并支持 spot 级预测与插补。",
   "sig": "为多模态空间数据提供统一建模框架，提升组织结构解析能力。",
@@ -6003,8 +6242,8 @@ const DATA = [
   "note": "在线首发 2025-01",
   "added": "2026-11-06",
   "name": "MISO",
+  "dir": "多组学整合",
   "extra": [
-   "多组学",
    "多组学·垂直整合"
   ],
   "abs": "Spatial molecular profiling has provided biomedical researchers valuable opportunities to better understand the relationship between cellular localization and tissue function. Effectively modeling multimodal spatial omics data is crucial for understanding tissue complexity and underlying biology. Furthermore, improvements in spatial resolution have led to the advent of technologies that can generate spatial molecular data with subcellular resolution, requiring the development of computationally efficient methods that can handle the resulting large-scale datasets. MISO (MultI-modal Spatial Omics) is a versatile algorithm for feature extraction and clustering, capable of integrating multiple modalities from diverse spatial omics experiments with high spatial resolution. Its effectiveness is demonstrated across various datasets, encompassing gene expression, protein expression, epigenetics,…"
@@ -6027,6 +6266,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-17",
   "new": true,
+  "dir": "空间差异与轨迹",
   "extra": []
  },
  {
@@ -6047,6 +6287,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-09",
   "new": true,
+  "dir": "预处理与质控",
   "extra": [],
   "fig": "figs/s41592-024-02513-1.jpg"
  },
@@ -6068,6 +6309,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-08",
   "new": true,
+  "dir": "微环境与通讯",
   "extra": [],
   "fig": "figs/s41467-025-57029-9.jpg"
  },
@@ -6089,6 +6331,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-08",
   "new": true,
+  "dir": "表征学习与空间域",
   "extra": [],
   "fig": "figs/s13059-025-03489-7.jpg"
  },
@@ -6110,6 +6353,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-07",
   "new": true,
+  "dir": "细胞组成解析",
   "extra": [],
   "fig": "figs/s13073-025-01442-8.jpg"
  },
@@ -6131,6 +6375,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-07",
   "new": true,
+  "dir": "空间差异与轨迹",
   "extra": [],
   "fig": "figs/s41467-025-57117-w.jpg"
  },
@@ -6142,7 +6387,7 @@ const DATA = [
   "name": "SIMO",
   "first": "Peng Yang",
   "corr": "Xiaohui Fan",
-  "cat": "空间多组学整合",
+  "cat": "垂直整合",
   "subcat": "概率对齐/多模态单细胞整合",
   "innov": "通过概率对齐做空间整合，不止整合空转与 scRNA-seq，还能把染色质可及性、DNA 甲基化等未在空间上共同测过的单细胞模态整合进来。",
   "sig": "能刻画跨多个组学层的细胞拓扑模式与调控方式，揭示多模态空间异质性。",
@@ -6152,9 +6397,8 @@ const DATA = [
   "note": "",
   "added": "2026-11-06",
   "new": true,
-  "extra": [
-   "多组学"
-  ],
+  "dir": "多组学整合",
+  "extra": [],
   "fig": "figs/s41467-025-56523-4.jpg",
   "abs": "Technical limitations in spatial and single-cell omics sequencing pose challenges for capturing and describing multimodal information at the spatial scale. To address this, we develop SIMO, a computational method designed for the Spatial Integration of Multi-Omics datasets through probabilistic alignment. Unlike previous tools, SIMO not only integrates spatial transcriptomics with single-cell RNA-seq but expands beyond, enabling integration across multiple single-cell modalities, such as chromatin accessibility and DNA methylation, which have not been co-profiled spatially before. We benchmark SIMO on simulated datasets, demonstrating its high accuracy and robustness. Further application on biological datasets reveals SIMO's ability to detect topological patterns of cells and their regulatory modes across multiple omics layers. Through comprehensive analysis of real-world data, SIMO unco…"
  },
@@ -6176,6 +6420,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-06",
   "new": true,
+  "dir": "细胞组成解析",
   "extra": [],
   "fig": "figs/s41467-025-56618-y.jpg",
   "abs": "Spatial transcriptomics has enabled the quantification of gene expression at spatial coordinates across a tissue, offering crucial insights into molecular underpinnings of diseases. In light of this, several methods predicting spatial gene expression from paired histology images have provided the opportunity to enhance the utility of obtainable and cost-effective haematoxylin-and-eosin-stained histology images. To this end, we conduct a comprehensive benchmarking study encompassing eleven methods for predicting spatial gene expression with histology images. These methods are reproduced and evaluated using five Spatially Resolved Transcriptomics datasets, followed by external validation using The Cancer Genome Atlas data. Our evaluation incorporates diverse metrics which capture the performance of predicted gene expression, model generalisability, translational potential, usability and co…"
@@ -6197,6 +6442,7 @@ const DATA = [
   "note": "在线首发 2025-01",
   "added": "2026-11-06",
   "name": "GASTON",
+  "dir": "表征学习与空间域",
   "extra": [],
   "abs": "Spatially resolved transcriptomics technologies provide high-throughput measurements of gene expression in a tissue slice, but the sparsity of these data complicates analysis of spatial gene expression patterns. We address this issue by deriving a topographic map of a tissue slice-analogous to a map of elevation in a landscape-using a quantity called the isodepth. Contours of constant isodepths enclose domains with distinct cell type composition, while gradients of the isodepth indicate spatial directions of maximum change in expression. We develop GASTON (gradient analysis of spatial transcriptomics organization with neural networks), an unsupervised and interpretable deep learning algorithm that simultaneously learns the isodepth, spatial gradients and piecewise linear expression functions that model both continuous gradients and discontinuous variation in gene expression. We show that…"
  },
@@ -6217,6 +6463,7 @@ const DATA = [
   "note": "在线首发 2024-04",
   "added": "2026-11-06",
   "name": "COVET + ENVI",
+  "dir": "微环境与通讯",
   "extra": [
    "微环境创新"
   ],
@@ -6240,6 +6487,7 @@ const DATA = [
   "note": "在线首发 2024-03",
   "added": "2026-11-06",
   "name": "Starfysh",
+  "dir": "细胞组成解析",
   "extra": [],
   "fig": "figs/s41587-024-02173-8.jpg",
   "abs": "Spatially resolved gene expression profiling provides insight into tissue organization and cell-cell crosstalk; however, sequencing-based spatial transcriptomics (ST) lacks single-cell resolution. Current ST analysis methods require single-cell RNA sequencing data as a reference for rigorous interpretation of cell states, mostly do not use associated histology images and are not capable of inferring shared neighborhoods across multiple tissues. Here we present Starfysh, a computational toolbox using a deep generative model that incorporates archetypal analysis and any known cell type markers to characterize known or new tissue-specific cell states without a single-cell reference. Starfysh improves the characterization of spatial dynamics in complex tissues using histology images and enables the comparison of niches as spatial hubs across tissues. Integrative analysis of primary estrogen …"
@@ -6261,6 +6509,7 @@ const DATA = [
   "note": "工具名未在标题中体现；在线首发 2024-12",
   "added": "2026-11-06",
   "name": "空间衰老时钟",
+  "dir": "表征学习与空间域",
   "extra": [],
   "fig": "figs/s41586-024-08334-8.jpg",
   "abs": "Old age is associated with a decline in cognitive function and an increase in neurodegenerative disease risk<sup>1</sup>. Brain ageing is complex and is accompanied by many cellular changes<sup>2</sup>. Furthermore, the influence that aged cells have on neighbouring cells and how this contributes to tissue decline is unknown. More generally, the tools to systematically address this question in ageing tissues have not yet been developed. Here we generate a spatially resolved single-cell transcriptomics brain atlas of 4.2 million cells from 20 distinct ages across the adult lifespan and across two rejuvenating interventions-exercise and partial reprogramming. We build spatial ageing clocks, machine learning models trained on this spatial transcriptomics atlas, to identify spatial and cell-type-specific transcriptomic fingerprints of ageing, rejuvenation and disease, including for rare cell…"
@@ -6283,6 +6532,7 @@ const DATA = [
   "note": "",
   "added": "2026-12-12",
   "new": true,
+  "dir": "综述",
   "extra": []
  },
  {
@@ -6303,6 +6553,7 @@ const DATA = [
   "note": "",
   "added": "2026-12-12",
   "new": true,
+  "dir": "综述",
   "extra": [],
   "fig": "figs/s41592-025-02721-3.jpg",
   "abs": "Dysregulation of communication between cells mediates complex diseases such as cancer and diabetes; however, detecting cell-cell communication at scale remains one of the greatest challenges in transcriptomics. Most current single-cell RNA sequencing and spatial transcriptomics computational approaches exhibit high false-positive rates, do not detect signals between individual cells and only identify single ligand-receptor communication. To overcome these challenges, we developed Cell Neural Networks on Spatial Transcriptomics (CellNEST) to decipher patterns of communication. Our model introduces a new type of relay-network communication detection that identifies putative ligand-receptor-ligand-receptor communication. CellNEST detects T cell homing signals in human lymph nodes, identifies aggressive cancer communication in lung adenocarcinoma and colorectal cancer, and predicts new patte…"
@@ -6325,6 +6576,7 @@ const DATA = [
   "note": "",
   "added": "2026-12-12",
   "new": true,
+  "dir": "综述",
   "extra": []
  },
  {
@@ -6345,6 +6597,7 @@ const DATA = [
   "note": "",
   "added": "2026-12-12",
   "new": true,
+  "dir": "综述",
   "extra": []
  },
  {
@@ -6365,6 +6618,7 @@ const DATA = [
   "note": "",
   "added": "2026-12-12",
   "new": true,
+  "dir": "综述",
   "extra": []
  },
  {
@@ -6385,6 +6639,7 @@ const DATA = [
   "note": "",
   "added": "2026-12-12",
   "new": true,
+  "dir": "综述",
   "extra": []
  },
  {
@@ -6405,6 +6660,7 @@ const DATA = [
   "note": "",
   "added": "2026-12-12",
   "new": true,
+  "dir": "综述",
   "extra": []
  },
  {
@@ -6425,6 +6681,7 @@ const DATA = [
   "note": "",
   "added": "2026-12-12",
   "new": true,
+  "dir": "综述",
   "extra": [],
   "fig": "figs/s41467-025-64292-3.jpg",
   "abs": "Recent advancements in spatial transcriptomics technologies have significantly enhanced resolution and throughput, underscoring an urgent need for systematic benchmarking. Here, we generate serial tissue sections from colon adenocarcinoma, hepatocellular carcinoma, and ovarian cancer samples for systematic evaluation. Using these uniformly processed samples, we generate spatial transcriptomics data across four high-throughput platforms with subcellular resolution: Stereo-seq v1.3, Visium HD FFPE, CosMx 6K, and Xenium 5K. To establish ground truth datasets, we profile proteins on tissue sections adjacent to all platforms using CODEX and perform single-cell RNA sequencing on the same samples. Leveraging manual nuclear segmentation and detailed annotations, we systematically assess each platform's performance across capture sensitivity, specificity, diffusion control, cell segmentation, cel…"
@@ -6447,6 +6704,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-18",
   "new": true,
+  "dir": "预处理与质控",
   "extra": []
  },
  {
@@ -6467,6 +6725,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-09",
   "new": true,
+  "dir": "细胞组成解析",
   "extra": [],
   "fig": "figs/s12859-025-06054-y.jpg"
  },
@@ -6488,6 +6747,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-09",
   "new": true,
+  "dir": "预处理与质控",
   "extra": [],
   "fig": "figs/smtd.202400975.jpg"
  },
@@ -6509,6 +6769,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-07",
   "new": true,
+  "dir": "细胞组成解析",
   "extra": [],
   "fig": "figs/0008-5472.can-24-1472.jpg"
  },
@@ -6530,6 +6791,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-06",
   "new": true,
+  "dir": "表征学习与空间域",
   "extra": [],
   "fig": "figs/s41467-025-56276-0.jpg",
   "abs": "Spatial transcriptomics is an essential application for investigating cellular structures and interactions and requires multimodal information to precisely study spatial domains. Here, we propose STAIG, a deep-learning model that integrates gene expression, spatial coordinates, and histological images using graph-contrastive learning coupled with high-performance feature extraction. STAIG can integrate tissue slices without prealignment and remove batch effects. Moreover, it is designed to accept data acquired from various platforms, with or without histological images. By performing extensive benchmarks, we demonstrate the capability of STAIG to recognize spatial regions with high precision and uncover new insights into tumor microenvironments, highlighting its promising potential in deciphering spatial biological intricates."
@@ -6551,6 +6813,7 @@ const DATA = [
   "note": "在线首发 2024-09",
   "added": "2026-11-06",
   "name": "Vitessce",
+  "dir": "数据资源与实验设计",
   "extra": [],
   "fig": "figs/s41592-024-02436-x.jpg",
   "abs": "Multiomics technologies with single-cell and spatial resolution make it possible to measure thousands of features across millions of cells. However, visual analysis of high-dimensional transcriptomic, proteomic, genome-mapped and imaging data types simultaneously remains a challenge. Here we describe Vitessce, an interactive web-based visualization framework for exploration of multimodal and spatially resolved single-cell data. We demonstrate integrative visualization of millions of data points, including cell-type annotations, gene expression quantities, spatially resolved transcripts and cell segmentations, across multiple coordinated views. The open-source software is available at http://vitessce.io ."
@@ -6572,6 +6835,7 @@ const DATA = [
   "note": "短篇报道（Letter）",
   "added": "2026-11-06",
   "name": "WebAtlas",
+  "dir": "数据资源与实验设计",
   "extra": []
  },
  {
@@ -6591,6 +6855,7 @@ const DATA = [
   "note": "在线首发 2024-03",
   "added": "2026-11-06",
   "name": "SpatialData",
+  "dir": "数据资源与实验设计",
   "extra": [],
   "fig": "figs/s41592-024-02212-x.jpg",
   "abs": "Spatially resolved omics technologies are transforming our understanding of biological tissues. However, the handling of uni- and multimodal spatial omics datasets remains a challenge owing to large data volumes, heterogeneity of data types and the lack of flexible, spatially aware data structures. Here we introduce SpatialData, a framework that establishes a unified and extensible multiplatform file-format, lazy representation of larger-than-memory data, transformations and alignment to common coordinate systems. SpatialData facilitates spatial annotations and cross-modal aggregation and analysis, the utility of which is illustrated in the context of multiple vignettes, including integrative analysis on a multimodal Xenium and Visium breast cancer study."
@@ -6614,6 +6879,7 @@ const DATA = [
   "added": "2026-11-06",
   "new": true,
   "id": 338,
+  "dir": "综述",
   "extra": []
  },
  {
@@ -6635,6 +6901,7 @@ const DATA = [
   "added": "2026-11-06",
   "new": true,
   "id": 337,
+  "dir": "综述",
   "extra": [],
   "fig": "figs/bbaf136.jpg"
  },
@@ -6657,6 +6924,7 @@ const DATA = [
   "added": "2026-11-06",
   "new": true,
   "id": 335,
+  "dir": "综述",
   "extra": [],
   "fig": "figs/j.tig.2025.05.002.jpg"
  },
@@ -6679,6 +6947,7 @@ const DATA = [
   "added": "2026-11-06",
   "new": true,
   "id": 334,
+  "dir": "综述",
   "extra": [],
   "fig": "figs/bbaf280.jpg"
  },
@@ -6701,6 +6970,7 @@ const DATA = [
   "added": "2026-11-06",
   "new": true,
   "id": 333,
+  "dir": "综述",
   "extra": [],
   "fig": "figs/ijms26093949.jpg"
  },
@@ -6723,6 +6993,7 @@ const DATA = [
   "added": "2026-11-06",
   "new": true,
   "id": 332,
+  "dir": "综述",
   "extra": [],
   "fig": "figs/gkaf536.jpg"
  },
@@ -6745,6 +7016,7 @@ const DATA = [
   "added": "2026-11-06",
   "new": true,
   "id": 325,
+  "dir": "预处理与质控",
   "extra": [],
   "fig": "figs/s13059-025-03796-z.jpg"
  },
@@ -6767,6 +7039,7 @@ const DATA = [
   "added": "2026-11-06",
   "new": true,
   "id": 324,
+  "dir": "预处理与质控",
   "extra": [],
   "fig": "figs/s12859-025-06044-0.jpg"
  },
@@ -6789,6 +7062,7 @@ const DATA = [
   "added": "2026-11-06",
   "new": true,
   "id": 323,
+  "dir": "预处理与质控",
   "extra": [],
   "fig": "figs/btaf131.jpg"
  },
@@ -6811,6 +7085,7 @@ const DATA = [
   "added": "2026-11-06",
   "new": true,
   "id": 322,
+  "dir": "预处理与质控",
   "extra": [],
   "fig": "figs/s13059-025-03543-4.jpg"
  },
@@ -6833,6 +7108,7 @@ const DATA = [
   "abs": "Simultaneous profiling of spatial transcriptomics (ST) and spatial metabolomics (SM) on the same or adjacent tissue sections offers a revolutionary approach to decode tissue microenvironment and identify potential therapeutic targets for cancer immunotherapy. Unlike other spatial omics, cross-modal integration of ST and SM data is challenging due to differences in feature distributions of transcript counts and metabolite intensities, and inherent disparities in spatial morphology and resolution. Furthermore, cross-sample integration is essential for capturing spatial consensus and heterogeneous patterns but is often complicated by batch effects. Here, we introduce SpatialMETA, a conditional variational autoencoder (CVAE)-based framework for cross-modal and cross-sample integration of ST and SM data. SpatialMETA employs tailored decoders and loss functions to enhance modality fusion, batc…",
   "added": "2026-11-06",
   "new": true,
+  "dir": "微环境与通讯",
   "extra": [],
   "fig": "figs/s41467-025-63915-z.jpg"
  },
@@ -6855,6 +7131,7 @@ const DATA = [
   "abs": "Recent advancements in biological technologies have enabled the measurement of spatially resolved multi-omics data, yet computational algorithms for this purpose are scarce. Existing tools target either single omics or lack spatial integration. We generate a graph neural network algorithm named COSMOS to address this gap and demonstrated the superior performance of COSMOS in domain segmentation, visualization, and spatiotemporal map for spatially resolved multi-omics data integration tasks.",
   "added": "2026-11-06",
   "new": true,
+  "dir": "预处理与质控",
   "extra": [],
   "fig": "figs/s41467-024-55204-y.jpg"
  },
@@ -6877,6 +7154,7 @@ const DATA = [
   "abs": "Advancements in spatial omics permit spatially resolved measurements across several biological modalities. The high cost of acquiring co-profiled multimodal data limits the analysis. This underscores the necessity for computational methods to integrate unpaired spatial multi-omics data and perform cross-modal predictions on single-modality data. The integration of spatial omics is challenging due to typically low signal-to-noise ratios. Here we introduce SWITCH (Spatially Weighted Multi-omics Integration and Cross-modal Translation with Cycle-mapping Harmonization), a deep generative model for spatial multi-omics integration. SWITCH presents a cycle-mapping mechanism that produces dependable cross-modal translations without requiring additional paired data. These cross-modal translations function as pseudo-pairs to provide supplementary signals. Systematic evaluations demonstrate that SW…",
   "added": "2026-11-06",
   "new": true,
+  "dir": "空间差异与轨迹",
   "extra": [],
   "fig": "figs/s43588-025-00891-w.jpg"
  },
@@ -6888,7 +7166,7 @@ const DATA = [
   "name": "Causal disentanglement for single-cell representations and…",
   "first": "Gao Y",
   "corr": "",
-  "cat": "多组学解耦",
+  "cat": "解耦表征",
   "subcat": "讨论班记录",
   "innov": "用因果解耦学习得到更可解释的单细胞表征。",
   "sig": "",
@@ -6899,6 +7177,7 @@ const DATA = [
   "abs": "Conducting disentanglement learning on single-cell omics data offers a promising alternative to traditional black-box representation learning by separating the semantic concepts embedded in a biological process. We present CausCell, which incorporates the factual information about causal relationships among disentangled concepts within a diffusion model to generate more reliable disentangled cellular representations, with the aim of increasing the explainability, generalizability and controllability of single-cell data, including spatial-temporal omics data, relative to those of the existing black-box representation learning models. Two quantitative evaluation scenarios, i.e., disentanglement and reconstruction, are presented to conduct the first comprehensive single-cell disentanglement learning benchmark, which demonstrates that CausCell outperforms the state-of-the-art methods in both…",
   "added": "2026-11-06",
   "new": true,
+  "dir": "多组学整合",
   "extra": [
    "多组学·垂直整合"
   ],
@@ -6923,6 +7202,7 @@ const DATA = [
   "abs": "RNA velocity has emerged as a powerful tool to interpret transcriptional dynamics and infer trajectory from snapshot datasets. However, current methods fail to utilize the spatial information inherent in spatial transcriptomics and lack scalability in multi-batch datasets. Here, we introduce spVelo, a scalable framework for RNA velocity inference of multi-batch spatial transcriptomics data. spVelo supports several downstream applications, including uncertainty quantification, complex trajectory pattern discovery, driver marker identification, gene regulatory network inference, and temporal cell-cell communication inference. spVelo has the potential to provide deeper insights into complex tissue organization and underscore biological mechanisms based on spatially resolved patterns.",
   "added": "2026-11-06",
   "new": true,
+  "dir": "微环境与通讯",
   "extra": [],
   "fig": "figs/s13059-025-03701-8.jpg"
  },
@@ -6945,6 +7225,7 @@ const DATA = [
   "abs": "Solid tumors are spatially heterogeneous in their genetic, molecular, and cellular composition, but recent spatial profiling studies have mostly charted genetic and RNA variation in tumors separately. To leverage the potential of RNA to identify copy number alterations (CNAs), we develop SlideCNA, a computational tool to extract CNA signals from sparse spatial transcriptomics data with near single cellular resolution. SlideCNA uses expression-aware spatial binning to overcome sparsity limitations while maintaining spatial signal to recover CNA patterns. We test SlideCNA on simulated and real Slide-seq data of (metastatic) breast cancer and demonstrate its potential for spatial subclone detection.",
   "added": "2026-11-06",
   "new": true,
+  "dir": "应用与其他模态",
   "extra": [],
   "fig": "figs/s13059-025-03573-y.jpg"
  },
@@ -6967,6 +7248,7 @@ const DATA = [
   "abs": "The multicellular coordination that underlies tissue homeostasis and disease progression is of fundamental interest<sup>1-5</sup>. However, how diverse cell types are organized within tissue niches for cohesive functioning remains largely unknown. Here we systematically characterized cross-tissue coordinated cellular modules in healthy tissues, uncovering their spatiotemporal dynamics and phenotypic associations, and examined their rewiring in cancer. We first compiled a comprehensive single-cell transcriptomic atlas from 35 human tissues, revealing substantial inter-tissue variability in cellular composition. By leveraging covariance in cellular abundance, we identified 12 cellular modules with distinct cellular compositions, tissue prevalences and spatial organizations, and demonstrated coordinated intercellular communication within cellular modules using in situ spatial and in vivo pe…",
   "added": "2026-11-06",
   "new": true,
+  "dir": "微环境与通讯",
   "extra": [],
   "fig": "figs/s41586-025-09053-4.jpg"
  },
@@ -6989,6 +7271,7 @@ const DATA = [
   "abs": "An essential task in spatial transcriptomics is identifying spatially variable genes (SVGs). Here, we present Celina, a statistical method for systematically detecting cell type-specific SVGs (ct-SVGs)-a subset of SVGs exhibiting distinct spatial expression patterns within specific cell types. Celina utilizes a spatially varying coefficient model to accurately capture each gene's spatial expression pattern in relation to the distribution of cell types across tissue locations, ensuring effective type I error control and high power. Celina proves powerful compared to existing methods in single-cell resolution spatial transcriptomics and stands as the only effective solution for spot-resolution spatial transcriptomics. Applied to five real datasets, Celina uncovers ct-SVGs associated with tumor progression and patient survival in lung cancer, identifies metagenes with unique spatial pattern…",
   "added": "2026-11-06",
   "new": true,
+  "dir": "空间差异与轨迹",
   "extra": [],
   "fig": "figs/s41467-025-56280-4.jpg"
  },
@@ -7011,6 +7294,7 @@ const DATA = [
   "abs": "Inferring cell spatial profiles from histology images is critical for cancer diagnosis and treatment in clinical settings. In this study, we report a weakly-supervised deep-learning method, HistoCell, to directly infer super-resolution cell spatial profiles consisting of cell types, cell states and their spatial network from histology images at the single-nucleus-level. Benchmark analysis demonstrates that HistoCell robustly achieves state-of-the-art performance in terms of cell type/states prediction solely from histology images across multiple cancer tissues. HistoCell can significantly enhance the deconvolution accuracy for the spatial transcriptomics data and enable accurate annotation of subtle cancer tissue architectures. Moreover, HistoCell is applied to de novo discovery of clinically relevant spatial organization indicators, including prognosis and drug response biomarkers, acro…",
   "added": "2026-11-06",
   "new": true,
+  "dir": "细胞组成解析",
   "extra": [],
   "fig": "figs/s41467-025-57072-6.jpg"
  },
@@ -7033,6 +7317,7 @@ const DATA = [
   "abs": "We present SMART, a marker gene-assisted deconvolution method that simultaneously estimates cell-type proportions and expression profiles for spatial transcriptomics spots.",
   "added": "2026-11-07",
   "new": true,
+  "dir": "细胞组成解析",
   "extra": [],
   "fig": "figs/s13059-024-03441-1.jpg"
  },
@@ -7053,6 +7338,7 @@ const DATA = [
   "note": "工具名未在标题中体现；在线首发 2024-11",
   "added": "2026-11-06",
   "name": "探针集选择",
+  "dir": "数据资源与实验设计",
   "extra": [],
   "fig": "figs/s41592-024-02496-z.jpg",
   "abs": "Targeted spatial transcriptomic methods capture the topology of cell types and states in tissues at single-cell and subcellular resolution by measuring the expression of a predefined set of genes. The selection of an optimal set of probed genes is crucial for capturing the spatial signals present in a tissue. This requires selecting the most informative, yet minimal, set of genes to profile (gene set selection) for which it is possible to build probes (probe design). However, current selections often rely on marker genes, precluding them from detecting continuous spatial signals or new states. We present Spapros, an end-to-end probe set selection pipeline that optimizes both gene set specificity for cell type identification and within-cell type expression variation to resolve spatially distinct populations while considering prior knowledge as well as probe design and expression constrain…"
@@ -7077,6 +7363,7 @@ const DATA = [
   "id": 146,
   "platform": "Python",
   "model": "Transformer",
+  "dir": "表征学习与空间域",
   "extra": [],
   "fig": "figs/bbae523.jpg"
  },
@@ -7097,6 +7384,7 @@ const DATA = [
   "note": "在线首发 2024-10",
   "added": "2026-11-06",
   "name": "STAMP",
+  "dir": "表征学习与空间域",
   "extra": [],
   "fig": "figs/s41592-024-02463-8.jpg",
   "abs": "Spatial transcriptomics produces high-dimensional gene expression measurements with spatial context. Obtaining a biologically meaningful low-dimensional representation of such data is crucial for effective interpretation and downstream analysis. Here, we present Spatial Transcriptomics Analysis with topic Modeling to uncover spatial Patterns (STAMP), an interpretable spatially aware dimension reduction method built on a deep generative model that returns biologically relevant, low-dimensional spatial topics and associated gene modules. STAMP can analyze data ranging from a single section to multiple sections and from different technologies to time-series data, returning topics matching known biological domains and associated gene modules containing established markers highly ranked within. In a lung cancer sample, STAMP delineated cell states with supporting markers at a higher resolutio…"
@@ -7121,6 +7409,7 @@ const DATA = [
   "id": 185,
   "platform": "R",
   "model": "probabilistic-based",
+  "dir": "细胞组成解析",
   "extra": [],
   "fig": "figs/gkae876.jpg"
  },
@@ -7144,6 +7433,7 @@ const DATA = [
   "id": 170,
   "platform": "R",
   "model": "Statistics(hierarchical hidden Markov random field model)",
+  "dir": "切片整合与三维",
   "extra": [],
   "fig": "figs/btae611.jpg"
  },
@@ -7164,6 +7454,7 @@ const DATA = [
   "note": "在线首发 2024-09",
   "added": "2026-11-06",
   "name": "FICTURE",
+  "dir": "表征学习与空间域",
   "extra": [],
   "abs": "Spatial transcriptomics (ST) technologies have advanced to enable transcriptome-wide gene expression analysis at submicron resolution over large areas. However, analysis of high-resolution ST is often challenged by complex tissue structure, where existing cell segmentation methods struggle due to the irregular cell sizes and shapes, and by the absence of segmentation-free methods scalable to whole-transcriptome analysis. Here we present FICTURE (Factor Inference of Cartographic Transcriptome at Ultra-high REsolution), a segmentation-free spatial factorization method that can handle transcriptome-wide data labeled with billions of submicron-resolution spatial coordinates and is compatible with both sequencing-based and imaging-based ST data. FICTURE uses the multilayered Dirichlet model for stochastic variational inference of pixel-level spatial factors, and is orders of magnitude more ef…"
  },
@@ -7184,6 +7475,7 @@ const DATA = [
   "note": "工具名未在标题中体现；在线首发 2024-09",
   "added": "2026-11-06",
   "name": "CAST",
+  "dir": "切片整合与三维",
   "extra": [],
   "abs": "Spatial omics technologies characterize tissue molecular properties with spatial information, but integrating and comparing spatial data across different technologies and modalities is challenging. A comparative analysis tool that can search, match and visualize both similarities and differences of molecular features in space across multiple samples is lacking. To address this, we introduce CAST (cross-sample alignment of spatial omics), a deep graph neural network-based method enabling spatial-to-spatial searching and matching at the single-cell level. CAST aligns tissues based on intrinsic similarities of spatial molecular features and reconstructs spatially resolved single-cell multi-omic profiles. CAST further allows spatially resolved differential analysis (∆Analysis) to pinpoint and visualize disease-associated molecular pathways and cell-cell interactions and single-cell relative …"
  },
@@ -7204,6 +7496,7 @@ const DATA = [
   "note": "工具名未在标题中体现；在线首发 2024-09",
   "added": "2026-11-06",
   "name": "Spacia",
+  "dir": "微环境与通讯",
   "extra": [],
   "abs": "Cell-cell communication (CCC) is essential to how life forms and functions. However, accurate, high-throughput mapping of how expression of all genes in one cell affects expression of all genes in another cell is made possible only recently through the introduction of spatially resolved transcriptomics (SRT) technologies, especially those that achieve single-cell resolution. Nevertheless, substantial challenges remain to analyze such highly complex data properly. Here, we introduce a multiple-instance learning framework, Spacia, to detect CCCs from data generated by SRTs, by uniquely exploiting their spatial modality. We highlight Spacia's power to overcome fundamental limitations of popular analytical tools for inference of CCCs, including losing single-cell resolution, limited to ligand-receptor relationships and prior interaction databases, high false positive rates and, most importan…"
  },
@@ -7224,6 +7517,7 @@ const DATA = [
   "note": "工具名未在标题中体现；在线首发 2024-08",
   "added": "2026-11-06",
   "name": "FlowSig",
+  "dir": "微环境与通讯",
   "extra": [],
   "fig": "figs/s41592-024-02380-w.jpg",
   "abs": "From single-cell RNA-sequencing (scRNA-seq) and spatial transcriptomics (ST), one can extract high-dimensional gene expression patterns that can be described by intercellular communication networks or decoupled gene modules. These two descriptions of information flow are often assumed to occur independently. However, intercellular communication drives directed flows of information that are mediated by intracellular gene modules, in turn triggering outflows of other signals. Methodologies to describe such intercellular flows are lacking. We present FlowSig, a method that infers communication-driven intercellular flows from scRNA-seq or ST data using graphical causal modeling and conditional independence. We benchmark FlowSig using newly generated experimental cortical organoid data and synthetic data generated from mathematical modeling. We demonstrate FlowSig's utility by applying it to …"
@@ -7248,6 +7542,7 @@ const DATA = [
   "id": 207,
   "platform": "R",
   "model": "Kolmogorov-Smirnov+LDA",
+  "dir": "表征学习与空间域",
   "extra": []
  },
  {
@@ -7269,6 +7564,7 @@ const DATA = [
   "new": true,
   "id": 171,
   "platform": "Python",
+  "dir": "微环境与通讯",
   "extra": [],
   "fig": "figs/btae219.jpg"
  },
@@ -7290,6 +7586,7 @@ const DATA = [
   "added": "2026-11-06",
   "new": true,
   "id": 148,
+  "dir": "综述",
   "extra": [],
   "fig": "figs/bbae421.jpg"
  },
@@ -7313,6 +7610,7 @@ const DATA = [
   "id": 147,
   "platform": "Python",
   "model": "Matrix factorization",
+  "dir": "表征学习与空间域",
   "extra": []
  },
  {
@@ -7332,6 +7630,7 @@ const DATA = [
   "note": "在线首发 2024-07",
   "added": "2026-11-06",
   "name": "测序空转基准",
+  "dir": "预处理与质控",
   "extra": [],
   "fig": "figs/s41592-024-02325-3.jpg",
   "abs": "Recent developments of sequencing-based spatial transcriptomics (sST) have catalyzed important advancements by facilitating transcriptome-scale spatial gene expression measurement. Despite this progress, efforts to comprehensively benchmark different platforms are currently lacking. The extant variability across technologies and datasets poses challenges in formulating standardized evaluation metrics. In this study, we established a collection of reference tissues and regions characterized by well-defined histological architectures, and used them to generate data to compare 11 sST methods. We highlighted molecular diffusion as a variable parameter across different methods and tissues, significantly affecting the effective resolutions. Furthermore, we observed that spatial transcriptomic data demonstrate unique attributes beyond merely adding a spatial axis to single-cell data, including …"
@@ -7343,7 +7642,7 @@ const DATA = [
   "tool": "SpatialGlue",
   "first": "Yahui Long",
   "corr": "Jinmiao Chen",
-  "cat": "空间多组学整合",
+  "cat": "垂直整合",
   "subcat": "空间多组学整合/域识别",
   "innov": "双注意力图神经网络，同时建模组内（空间近邻）与组间（同一 spot 的不同组学）关系，可扩展到三模态。",
   "sig": "为空间多组学（转录组＋蛋白/表观等）提供域识别与整合框架。",
@@ -7353,8 +7652,8 @@ const DATA = [
   "note": "在线首发 2024-06",
   "added": "2026-11-06",
   "name": "SpatialGlue",
+  "dir": "多组学整合",
   "extra": [
-   "多组学",
    "多组学·垂直整合"
   ],
   "fig": "figs/s41592-024-02316-4.jpg",
@@ -7377,6 +7676,7 @@ const DATA = [
   "note": "在线首发 2024-01",
   "added": "2026-11-06",
   "name": "iStar",
+  "dir": "细胞组成解析",
   "extra": [],
   "abs": "Spatial transcriptomics (ST) has demonstrated enormous potential for generating intricate molecular maps of cells within tissues. Here we present iStar, a method based on hierarchical image feature extraction that integrates ST data and high-resolution histology images to predict spatial gene expression with super-resolution. Our method enhances gene expression resolution to near-single-cell levels in ST and enables gene expression prediction in tissue sections where only histology images are available."
  },
@@ -7398,6 +7698,7 @@ const DATA = [
   "added": "2026-11-06",
   "new": true,
   "id": 143,
+  "dir": "切片整合与三维",
   "extra": [],
   "fig": "figs/s41592-024-02392-6.jpg",
   "abs": "The integration of spatial omics technologies can provide important insights into the biology of tissues. Here we combined mass spectrometry imaging-based metabolomics and imaging mass cytometry-based immunophenotyping on a single tissue section to reveal metabolic heterogeneity at single-cell resolution within tissues and its association with specific cell populations such as cancer cells or immune cells. This approach has the potential to greatly increase our understanding of tissue-level interplay between metabolic processes and their cellular components."
@@ -7420,6 +7721,7 @@ const DATA = [
   "added": "2026-11-06",
   "new": true,
   "id": 193,
+  "dir": "切片整合与三维",
   "extra": []
  },
  {
@@ -7442,6 +7744,7 @@ const DATA = [
   "id": 149,
   "platform": "Python",
   "model": "Neighborhood-complementary mixed-view GCN",
+  "dir": "表征学习与空间域",
   "extra": []
  },
  {
@@ -7462,6 +7765,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-06",
   "new": true,
+  "dir": "空间差异与轨迹",
   "extra": [],
   "fig": "figs/s41467-024-49846-1.jpg",
   "abs": "Identifying spatially variable genes (SVGs) is crucial for understanding the spatiotemporal characteristics of diseases and tissue structures, posing a distinctive challenge in spatial transcriptomics research. We propose HEARTSVG, a distribution-free, test-based method for fast and accurately identifying spatially variable genes in large-scale spatial transcriptomic data. Extensive simulations demonstrate that HEARTSVG outperforms state-of-the-art methods with higher F1 scores (average F1 Score=0.948), improved computational efficiency, scalability, and reduced false positives (FPs). Through analysis of twelve real datasets from various spatial transcriptomic technologies, HEARTSVG identifies a greater number of biologically significant SVGs (average AUC = 0.792) than other comparative methods without prespecifying spatial patterns. Furthermore, by clustering SVGs, we uncover two distin…"
@@ -7483,6 +7787,7 @@ const DATA = [
   "note": "在线首发 2024-06",
   "added": "2026-11-06",
   "name": "IRIS",
+  "dir": "表征学习与空间域",
   "extra": [],
   "abs": "Spatially resolved transcriptomics (SRT) studies are becoming increasingly common and large, offering unprecedented opportunities in mapping complex tissue structures and functions. Here we present integrative and reference-informed tissue segmentation (IRIS), a computational method designed to characterize tissue spatial organization in SRT studies through accurately and efficiently detecting spatial domains. IRIS uniquely leverages single-cell RNA sequencing data for reference-informed detection of biologically interpretable spatial domains, integrating multiple SRT slices while explicitly considering correlations both within and across slices. We demonstrate the advantages of IRIS through in-depth analysis of six SRT datasets encompassing diverse technologies, tissues, species and resolutions. In these applications, IRIS achieves substantial accuracy gains (39-1,083%) and speed improv…"
  },
@@ -7493,7 +7798,7 @@ const DATA = [
   "tool": "MaxFuse",
   "first": "Shuxiao Chen",
   "corr": "Garry P Nolan; Nancy R Zhang; Zongming Ma",
-  "cat": "空间多组学整合",
+  "cat": "水平整合",
   "subcat": "跨模态整合（弱关联特征）",
   "innov": "迭代共嵌入＋平滑＋匹配，在特征间仅有弱关联时仍能高质量整合空间蛋白组与单细胞测序数据。",
   "sig": "实现空间蛋白组与单细胞转录组的单细胞级对齐整合。",
@@ -7503,8 +7808,8 @@ const DATA = [
   "note": "在线首发 2023-09",
   "added": "2026-11-06",
   "name": "MaxFuse",
+  "dir": "多组学整合",
   "extra": [
-   "多组学",
    "多组学·水平整合"
   ],
   "abs": "Although single-cell and spatial sequencing methods enable simultaneous measurement of more than one biological modality, no technology can capture all modalities within the same cell. For current data integration methods, the feasibility of cross-modal integration relies on the existence of highly correlated, a priori 'linked' features. We describe matching X-modality via fuzzy smoothed embedding (MaxFuse), a cross-modal data integration method that, through iterative coembedding, data smoothing and cell matching, uses all information in each modality to obtain high-quality integration even when features are weakly linked. MaxFuse is modality-agnostic and demonstrates high robustness and accuracy in the weak linkage scenario, achieving 20~70% relative improvement over existing methods under key evaluation metrics on benchmarking datasets. A prototypical example of weak linkage is the in…"
@@ -7529,6 +7834,7 @@ const DATA = [
   "id": 202,
   "platform": "python",
   "model": "conv",
+  "dir": "数据资源与实验设计",
   "extra": [],
   "fig": "figs/gkae293.jpg"
  },
@@ -7550,6 +7856,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-06",
   "new": true,
+  "dir": "数据资源与实验设计",
   "extra": [],
   "starter": true,
   "fig": "figs/s41467-024-48981-z.jpg",
@@ -7572,6 +7879,7 @@ const DATA = [
   "note": "工具名未在标题中体现；在线首发 2024-05",
   "added": "2026-11-06",
   "name": "STT",
+  "dir": "空间差异与轨迹",
   "extra": [],
   "fig": "figs/s41592-024-02266-x.jpg",
   "abs": "Spatial transcriptomics and messenger RNA splicing encode extensive spatiotemporal information for cell states and transitions. The current lineage-inference methods either lack spatial dynamics for state transition or cannot capture different dynamics associated with multiple cell states and transition paths. Here we present spatial transition tensor (STT), a method that uses messenger RNA splicing and spatial transcriptomes through a multiscale dynamical model to characterize multistability in space. By learning a four-dimensional transition tensor and spatial-constrained random walk, STT reconstructs cell-state-specific dynamics and spatial state transitions via both short-time local tensor streamlines between cells and long-time transition paths among attractors. Benchmarking and applications of STT on several transcriptome datasets via multiple technologies on epithelial-mesenchymal…"
@@ -7593,6 +7901,7 @@ const DATA = [
   "note": "工具名未在标题中体现",
   "added": "2026-11-06",
   "name": "TopACT",
+  "dir": "细胞组成解析",
   "extra": [],
   "fig": "figs/s41586-024-07563-1.jpg",
   "abs": "Spatial transcriptomics measures in situ gene expression at millions of locations within a tissue<sup>1</sup>, hitherto with some trade-off between transcriptome depth, spatial resolution and sample size<sup>2</sup>. Although integration of image-based segmentation has enabled impactful work in this context, it is limited by imaging quality and tissue heterogeneity. By contrast, recent array-based technologies offer the ability to measure the entire transcriptome at subcellular resolution across large samples<sup>3-6</sup>. Presently, there exist no approaches for cell type identification that directly leverage this information to annotate individual cells. Here we propose a multiscale approach to automatically classify cell types at this subcellular level, using both transcriptomic information and spatial context. We showcase this on both targeted and whole-transcriptome spatial platfor…"
@@ -7617,6 +7926,7 @@ const DATA = [
   "id": 152,
   "platform": "Python",
   "model": "AVGN",
+  "dir": "表征学习与空间域",
   "extra": []
  },
  {
@@ -7639,6 +7949,7 @@ const DATA = [
   "id": 151,
   "platform": "Python",
   "model": "Graph-based deep learning",
+  "dir": "细胞组成解析",
   "extra": []
  },
  {
@@ -7661,6 +7972,7 @@ const DATA = [
   "id": 150,
   "platform": "R",
   "model": "Statistics(scatter diagram)",
+  "dir": "微环境与通讯",
   "extra": [],
   "fig": "figs/bbae202.jpg"
  },
@@ -7684,6 +7996,7 @@ const DATA = [
   "id": 140,
   "platform": "Python",
   "model": "VAE",
+  "dir": "预处理与质控",
   "extra": [],
   "abs": "Spatially resolved transcriptomics (SRT) technologies have significantly advanced biomedical research, but their data analysis remains challenging due to the discrete nature of the data and the high levels of noise, compounded by complex spatial dependencies. Here, we propose spaVAE, a dependency-aware, deep generative spatial variational autoencoder model that probabilistically characterizes count data while capturing spatial correlations. spaVAE introduces a hybrid embedding combining a Gaussian process prior with a Gaussian prior to explicitly capture spatial correlations among spots. It then optimizes the parameters of deep neural networks to approximate the distributions underlying the SRT data. With the approximated distributions, spaVAE can contribute to several analytical tasks that are essential for SRT data analysis, including dimensionality reduction, visualization, clustering…"
  },
@@ -7705,6 +8018,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-06",
   "new": true,
+  "dir": "细胞组成解析",
   "extra": [],
   "fig": "figs/s42003-024-06349-5.jpg",
   "abs": "Efficiently mapping of cell types in situ remains a major challenge in spatial transcriptomics. Most spot deconvolution tools ignore spatial coordinate information and perform extremely slow on large datasets. Here, we introduce SpatialPrompt, a spatially aware and scalable tool for spot deconvolution and domain identification. SpatialPrompt integrates gene expression, spatial location, and single-cell RNA sequencing (scRNA-seq) dataset as reference to accurately infer cell-type proportions of spatial spots. SpatialPrompt uses non-negative ridge regression and graph neural network to efficiently capture local microenvironment information. Our extensive benchmarking analysis on Visium, Slide-seq, and MERFISH datasets demonstrated superior performance of SpatialPrompt over 15 existing tools. On mouse hippocampus dataset, SpatialPrompt achieves spot deconvolution and domain identification w…"
@@ -7727,6 +8041,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-06",
   "new": true,
+  "dir": "细胞组成解析",
   "extra": [],
   "fig": "figs/s42003-024-06172-y.jpg",
   "abs": "Understanding gene expression in different cell types within their spatial context is a key goal in genomics research. SPADE (SPAtial DEconvolution), our proposed method, addresses this by integrating spatial patterns into the analysis of cell type composition. This approach uses a combination of single-cell RNA sequencing, spatial transcriptomics, and histological data to accurately estimate the proportions of cell types in various locations. Our analyses of synthetic data have demonstrated SPADE's capability to discern cell type-specific spatial patterns effectively. When applied to real-life datasets, SPADE provides insights into cellular dynamics and the composition of tumor tissues. This enhances our comprehension of complex biological systems and aids in exploring cellular diversity. SPADE represents a significant advancement in deciphering spatial gene expression patterns, offerin…"
@@ -7748,6 +8063,7 @@ const DATA = [
   "note": "在线首发 2024-03",
   "added": "2026-11-06",
   "name": "13 方法聚类基准",
+  "dir": "预处理与质控",
   "extra": [],
   "abs": "Spatial clustering, which shares an analogy with single-cell clustering, has expanded the scope of tissue physiology studies from cell-centroid to structure-centroid with spatially resolved transcriptomics (SRT) data. Computational methods have undergone remarkable development in recent years, but a comprehensive benchmark study is still lacking. Here we present a benchmark study of 13 computational methods on 34 SRT data (7 datasets). The performance was evaluated on the basis of accuracy, spatial continuity, marker genes detection, scalability, and robustness. We found existing methods were complementary in terms of their performance and functionality, and we provide guidance for selecting appropriate methods for given scenarios. On testing additional 22 challenging datasets, we identified challenges in identifying noncontinuous spatial domains and limitations of existing methods, high…"
  },
@@ -7770,6 +8086,7 @@ const DATA = [
   "new": true,
   "id": 173,
   "platform": "Web",
+  "dir": "数据资源与实验设计",
   "extra": [],
   "fig": "figs/btae117.jpg"
  },
@@ -7792,6 +8109,7 @@ const DATA = [
   "new": true,
   "id": 172,
   "platform": "R",
+  "dir": "微环境与通讯",
   "extra": [],
   "fig": "figs/btae089.jpg"
  },
@@ -7814,6 +8132,7 @@ const DATA = [
   "new": true,
   "id": 155,
   "platform": "Python",
+  "dir": "细胞组成解析",
   "extra": [],
   "fig": "figs/bbad533.jpg"
  },
@@ -7837,6 +8156,7 @@ const DATA = [
   "id": 154,
   "platform": "Python & R",
   "model": "Transfer learning framework",
+  "dir": "表征学习与空间域",
   "extra": [],
   "fig": "figs/bbae063.jpg"
  },
@@ -7860,6 +8180,7 @@ const DATA = [
   "id": 153,
   "platform": "Python",
   "model": "Transformer",
+  "dir": "预处理与质控",
   "extra": []
  },
  {
@@ -7882,6 +8203,7 @@ const DATA = [
   "id": 141,
   "platform": "Python",
   "model": "Unsupervised spatial landmark detection network",
+  "dir": "切片整合与三维",
   "extra": [],
   "fig": "figs/s41592-024-02199-5.jpg",
   "abs": "Spatial landmarks are crucial in describing histological features between samples or sites, tracking regions of interest in microscopy, and registering tissue samples within a common coordinate framework. Although other studies have explored unsupervised landmark detection, existing methods are not well-suited for histological image data as they often require a large number of images to converge, are unable to handle nonlinear deformations between tissue sections and are ineffective for z-stack alignment, other modalities beyond image data or multimodal data. We address these challenges by introducing effortless landmark detection, a new unsupervised landmark detection and registration method using neural-network-guided thin-plate splines. Our proposed method is evaluated on a diverse range of datasets including histology and spatially resolved transcriptomics, demonstrating superior per…"
@@ -7903,6 +8225,7 @@ const DATA = [
   "note": "在线首发 2024-02",
   "added": "2026-11-06",
   "name": "BANKSY",
+  "dir": "表征学习与空间域",
   "extra": [
    "微环境创新"
   ],
@@ -7927,6 +8250,7 @@ const DATA = [
   "note": "在线首发 2024-02",
   "added": "2026-11-06",
   "name": "TISSUE",
+  "dir": "细胞组成解析",
   "extra": [],
   "abs": "Whole-transcriptome spatial profiling of genes at single-cell resolution remains a challenge. To address this limitation, spatial gene expression prediction methods have been developed to infer the spatial expression of unmeasured transcripts, but the quality of these predictions can vary greatly. Here we present Transcript Imputation with Spatial Single-cell Uncertainty Estimation (TISSUE) as a general framework for estimating uncertainty for spatial gene expression predictions and providing uncertainty-aware methods for downstream inference. Leveraging conformal inference, TISSUE provides well-calibrated prediction intervals for predicted expression values across 11 benchmark datasets. Moreover, it consistently reduces the false discovery rate for differential gene expression analysis, improves clustering and visualization of predicted spatial transcriptomics and improves the performan…"
  },
@@ -7947,6 +8271,7 @@ const DATA = [
   "note": "工具名未在标题中体现；在线首发 2023-05",
   "added": "2026-11-06",
   "name": "Scriabin",
+  "dir": "微环境与通讯",
   "extra": [],
   "abs": "Inference of cell-cell communication from single-cell RNA sequencing data is a powerful technique to uncover intercellular communication pathways, yet existing methods perform this analysis at the level of the cell type or cluster, discarding single-cell-level information. Here we present Scriabin, a flexible and scalable framework for comparative analysis of cell-cell communication at single-cell resolution that is performed without cell aggregation or downsampling. We use multiple published atlas-scale datasets, genetic perturbation screens and direct experimental validation to show that Scriabin accurately recovers expected cell-cell communication edges and identifies communication networks that can be obscured by agglomerative methods. Additionally, we use spatial transcriptomic data to show that Scriabin can uncover spatial features of interaction from dissociated data alone. Finall…"
  },
@@ -7970,6 +8295,7 @@ const DATA = [
   "id": 174,
   "platform": "R",
   "model": "Neural networks",
+  "dir": "细胞组成解析",
   "extra": [],
   "fig": "figs/btae072.jpg"
  },
@@ -7991,6 +8317,7 @@ const DATA = [
   "added": "2026-11-06",
   "new": true,
   "id": 142,
+  "dir": "综述",
   "extra": [],
   "abs": "Deciphering cell-type heterogeneity is crucial for systematically understanding tissue homeostasis and its dysregulation in diseases. Computational deconvolution is an efficient approach for estimating cell-type abundances from a variety of omics data. Despite substantial methodological progress in computational deconvolution in recent years, challenges are still outstanding. Here we enlist four important challenges related to computational deconvolution: the quality of the reference data, generation of ground truth data, limitations of computational methodologies, and benchmarking design and implementation. Finally, we make recommendations on reference data generation, new directions of computational methodologies, and strategies to promote rigorous benchmarking."
  },
@@ -8011,6 +8338,7 @@ const DATA = [
   "note": "在线首发 2024-01",
   "added": "2026-11-06",
   "name": "CytoCommunity",
+  "dir": "微环境与通讯",
   "extra": [
    "微环境创新"
   ],
@@ -8024,7 +8352,7 @@ const DATA = [
   "tool": "StabMap",
   "first": "Shila Ghazanfar",
   "corr": "Shila Ghazanfar; John C Marioni",
-  "cat": "空间多组学整合",
+  "cat": "水平整合",
   "subcat": "批次/模态整合（mosaic）",
   "innov": "利用非共享特征推断 mosaic 整合拓扑，支持多跳整合与向空间参考的投射。",
   "sig": "解决仅用共同特征整合所造成的信息丢失，支撑跨模态、跨批次整合。",
@@ -8034,8 +8362,8 @@ const DATA = [
   "note": "在线首发 2023-05",
   "added": "2026-11-06",
   "name": "StabMap",
+  "dir": "多组学整合",
   "extra": [
-   "多组学",
    "多组学·水平整合"
   ],
   "fig": "figs/s41587-023-01766-z.jpg",
@@ -8058,6 +8386,7 @@ const DATA = [
   "note": "在线首发 2023-05",
   "added": "2026-11-06",
   "name": "scDesign3",
+  "dir": "数据资源与实验设计",
   "extra": [],
   "abs": "We present a statistical simulator, scDesign3, to generate realistic single-cell and spatial omics data, including various cell states, experimental designs and feature modalities, by learning interpretable parameters from real data. Using a unified probabilistic model for single-cell and spatial omics data, scDesign3 infers biologically meaningful parameters; assesses the goodness-of-fit of inferred cell clusters, trajectories and spatial locations; and generates in silico negative and positive controls for benchmarking computational tools."
  },
@@ -8079,6 +8408,7 @@ const DATA = [
   "note": "",
   "added": "2026-12-12",
   "new": true,
+  "dir": "综述",
   "extra": [],
   "fig": "figs/s41592-024-02380-w.jpg",
   "abs": "From single-cell RNA-sequencing (scRNA-seq) and spatial transcriptomics (ST), one can extract high-dimensional gene expression patterns that can be described by intercellular communication networks or decoupled gene modules. These two descriptions of information flow are often assumed to occur independently. However, intercellular communication drives directed flows of information that are mediated by intracellular gene modules, in turn triggering outflows of other signals. Methodologies to describe such intercellular flows are lacking. We present FlowSig, a method that infers communication-driven intercellular flows from scRNA-seq or ST data using graphical causal modeling and conditional independence. We benchmark FlowSig using newly generated experimental cortical organoid data and synthetic data generated from mathematical modeling. We demonstrate FlowSig's utility by applying it to …"
@@ -8101,6 +8431,7 @@ const DATA = [
   "note": "",
   "added": "2026-12-12",
   "new": true,
+  "dir": "综述",
   "extra": [],
   "abs": "Cell-cell communication (CCC) is essential to how life forms and functions. However, accurate, high-throughput mapping of how expression of all genes in one cell affects expression of all genes in another cell is made possible only recently through the introduction of spatially resolved transcriptomics (SRT) technologies, especially those that achieve single-cell resolution. Nevertheless, substantial challenges remain to analyze such highly complex data properly. Here, we introduce a multiple-instance learning framework, Spacia, to detect CCCs from data generated by SRTs, by uniquely exploiting their spatial modality. We highlight Spacia's power to overcome fundamental limitations of popular analytical tools for inference of CCCs, including losing single-cell resolution, limited to ligand-receptor relationships and prior interaction databases, high false positive rates and, most importan…"
  },
@@ -8122,6 +8453,7 @@ const DATA = [
   "note": "",
   "added": "2026-12-12",
   "new": true,
+  "dir": "综述",
   "extra": []
  },
  {
@@ -8142,6 +8474,7 @@ const DATA = [
   "note": "",
   "added": "2026-12-12",
   "new": true,
+  "dir": "综述",
   "extra": []
  },
  {
@@ -8164,6 +8497,7 @@ const DATA = [
   "id": 197,
   "platform": "Python",
   "model": "deep probabilistic framework",
+  "dir": "切片整合与三维",
   "extra": [],
   "fig": "figs/s41587-023-02040-y.jpg",
   "abs": "Integrating single-cell datasets produced by multiple omics technologies is essential for defining cellular heterogeneity. Mosaic integration, in which different datasets share only some of the measured modalities, poses major challenges, particularly regarding modality alignment and batch effect removal. Here, we present a deep probabilistic framework for the mosaic integration and knowledge transfer (MIDAS) of single-cell multimodal data. MIDAS simultaneously achieves dimensionality reduction, imputation and batch correction of mosaic data by using self-supervised modality alignment and information-theoretic latent disentanglement. We demonstrate its superiority to 19 other methods and reliability by evaluating its performance in trimodal and mosaic integration tasks. We also constructed a single-cell trimodal atlas of human peripheral blood mononuclear cells and tailored transfer lear…"
@@ -8188,6 +8522,7 @@ const DATA = [
   "id": 175,
   "platform": "Python",
   "model": "Graph deep learning and GNNS",
+  "dir": "表征学习与空间域",
   "extra": [],
   "fig": "figs/btae023.jpg"
  },
@@ -8211,6 +8546,7 @@ const DATA = [
   "id": 158,
   "platform": "Python",
   "model": "Deep learning",
+  "dir": "细胞组成解析",
   "extra": [],
   "fig": "figs/bbad464.jpg"
  },
@@ -8234,6 +8570,7 @@ const DATA = [
   "id": 157,
   "platform": "Python",
   "model": "GNNs",
+  "dir": "表征学习与空间域",
   "extra": []
  },
  {
@@ -8256,6 +8593,7 @@ const DATA = [
   "id": 156,
   "platform": "Python & R",
   "model": "GAN",
+  "dir": "细胞组成解析",
   "extra": [],
   "fig": "figs/bbad469.jpg"
  },
@@ -8277,6 +8615,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-06",
   "new": true,
+  "dir": "切片整合与三维",
   "extra": [],
   "fig": "figs/s42003-023-05640-1.jpg",
   "abs": "Profiling spatial variations of cellular composition and transcriptomic characteristics is important for understanding the physiology and pathology of tissues. Spatial transcriptomics (ST) data depict spatial gene expression but the currently dominating high-throughput technology is yet not at single-cell resolution. Single-cell RNA-sequencing (SC) data provide high-throughput transcriptomic information at the single-cell level but lack spatial information. Integrating these two types of data would be ideal for revealing transcriptomic landscapes at single-cell resolution. We develop the method STEM (SpaTially aware EMbedding) for this purpose. It uses deep transfer learning to encode both ST and SC data into a unified spatially aware embedding space, and then uses the embeddings to infer SC-ST mapping and predict pseudo-spatial adjacency between cells in SC data. Semi-simulation and rea…"
@@ -8298,6 +8637,7 @@ const DATA = [
   "note": "在线首发 2023-12",
   "added": "2026-11-06",
   "name": "CellCharter",
+  "dir": "微环境与通讯",
   "extra": [
    "微环境创新"
   ],
@@ -8322,6 +8662,7 @@ const DATA = [
   "added": "2026-11-06",
   "new": true,
   "id": 340,
+  "dir": "综述",
   "extra": [],
   "fig": "figs/s00432-024-05816-0.jpg"
  },
@@ -8344,6 +8685,7 @@ const DATA = [
   "added": "2026-11-06",
   "new": true,
   "id": 339,
+  "dir": "综述",
   "extra": [],
   "fig": "figs/j.xgen.2024.100723.jpg"
  },
@@ -8366,6 +8708,7 @@ const DATA = [
   "added": "2026-11-06",
   "new": true,
   "id": 336,
+  "dir": "综述",
   "extra": []
  },
  {
@@ -8387,6 +8730,7 @@ const DATA = [
   "added": "2026-11-06",
   "new": true,
   "id": 331,
+  "dir": "综述",
   "extra": [],
   "fig": "figs/s12943-024-02040-9.jpg"
  },
@@ -8409,6 +8753,7 @@ const DATA = [
   "added": "2026-11-06",
   "new": true,
   "id": 321,
+  "dir": "预处理与质控",
   "extra": [],
   "fig": "figs/elife.88431.jpg"
  },
@@ -8431,6 +8776,7 @@ const DATA = [
   "added": "2026-11-06",
   "new": true,
   "id": 320,
+  "dir": "预处理与质控",
   "extra": [],
   "fig": "figs/s13059-024-03361-0.jpg"
  },
@@ -8453,6 +8799,7 @@ const DATA = [
   "abs": "Cells respond divergently to drugs due to the heterogeneity among cell populations. Thus, it is crucial to identify drug-responsive cell populations in order to accurately elucidate the mechanism of drug action, which is still a great challenge. Here, we address this problem with scRank, which employs a target-perturbed gene regulatory network to rank drug-responsive cell populations via in silico drug perturbations using untreated single-cell transcriptomic data. We benchmark scRank on simulated and real datasets, which shows the superior performance of scRank over existing methods. When applied to medulloblastoma and major depressive disorder datasets, scRank identifies drug-responsive cell types that are consistent with the literature. Moreover, scRank accurately uncovers the macrophage subpopulation responsive to tanshinone IIA and its potential targets in myocardial infarction, with…",
   "added": "2026-11-06",
   "new": true,
+  "dir": "细胞组成解析",
   "extra": [],
   "fig": "figs/j.xcrm.2024.101568.jpg"
  },
@@ -8475,6 +8822,7 @@ const DATA = [
   "abs": "The increasing utilization of mouse models in human neuroscience research places higher demands on computational methods to translate findings from the mouse brain to the human one. In this study, we develop BrainAlign, a self-supervised learning approach, for the whole brain alignment of spatial transcriptomics (ST) between humans and mice. BrainAlign encodes spots and genes simultaneously in two separated shared embedding spaces by a heterogeneous graph neural network. We demonstrate that BrainAlign could integrate cross-species spots into the embedding space and reveal the conserved brain regions supported by ST information, which facilitates the detection of homologous regions between humans and mice. Genomic analysis further presents gene expression connections between humans and mice and reveals similar expression patterns for marker genes. Moreover, BrainAlign can accurately map s…",
   "added": "2026-11-06",
   "new": true,
+  "dir": "切片整合与三维",
   "extra": [],
   "fig": "figs/s41467-024-50608-2.jpg"
  },
@@ -8497,6 +8845,7 @@ const DATA = [
   "abs": "Analyzing somatic evolution within a tumor over time and across space is a key challenge in cancer research. Spatially resolved transcriptomics (SRT) measures gene expression at thousands of spatial locations in a tumor, but does not directly reveal genomic aberrations. We introduce CalicoST, an algorithm to simultaneously infer allele-specific copy number aberrations (CNAs) and reconstruct spatial tumor evolution, or phylogeography, from SRT data. CalicoST identifies important classes of CNAs-including copy-neutral loss of heterozygosity and mirrored subclonal CNAs-that are invisible to total copy number analysis. Using nine patients' data from the Human Tumor Atlas Network, CalicoST achieves an average accuracy of 86%, approximately 21% higher than existing methods. CalicoST reconstructs a tumor phylogeography in three-dimensional space for two patients with multiple adjacent slices. C…",
   "added": "2026-11-06",
   "new": true,
+  "dir": "应用与其他模态",
   "extra": [],
   "fig": "figs/s41592-024-02438-9.jpg"
  },
@@ -8519,6 +8868,7 @@ const DATA = [
   "abs": "Single-cell data integration can provide a comprehensive molecular view of cells, and many algorithms have been developed to remove unwanted technical or biological variations and integrate heterogeneous single-cell datasets. Despite their wide usage, existing methods suffer from several fundamental limitations. In particular, we lack a rigorous statistical test for whether two high-dimensional single-cell datasets are alignable (and therefore should even be aligned). Moreover, popular methods can substantially distort the data during alignment, making the aligned data and downstream analysis difficult to interpret. To overcome these limitations, we present a spectral manifold alignment and inference (SMAI) framework, which enables principled and interpretable alignability testing and structure-preserving integration of single-cell data with the same type of features. SMAI provides a sta…",
   "added": "2026-11-06",
   "new": true,
+  "dir": "预处理与质控",
   "extra": [],
   "fig": "figs/pnas.2313719121.jpg"
  },
@@ -8541,6 +8891,7 @@ const DATA = [
   "abs": "With the rapid advancements in spatial transcriptome sequencing, multiple tissue slices are now available, enabling the integration and interpretation of spatial cellular landscapes. Herein, we introduce SpaDo, a tool for multi-slice spatial domain analysis, including modules for multi-slice spatial domain detection, reference-based annotation, and multiple slice clustering at both single-cell and spot resolutions. We demonstrate SpaDo's effectiveness with over 40 multi-slice spatial transcriptome datasets from 7 sequencing platforms. Our findings highlight SpaDo's potential to reveal novel biological insights in multi-slice spatial transcriptomes.",
   "added": "2026-11-06",
   "new": true,
+  "dir": "切片整合与三维",
   "extra": [],
   "fig": "figs/s13059-024-03213-x.jpg"
  },
@@ -8563,6 +8914,7 @@ const DATA = [
   "abs": "Characterization of somatic mutations at single-cell resolution is essential to study cancer evolution, clonal mosaicism and cell plasticity. Here, we describe SComatic, an algorithm designed for the detection of somatic mutations in single-cell transcriptomic and ATAC-seq (assay for transposase-accessible chromatin sequence) data sets directly without requiring matched bulk or single-cell DNA sequencing data. SComatic distinguishes somatic mutations from polymorphisms, RNA-editing events and artefacts using filters and statistical tests parameterized on non-neoplastic samples. Using >2.6 million single cells from 688 single-cell RNA-seq (scRNA-seq) and single-cell ATAC-seq (scATAC-seq) data sets spanning cancer and non-neoplastic samples, we show that SComatic detects mutations in single cells accurately, even in differentiated cells from polyclonal tissues that are not amenable to muta…",
   "added": "2026-11-06",
   "new": true,
+  "dir": "应用与其他模态",
   "extra": [],
   "fig": "figs/s41587-023-01863-z.jpg"
  },
@@ -8585,6 +8937,7 @@ const DATA = [
   "abs": "Spatially resolved transcriptomics (SRT) has enabled precise dissection of tumor-microenvironment (TME) by analyzing its intracellular molecular networks and intercellular cell-cell communication (CCC). However, lacking computational exploration of complicated relations between cells, genes, and histological regions, severely limits the ability to interpret the complex structure of TME. Here, we introduce stKeep, a heterogeneous graph (HG) learning method that integrates multimodality and gene-gene interactions, in unraveling TME from SRT data. stKeep leverages HG to learn both cell-modules and gene-modules by incorporating features of diverse nodes including genes, cells, and histological regions, allows for identifying finer cell-states within TME and cell-state-specific gene-gene relations, respectively. Furthermore, stKeep employs HG to infer CCC for each cell, while ensuring that le…",
   "added": "2026-11-06",
   "new": true,
+  "dir": "微环境与通讯",
   "extra": [],
   "fig": "figs/s41467-024-49171-7.jpg"
  },
@@ -8608,6 +8961,7 @@ const DATA = [
   "id": 187,
   "platform": "R",
   "model": "factor model +Potts",
+  "dir": "细胞组成解析",
   "extra": [],
   "fig": "figs/gkad1023.jpg"
  },
@@ -8629,6 +8983,7 @@ const DATA = [
   "added": "2026-11-06",
   "new": true,
   "id": 199,
+  "dir": "微环境与通讯",
   "extra": [],
   "fig": "figs/s41587-023-01988-1.jpg",
   "abs": "Mucosal and barrier tissues, such as the gut, lung or skin, are composed of a complex network of cells and microbes forming a tight niche that prevents pathogen colonization and supports host-microbiome symbiosis. Characterizing these networks at high molecular and cellular resolution is crucial for understanding homeostasis and disease. Here we present spatial host-microbiome sequencing (SHM-seq), an all-sequencing-based approach that captures tissue histology, polyadenylated RNAs and bacterial 16S sequences directly from a tissue by modifying spatially barcoded glass surfaces to enable simultaneous capture of host transcripts and hypervariable regions of the 16S bacterial ribosomal RNA. We applied our approach to the mouse gut as a model system, used a deep learning approach for data mapping and detected spatial niches defined by cellular composition and microbial geography. We show th…"
@@ -8651,6 +9006,7 @@ const DATA = [
   "added": "2026-11-06",
   "new": true,
   "id": 198,
+  "dir": "表征学习与空间域",
   "extra": [],
   "fig": "figs/s41587-023-01979-2.jpg",
   "abs": "The interactions of microorganisms among themselves and with their multicellular host take place at the microscale, forming complex networks and spatial patterns. Existing technology does not allow the simultaneous investigation of spatial interactions between a host and the multitude of its colonizing microorganisms, which limits our understanding of host-microorganism interactions within a plant or animal tissue. Here we present spatial metatranscriptomics (SmT), a sequencing-based approach that leverages 16S/18S/ITS/poly-d(T) multimodal arrays for simultaneous host transcriptome- and microbiome-wide characterization of tissues at 55-µm resolution. We showcase SmT in outdoor-grown Arabidopsis thaliana leaves as a model system, and find tissue-scale bacterial and fungal hotspots. By network analysis, we study inter- and intrakingdom spatial interactions among microorganisms, as well as …"
@@ -8675,6 +9031,7 @@ const DATA = [
   "id": 159,
   "platform": "Python",
   "model": "Contrastive learning",
+  "dir": "表征学习与空间域",
   "extra": []
  },
  {
@@ -8695,6 +9052,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-06",
   "new": true,
+  "dir": "空间差异与轨迹",
   "extra": [],
   "fig": "figs/s41467-023-43256-5.jpg",
   "abs": "Identifying spatially variable genes (SVGs) is critical in linking molecular cell functions with tissue phenotypes. Spatially resolved transcriptomics captures cellular-level gene expression with corresponding spatial coordinates in two or three dimensions and can be used to infer SVGs effectively. However, current computational methods may not achieve reliable results and often cannot handle three-dimensional spatial transcriptomic data. Here we introduce BSP (big-small patch), a non-parametric model by comparing gene expression pattens at two spatial granularities to identify SVGs from two or three-dimensional spatial transcriptomics data in a fast and robust manner. This method has been extensively tested in simulations, demonstrating superior accuracy, robustness, and high efficiency. BSP is further validated by substantiated biological discoveries in cancer, neural science, rheumato…"
@@ -8706,7 +9064,7 @@ const DATA = [
   "tool": "scPrisma",
   "first": "Jonathan Karin",
   "corr": "Mor Nitzan",
-  "cat": "多组学解耦",
+  "cat": "解耦表征",
   "subcat": "拓扑信号分离/空间分区",
   "innov": "用拓扑先验的谱模板匹配解耦或增强周期性与线性信号（如空间分带）。",
   "sig": "为空间分区等拓扑信号提供通用的前处理步骤。",
@@ -8716,6 +9074,7 @@ const DATA = [
   "note": "在线首发 2023-02",
   "added": "2026-11-06",
   "name": "scPrisma",
+  "dir": "多组学整合",
   "extra": [
    "多组学·垂直整合"
   ],
@@ -8739,6 +9098,7 @@ const DATA = [
   "note": "短篇报道（Brief Communication）；在线首发 2023-03",
   "added": "2026-11-06",
   "name": "CytoSPACE",
+  "dir": "切片整合与三维",
   "extra": [],
   "fig": "figs/s41587-023-01697-9.jpg",
   "abs": "Recent studies have emphasized the importance of single-cell spatial biology, yet available assays for spatial transcriptomics have limited gene recovery or low spatial resolution. Here we introduce CytoSPACE, an optimization method for mapping individual cells from a single-cell RNA sequencing atlas to spatial expression profiles. Across diverse platforms and tissue types, we show that CytoSPACE outperforms previous methods with respect to noise tolerance and accuracy, enabling tissue cartography at single-cell resolution."
@@ -8763,6 +9123,7 @@ const DATA = [
   "id": 189,
   "platform": "Python",
   "model": "GAT",
+  "dir": "表征学习与空间域",
   "extra": [],
   "fig": "figs/gkad801.jpg"
  },
@@ -8784,6 +9145,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-06",
   "new": true,
+  "dir": "切片整合与三维",
   "extra": [],
   "starter": true,
   "abs": "With the rapid generation of spatial transcriptomics (ST) data, integrative analysis of multiple ST datasets from different conditions, technologies and developmental stages is becoming increasingly important. Here we present a graph attention neural network called STAligner for integrating and aligning ST datasets, enabling spatially aware data integration, simultaneous spatial domain identification and downstream comparative analysis. We apply STAligner to ST datasets of the human cortex slices from different samples, the mouse olfactory bulb slices generated by two profiling technologies, the mouse hippocampus tissue slices under normal and Alzheimer's disease conditions, and the spatiotemporal atlases of mouse organogenesis. STAligner efficiently captures the shared tissue structures across different slices, the disease-related substructures and the dynamical changes during mouse emb…"
@@ -8805,6 +9167,7 @@ const DATA = [
   "note": "在线首发 2023-02",
   "added": "2026-11-06",
   "name": "TACCO",
+  "dir": "切片整合与三维",
   "extra": [],
   "fig": "figs/s41587-023-01657-3.jpg",
   "abs": "Transferring annotations of single-cell-, spatial- and multi-omics data is often challenging owing both to technical limitations, such as low spatial resolution or high dropout fraction, and to biological variations, such as continuous spectra of cell states. Based on the concept that these data are often best described as continuous mixtures of cells or molecules, we present a computational framework for the transfer of annotations to cells and their combinations (TACCO), which consists of an optimal transport model extended with different wrappers to annotate a wide variety of data. We apply TACCO to identify cell types and states, decipher spatiomolecular tissue structure at the cell and molecular level and resolve differentiation trajectories using synthetic and biological datasets. While matching or exceeding the accuracy of specialized tools for the individual tasks, TACCO reduces …"
@@ -8829,6 +9192,7 @@ const DATA = [
   "id": 200,
   "platform": "Python & R",
   "model": "workflow",
+  "dir": "表征学习与空间域",
   "extra": [],
   "fig": "figs/s41587-023-01937-y.jpg",
   "abs": "We present a spatial omics approach that combines histology, mass spectrometry imaging and spatial transcriptomics to facilitate precise measurements of mRNA transcripts and low-molecular-weight metabolites across tissue regions. The workflow is compatible with commercially available Visium glass slides. We demonstrate the potential of our method using mouse and human brain samples in the context of dopamine and Parkinson's disease."
@@ -8853,6 +9217,7 @@ const DATA = [
   "id": 176,
   "platform": "Python",
   "model": "Transformer-based deep learning",
+  "dir": "表征学习与空间域",
   "extra": [],
   "fig": "figs/btad246.jpg"
  },
@@ -8876,6 +9241,7 @@ const DATA = [
   "id": 160,
   "platform": "Python",
   "model": "GCN",
+  "dir": "表征学习与空间域",
   "extra": []
  },
  {
@@ -8895,6 +9261,7 @@ const DATA = [
   "note": "在线首发 2023-08",
   "added": "2026-11-06",
   "name": "GPSA",
+  "dir": "切片整合与三维",
   "extra": [],
   "fig": "figs/s41592-023-01972-2.jpg",
   "abs": "Spatially resolved genomic technologies have allowed us to study the physical organization of cells and tissues, and promise an understanding of local interactions between cells. However, it remains difficult to precisely align spatial observations across slices, samples, scales, individuals and technologies. Here, we propose a probabilistic model that aligns spatially-resolved samples onto a known or unknown common coordinate system (CCS) with respect to phenotypic readouts (for example, gene expression). Our method, Gaussian Process Spatial Alignment (GPSA), consists of a two-layer Gaussian process: the first layer maps observed samples' spatial locations onto a CCS, and the second layer maps from the CCS to the observed readouts. Our approach enables complex downstream spatially aware analyses that are impossible or inaccurate with unaligned data, including an analysis of variance, cr…"
@@ -8916,6 +9283,7 @@ const DATA = [
   "note": "在线首发 2023-07",
   "added": "2026-11-06",
   "name": "SCS",
+  "dir": "预处理与质控",
   "extra": [],
   "abs": "Spatial transcriptomics promises to greatly improve our understanding of tissue organization and cell-cell interactions. While most current platforms for spatial transcriptomics only offer multi-cellular resolution, with 10-15 cells per spot, recent technologies provide a much denser spot placement leading to subcellular resolution. A key challenge for these newer methods is cell segmentation and the assignment of spots to cells. Traditional image-based segmentation methods are limited and do not make full use of the information profiled by spatial transcriptomics. Here we present subcellular spatial transcriptomics cell segmentation (SCS), which combines imaging data with sequencing data to improve cell segmentation accuracy. SCS assigns spots to cells by adaptively learning the position of each spot relative to the center of its cell using a transformer neural network. SCS was tested o…"
  },
@@ -8939,6 +9307,7 @@ const DATA = [
   "id": 177,
   "platform": "Python",
   "model": "L index",
+  "dir": "细胞组成解析",
   "extra": []
  },
  {
@@ -8961,6 +9330,7 @@ const DATA = [
   "id": 188,
   "platform": "R",
   "model": "null distributions of Spearman correlation coefficients",
+  "dir": "数据资源与实验设计",
   "extra": [],
   "fig": "figs/gkad352.jpg"
  },
@@ -8984,6 +9354,7 @@ const DATA = [
   "id": 201,
   "platform": "Python & R",
   "model": "toolkit",
+  "dir": "表征学习与空间域",
   "extra": [],
   "fig": "figs/s41587-023-01747-2.jpg",
   "abs": "Organoids generated from human pluripotent stem cells provide experimental systems to study development and disease, but quantitative measurements across different spatial scales and molecular modalities are lacking. In this study, we generated multiplexed protein maps over a retinal organoid time course and primary adult human retinal tissue. We developed a toolkit to visualize progenitor and neuron location, the spatial arrangements of extracellular and subcellular components and global patterning in each organoid and primary tissue. In addition, we generated a single-cell transcriptome and chromatin accessibility timecourse dataset and inferred a gene regulatory network underlying organoid development. We integrated genomic data with spatially segmented nuclei into a multimodal atlas to explore organoid patterning and retinal ganglion cell (RGC) spatial neighborhoods, highlighting pat…"
@@ -9006,6 +9377,7 @@ const DATA = [
   "added": "2026-11-06",
   "new": true,
   "id": 186,
+  "dir": "数据资源与实验设计",
   "extra": [],
   "fig": "figs/gkad419.jpg"
  },
@@ -9029,6 +9401,7 @@ const DATA = [
   "id": 161,
   "platform": "Python",
   "model": "Graph deep learning",
+  "dir": "表征学习与空间域",
   "extra": []
  },
  {
@@ -9051,6 +9424,7 @@ const DATA = [
   "id": 144,
   "platform": "Python",
   "model": "Conditional Autoencoder",
+  "dir": "表征学习与空间域",
   "extra": [],
   "fig": "figs/s41592-023-01894-z.jpg",
   "abs": "Highly multiplexed imaging holds enormous promise for understanding how spatial context shapes the activity of the genome and its products at multiple length scales. Here, we introduce a deep learning framework called CAMPA (Conditional Autoencoder for Multiplexed Pixel Analysis), which uses a conditional variational autoencoder to learn representations of molecular pixel profiles that are consistent across heterogeneous cell populations and experimental perturbations. Clustering these pixel-level representations identifies consistent subcellular landmarks, which can be quantitatively compared in terms of their size, shape, molecular composition and relative spatial organization. Using high-resolution multiplexed immunofluorescence, this reveals how subcellular organization changes upon perturbation of RNA synthesis, RNA processing or cell size, and uncovers links between the molecular c…"
@@ -9073,6 +9447,7 @@ const DATA = [
   "added": "2026-11-06",
   "new": true,
   "id": 145,
+  "dir": "表征学习与空间域",
   "extra": [],
   "fig": "figs/s41592-023-01829-8.jpg",
   "abs": "Spatiotemporal regulation of the cellular transcriptome is crucial for proper protein expression and cellular function. However, the intricate subcellular dynamics of RNA remain obscured due to the limitations of existing transcriptomics methods. Here, we report TEMPOmap-a method that uncovers subcellular RNA profiles across time and space at the single-cell level. TEMPOmap integrates pulse-chase metabolic labeling with highly multiplexed three-dimensional in situ sequencing to simultaneously profile the age and location of individual RNA molecules. Using TEMPOmap, we constructed the subcellular RNA kinetic landscape in various human cells from transcription and translocation to degradation. Clustering analysis of RNA kinetic parameters across single cells revealed 'kinetic gene clusters' whose expression patterns were shaped by multistep kinetic sculpting. Importantly, these kinetic gen…"
@@ -9097,6 +9472,7 @@ const DATA = [
   "id": 162,
   "platform": "Python",
   "model": "Deep learning",
+  "dir": "预处理与质控",
   "extra": []
  },
  {
@@ -9116,6 +9492,7 @@ const DATA = [
   "note": "在线首发 2023-02",
   "added": "2026-11-06",
   "name": "SODB",
+  "dir": "数据资源与实验设计",
   "extra": [],
   "abs": "Spatial omics technologies generate wealthy but highly complex datasets. Here we present Spatial Omics DataBase (SODB), a web-based platform providing both rich data resources and a suite of interactive data analytical modules. SODB currently maintains >2,400 experiments from >25 spatial omics technologies, which are freely accessible as a unified data format compatible with various computational packages. SODB also provides multiple interactive data analytical modules, especially a unique module, Spatial Omics View (SOView). We conduct comprehensive statistical analyses and illustrate the utility of both basic and advanced analytical modules using multiple spatial omics datasets. We demonstrate SOView utility with brain spatial transcriptomics data and recover known anatomical structures. We further delineate functional tissue domains with associated marker genes that were obscured when…"
  },
@@ -9136,6 +9513,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-06",
   "name": "IST",
+  "dir": "数据资源与实验设计",
   "extra": [],
   "fig": "figs/s41592-023-01766-6.jpg",
   "abs": "As spatially resolved multiplex profiling of RNA and proteins becomes more prominent, it is increasingly important to understand the statistical power available to test specific hypotheses when designing and interpreting such experiments. Ideally, it would be possible to create an oracle that predicts sampling requirements for generalized spatial experiments. However, the unknown number of relevant spatial features and the complexity of spatial data analysis make this challenging. Here, we enumerate multiple parameters of interest that should be considered in the design of a properly powered spatial omics study. We introduce a method for tunable in silico tissue (IST) generation and use it with spatial profiling data sets to construct an exploratory computational framework for spatial power analysis. Finally, we demonstrate that our framework can be applied across diverse spatial data mo…"
@@ -9157,6 +9535,7 @@ const DATA = [
   "note": "工具名未在标题中体现；在线首发 2022-12",
   "added": "2026-11-06",
   "name": "空间分离度估计",
+  "dir": "数据资源与实验设计",
   "extra": [
    "微环境创新"
   ],
@@ -9180,6 +9559,7 @@ const DATA = [
   "note": "工具名未在标题中体现；短篇报道（Brief Communication）；在线首发 2022-10",
   "added": "2026-11-06",
   "name": "节点表达建模",
+  "dir": "微环境与通讯",
   "extra": [],
   "fig": "figs/s41587-022-01467-z.jpg",
   "abs": "Models of intercellular communication in tissues are based on molecular profiles of dissociated cells, are limited to receptor-ligand signaling and ignore spatial proximity in situ. We present node-centric expression modeling, a method based on graph neural networks that estimates the effects of niche composition on gene expression in an unbiased manner from spatial molecular profiling data. We recover signatures of molecular processes known to underlie cell communication."
@@ -9201,6 +9581,7 @@ const DATA = [
   "note": "在线首发 2023-01",
   "added": "2026-11-06",
   "name": "COMMOT",
+  "dir": "微环境与通讯",
   "extra": [],
   "fig": "figs/s41592-022-01728-4.jpg",
   "abs": "Spatial transcriptomic technologies and spatially annotated single-cell RNA sequencing datasets provide unprecedented opportunities to dissect cell-cell communication (CCC). However, incorporation of the spatial information and complex biochemical processes required in the reconstruction of CCC remains a major challenge. Here, we present COMMOT (COMMunication analysis by Optimal Transport) to infer CCC in spatial transcriptomics, which accounts for the competition between different ligand and receptor species as well as spatial distances between cells. A collective optimal transport method is developed to handle complex molecular interactions and spatial constraints. Furthermore, we introduce downstream analysis tools to infer spatial signaling directionality and genes regulated by signaling using machine learning models. We apply COMMOT to simulation data and eight spatial datasets acqu…"
@@ -9222,6 +9603,7 @@ const DATA = [
   "note": "在线首发 2022-12",
   "added": "2026-11-06",
   "name": "NSF",
+  "dir": "表征学习与空间域",
   "extra": [],
   "fig": "figs/s41592-022-01687-w.jpg",
   "abs": "Nonnegative matrix factorization (NMF) is widely used to analyze high-dimensional count data because, in contrast to real-valued alternatives such as factor analysis, it produces an interpretable parts-based representation. However, in applications such as spatial transcriptomics, NMF fails to incorporate known structure between observations. Here, we present nonnegative spatial factorization (NSF), a spatially-aware probabilistic dimension reduction model based on transformed Gaussian processes that naturally encourages sparsity and scales to tens of thousands of observations. NSF recovers ground truth factors more accurately than real-valued alternatives such as MEFISTO in simulations, and has lower out-of-sample prediction error than probabilistic NMF on three spatial transcriptomics datasets from mouse brain and liver. Since not all patterns of gene expression have spatial correlatio…"
@@ -9244,6 +9626,7 @@ const DATA = [
   "note": "",
   "added": "2026-12-12",
   "new": true,
+  "dir": "综述",
   "extra": []
  },
  {
@@ -9264,6 +9647,7 @@ const DATA = [
   "note": "",
   "added": "2026-12-12",
   "new": true,
+  "dir": "综述",
   "extra": []
  },
  {
@@ -9284,6 +9668,7 @@ const DATA = [
   "note": "",
   "added": "2026-12-12",
   "new": true,
+  "dir": "综述",
   "extra": [],
   "fig": "figs/s41592-022-01728-4.jpg",
   "abs": "Spatial transcriptomic technologies and spatially annotated single-cell RNA sequencing datasets provide unprecedented opportunities to dissect cell-cell communication (CCC). However, incorporation of the spatial information and complex biochemical processes required in the reconstruction of CCC remains a major challenge. Here, we present COMMOT (COMMunication analysis by Optimal Transport) to infer CCC in spatial transcriptomics, which accounts for the competition between different ligand and receptor species as well as spatial distances between cells. A collective optimal transport method is developed to handle complex molecular interactions and spatial constraints. Furthermore, we introduce downstream analysis tools to infer spatial signaling directionality and genes regulated by signaling using machine learning models. We apply COMMOT to simulation data and eight spatial datasets acqu…"
@@ -9306,6 +9691,7 @@ const DATA = [
   "note": "",
   "added": "2026-12-12",
   "new": true,
+  "dir": "综述",
   "extra": []
  },
  {
@@ -9326,6 +9712,7 @@ const DATA = [
   "note": "",
   "added": "2026-12-12",
   "new": true,
+  "dir": "综述",
   "extra": []
  },
  {
@@ -9346,6 +9733,7 @@ const DATA = [
   "note": "",
   "added": "2026-12-12",
   "new": true,
+  "dir": "综述",
   "extra": []
  },
  {
@@ -9366,6 +9754,7 @@ const DATA = [
   "added": "2026-11-06",
   "new": true,
   "id": 203,
+  "dir": "表征学习与空间域",
   "extra": [],
   "fig": "figs/s41587-022-01648-w.jpg",
   "abs": "A barrier to advancing engineered adeno-associated viral vectors (AAVs) for precision access to cell subtypes is a lack of high-throughput, high-resolution assays to characterize in vivo transduction profiles. In this study, we developed an ultrasensitive, sequential fluorescence in situ hybridization (USeqFISH) method for spatial transcriptomic profiling of endogenous and viral RNA with a short barcode in intact tissue volumes by integrating hydrogel-based tissue clearing, enhanced signal amplification and multiplexing using sequential labeling. Using USeqFISH, we investigated the transduction and cell subtype tropisms across mouse brain regions of six systemic AAVs, including AAV-PHP.AX, a new variant that transduces robustly and efficiently across neurons and astrocytes. Here we reveal distinct cell subtype biases of each AAV variant, including a bias of AAV-PHP.N toward excitatory ne…"
@@ -9387,6 +9776,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-06",
   "name": "SPICEMIX",
+  "dir": "细胞组成解析",
   "extra": [],
   "abs": "Spatial transcriptomics can reveal spatially resolved gene expression of diverse cells in complex tissues. However, the development of computational methods that can use the unique properties of spatial transcriptome data to unveil cell identities remains a challenge. Here we introduce SPICEMIX, an interpretable method based on probabilistic, latent variable modeling for joint analysis of spatial information and gene expression from spatial transcriptome data. Both simulation and real data evaluations demonstrate that SPICEMIX markedly improves on the inference of cell types and their spatial patterns compared with existing approaches. By applying to spatial transcriptome data of brain regions in human and mouse acquired by seqFISH+, STARmap and Visium, we show that SPICEMIX can enhance the inference of complex cell identities, reveal interpretable spatial metagenes and uncover different…"
  },
@@ -9409,6 +9799,7 @@ const DATA = [
   "abs": "Computational deconvolution with single-cell RNA sequencing data as reference is pivotal to interpreting spatial transcriptomics data, but the current methods are limited to cell-type resolution. Here we present Redeconve, an algorithm to deconvolute spatial transcriptomics data at single-cell resolution, enabling interpretation of spatial transcriptomics data with thousands of nuanced cell states. We benchmark Redeconve with the state-of-the-art algorithms on diverse spatial transcriptomics platforms and datasets and demonstrate the superiority of Redeconve in terms of accuracy, resolution, robustness, and speed. Application to a human pancreatic cancer dataset reveals cancer-clone-specific T cell infiltration, and application to lymph node samples identifies differential cytotoxic T cells between IgA+ and IgG+ spots, providing novel insights into tumor immunology and the regulatory mec…",
   "added": "2026-11-06",
   "new": true,
+  "dir": "细胞组成解析",
   "extra": [],
   "fig": "figs/s41467-023-43600-9.jpg"
  },
@@ -9431,6 +9822,7 @@ const DATA = [
   "abs": "Harmonizing cell types across the single-cell community and assembling them into a common framework is central to building a standardized Human Cell Atlas. Here, we present CellHint, a predictive clustering tree-based tool to resolve cell-type differences in annotation resolution and technical biases across datasets. CellHint accurately quantifies cell-cell transcriptomic similarities and places cell types into a relationship graph that hierarchically defines shared and unique cell subtypes. Application to multiple immune datasets recapitulates expert-curated annotations. CellHint also reveals underexplored relationships between healthy and diseased lung cell states in eight diseases. Furthermore, we present a workflow for fast cross-dataset integration guided by harmonized cell types and cell hierarchy, which uncovers underappreciated cell types in adult human hippocampus. Finally, we a…",
   "added": "2026-11-06",
   "new": true,
+  "dir": "微环境与通讯",
   "extra": []
  },
  {
@@ -9452,6 +9844,7 @@ const DATA = [
   "abs": "Genome instability and aberrant alterations of transcriptional programs both play important roles in cancer. Single-cell RNA sequencing (scRNA-seq) has the potential to investigate both genetic and nongenetic sources of tumor heterogeneity in a single assay. Here we present a computational method, Numbat, that integrates haplotype information obtained from population-based phasing with allele and expression signals to enhance detection of copy number variations from scRNA-seq. Numbat exploits the evolutionary relationships between subclones to iteratively infer single-cell copy number profiles and tumor clonal phylogeny. Analysis of 22 tumor samples, including multiple myeloma, gastric, breast and thyroid cancers, shows that Numbat can reconstruct the tumor copy number profile and precisely identify malignant cells in the tumor microenvironment. We identify genetic subpopulations with tr…",
   "added": "2026-11-06",
   "new": true,
+  "dir": "微环境与通讯",
   "extra": [],
   "fig": "figs/s41587-022-01468-y.jpg"
  },
@@ -9475,6 +9868,7 @@ const DATA = [
   "id": 191,
   "platform": "Python",
   "model": "VGAE + DAE",
+  "dir": "表征学习与空间域",
   "extra": [],
   "fig": "figs/gkac901.jpg"
  },
@@ -9495,6 +9889,7 @@ const DATA = [
   "note": "工具名未在标题中体现；面向多重成像数据；在线首发 2022-10",
   "added": "2026-11-06",
   "name": "TissueSchematics",
+  "dir": "表征学习与空间域",
   "extra": [],
   "abs": "Multiplexed imaging and spatial transcriptomics enable highly resolved spatial characterization of cellular phenotypes, but still largely depend on laborious manual annotation to understand higher-order patterns of tissue organization. As a result, higher-order patterns of tissue organization are poorly understood and not systematically connected to disease pathology or clinical outcomes. To address this gap, we developed an approach called UTAG to identify and quantify microanatomical tissue structures in multiplexed images without human intervention. Our method combines information on cellular phenotypes with the physical proximity of cells to accurately identify organ-specific microanatomical domains in healthy and diseased tissue. We apply our method to various types of images across healthy and disease states to show that it can consistently detect higher-level architectures in huma…"
  },
@@ -9516,6 +9911,7 @@ const DATA = [
   "added": "2026-11-06",
   "new": true,
   "id": 204,
+  "dir": "表征学习与空间域",
   "extra": [],
   "fig": "figs/s41587-022-01517-6.jpg",
   "abs": "Spatial transcriptomics reveals the spatial context of gene expression, but current methods are limited to assaying polyadenylated (A-tailed) RNA transcripts. Here we demonstrate that enzymatic in situ polyadenylation of RNA enables detection of the full spectrum of RNAs, expanding the scope of sequencing-based spatial transcriptomics to the total transcriptome. We demonstrate that our spatial total RNA-sequencing (STRS) approach captures coding RNAs, noncoding RNAs and viral RNAs. We apply STRS to study skeletal muscle regeneration and viral-induced myocarditis. Our analyses reveal the spatial patterns of noncoding RNA expression with near-cellular resolution, identify spatially defined expression of noncoding transcripts in skeletal muscle regeneration and highlight host transcriptional responses associated with local viral RNA abundance. STRS requires adding only one step to the widel…"
@@ -9540,6 +9936,7 @@ const DATA = [
   "id": 182,
   "platform": "Python & GUI",
   "model": "adapting neural network segmentation",
+  "dir": "预处理与质控",
   "extra": [],
   "fig": "figs/s41592-022-01663-4.jpg",
   "abs": "Pretrained neural network models for biological segmentation can provide good out-of-the-box results for many image types. However, such models do not allow users to adapt the segmentation style to their specific needs and can perform suboptimally for test images that are very different from the training images. Here we introduce Cellpose 2.0, a new package that includes an ensemble of diverse pretrained models as well as a human-in-the-loop pipeline for rapid prototyping of new custom models. We show that models pretrained on the Cellpose dataset can be fine-tuned with only 500-1,000 user-annotated regions of interest (ROI) to perform nearly as well as models trained on entire datasets with up to 200,000 ROI. A human-in-the-loop approach further reduced the required user annotation to 100-200 ROI, while maintaining high-quality segmentations. We provide software tools such as an annotat…"
@@ -9565,6 +9962,7 @@ const DATA = [
   "extra": [
    "微环境创新"
   ],
+  "dir": "微环境与通讯",
   "starter": true,
   "fig": "figs/s41467-022-34867-5.jpg",
   "abs": "The rapidly developing spatial omics generated datasets with diverse scales and modalities. However, most existing methods focus on modeling dynamics of single cells while ignore microenvironments (MEs). Here we present SOTIP (Spatial Omics mulTIPle-task analysis), a versatile method incorporating MEs and their interrelationships into a unified graph. Based on this graph, spatial heterogeneity quantification, spatial domain identification, differential microenvironment analysis, and other downstream tasks can be performed. We validate each module's accuracy, robustness, scalability and interpretability on various spatial omics datasets. In two independent mouse cerebral cortex spatial transcriptomics datasets, we reveal a gradient spatial heterogeneity pattern strongly correlated with the cortical depth. In human triple-negative breast cancer spatial proteomics datasets, we identify mole…"
@@ -9586,6 +9984,7 @@ const DATA = [
   "note": "在线首发 2022-10",
   "added": "2026-11-06",
   "name": "STELLAR",
+  "dir": "细胞组成解析",
   "extra": [],
   "abs": "Accurate cell-type annotation from spatially resolved single cells is crucial to understand functional spatial biology that is the basis of tissue organization. However, current computational methods for annotating spatially resolved single-cell data are typically based on techniques established for dissociated single-cell technologies and thus do not take spatial organization into account. Here we present STELLAR, a geometric deep learning method for cell-type discovery and identification in spatially resolved single-cell datasets. STELLAR automatically assigns cells to cell types present in the annotated reference dataset and discovers novel cell types and cell states. STELLAR transfers annotations across different dissection regions, different tissues and different donors, and learns cell representations that capture higher-order tissue structures. We successfully applied STELLAR to C…"
  },
@@ -9607,6 +10006,7 @@ const DATA = [
   "added": "2026-11-06",
   "new": true,
   "id": 184,
+  "dir": "表征学习与空间域",
   "extra": [],
   "abs": "RNA labeling in situ has enormous potential to visualize transcripts and quantify their levels in single cells, but it remains challenging to produce high levels of signal while also enabling multiplexed detection of multiple RNA species simultaneously. Here, we describe clampFISH 2.0, a method that uses an inverted padlock design to efficiently detect many RNA species and exponentially amplify their signals at once, while also reducing the time and cost compared with the prior clampFISH method. We leverage the increased throughput afforded by multiplexed signal amplification and sequential detection to detect 10 different RNA species in more than 1 million cells. We also show that clampFISH 2.0 works in tissue sections. We expect that the advantages offered by clampFISH 2.0 will enable many applications in spatial transcriptomics."
  },
@@ -9628,6 +10028,7 @@ const DATA = [
   "added": "2026-11-06",
   "new": true,
   "id": 183,
+  "dir": "表征学习与空间域",
   "extra": [],
   "fig": "figs/s41592-022-01604-1.jpg",
   "abs": "We present Light-Seq, an approach for multiplexed spatial indexing of intact biological samples using light-directed DNA barcoding in fixed cells and tissues followed by ex situ sequencing. Light-Seq combines spatially targeted, rapid photocrosslinking of DNA barcodes onto complementary DNAs in situ with a one-step DNA stitching reaction to create pooled, spatially indexed sequencing libraries. This light-directed barcoding enables in situ selection of multiple cell populations in intact fixed tissue samples for full-transcriptome sequencing based on location, morphology or protein stains, without cellular dissociation. Applying Light-Seq to mouse retinal sections, we recovered thousands of differentially enriched transcripts from three cellular layers and discovered biomarkers for a very rare neuronal subtype, dopaminergic amacrine cells, from only four to eight individual cells per sec…"
@@ -9649,6 +10050,7 @@ const DATA = [
   "note": "在线首发 2022-05",
   "added": "2026-11-06",
   "name": "DIALOGUE",
+  "dir": "微环境与通讯",
   "extra": [],
   "abs": "Deciphering the functional interactions of cells in tissues remains a major challenge. Here we describe DIALOGUE, a method to systematically uncover multicellular programs (MCPs)-combinations of coordinated cellular programs in different cell types that form higher-order functional units at the tissue level-from either spatial data or single-cell data obtained without spatial information. Tested on spatial datasets from the mouse hypothalamus, cerebellum, visual cortex and neocortex, DIALOGUE identified MCPs associated with animal behavior and recovered spatial properties when tested on unseen data while outperforming other methods and metrics. In spatial data from human lung cancer, DIALOGUE identified MCPs marking immune activation and tissue remodeling. Applied to single-cell RNA sequencing data across individuals or regions, DIALOGUE uncovered MCPs marking Alzheimer's disease, ulcera…"
  },
@@ -9672,6 +10074,7 @@ const DATA = [
   "id": 163,
   "platform": "Python",
   "model": "Transformer",
+  "dir": "表征学习与空间域",
   "extra": []
  },
  {
@@ -9691,6 +10094,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-06",
   "name": "C-SIDE",
+  "dir": "空间差异与轨迹",
   "extra": [],
   "abs": "A central problem in spatial transcriptomics is detecting differentially expressed (DE) genes within cell types across tissue context. Challenges to learning DE include changing cell type composition across space and measurement pixels detecting transcripts from multiple cell types. Here, we introduce a statistical method, cell type-specific inference of differential expression (C-SIDE), that identifies cell type-specific DE in spatial transcriptomics, accounting for localization of other cell types. We model gene expression as an additive mixture across cell types of log-linear cell type-specific expression functions. C-SIDE's framework applies to many contexts: DE due to pathology, anatomical regions, cell-to-cell interactions and cellular microenvironment. Furthermore, C-SIDE enables statistical inference across multiple/replicates. Simulations and validation experiments on Slide-seq,…"
  },
@@ -9711,6 +10115,7 @@ const DATA = [
   "note": "在线首发 2022-05",
   "added": "2026-11-06",
   "name": "CARD",
+  "dir": "细胞组成解析",
   "extra": [],
   "abs": "Many spatially resolved transcriptomic technologies do not have single-cell resolution but measure the average gene expression for each spot from a mixture of cells of potentially heterogeneous cell types. Here, we introduce a deconvolution method, conditional autoregressive-based deconvolution (CARD), that combines cell-type-specific expression information from single-cell RNA sequencing (scRNA-seq) with correlation in cell-type composition across tissue locations. Modeling spatial correlation allows us to borrow the cell-type composition information across locations, improving accuracy of deconvolution even with a mismatched scRNA-seq reference. CARD can also impute cell-type compositions and gene expression levels at unmeasured tissue locations to enable the construction of a refined spatial tissue map with a resolution arbitrarily higher than that measured in the original study and c…"
  },
@@ -9731,6 +10136,7 @@ const DATA = [
   "note": "在线首发 2022-04",
   "added": "2026-11-06",
   "name": "DestVI",
+  "dir": "细胞组成解析",
   "extra": [],
   "abs": "Most spatial transcriptomics technologies are limited by their resolution, with spot sizes larger than that of a single cell. Although joint analysis with single-cell RNA sequencing can alleviate this problem, current methods are limited to assessing discrete cell types, revealing the proportion of cell types inside each spot. To identify continuous variation of the transcriptome within cells of the same type, we developed Deconvolution of Spatial Transcriptomics profiles using Variational Inference (DestVI). Using simulations, we demonstrate that DestVI outperforms existing methods for estimating gene expression for every cell type inside every spot. Applied to a study of infected lymph nodes and of a mouse tumor model, DestVI provides high-resolution, accurate spatial characterization of the cellular organization of these tissues and identifies cell-type-specific changes in gene expres…"
  },
@@ -9751,6 +10157,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-06",
   "name": "Sprod",
+  "dir": "细胞组成解析",
   "extra": [],
   "abs": "Spatially resolved transcriptomics (SRT) provide gene expression close to, or even superior to, single-cell resolution while retaining the physical locations of sequencing and often also providing matched pathology images. However, SRT expression data suffer from high noise levels, due to the shallow coverage in each sequencing unit and the extra experimental steps required to preserve the locations of sequencing. Fortunately, such noise can be removed by leveraging information from the physical locations of sequencing, and the tissue organization reflected in corresponding pathology images. In this work, we developed Sprod, based on latent graph learning of matched location and imaging data, to impute accurate SRT gene expression. We validated Sprod comprehensively and demonstrated its advantages over previous methods for removing drop-outs in single-cell RNA-sequencing data. We showed …"
  },
@@ -9761,7 +10168,7 @@ const DATA = [
   "tool": "MUSE",
   "first": "Feng Bao",
   "corr": "Qionghai Dai; Steven J Altschuler; Lani F Wu",
-  "cat": "空间多组学整合",
+  "cat": "垂直整合",
   "subcat": "形态-表达多模态整合",
   "innov": "多模态结构化嵌入（变分自编码器融合）联合建模空间转录组与形态学图像，实现形态与转录状态的联合分析。",
   "sig": "较早把形态学正式纳入空间建模，用于组织区域与细胞状态研究。",
@@ -9771,8 +10178,8 @@ const DATA = [
   "note": "在线首发 2022-03",
   "added": "2026-11-06",
   "name": "MUSE",
+  "dir": "多组学整合",
   "extra": [
-   "多组学",
    "多组学·垂直整合"
   ],
   "abs": "Spatial transcriptomics enables the simultaneous measurement of morphological features and transcriptional profiles of the same cells or regions in tissues. Here we present multi-modal structured embedding (MUSE), an approach to characterize cells and tissue regions by integrating morphological and spatially resolved transcriptional data. We demonstrate that MUSE can discover tissue subpopulations missed by either modality as well as compensate for modality-specific noise. We apply MUSE to diverse datasets containing spatial transcriptomics (seqFISH+, STARmap or Visium) and imaging (hematoxylin and eosin or fluorescence microscopy) modalities. MUSE identified biologically meaningful tissue subpopulations and stereotyped spatial patterning in healthy brain cortex and intestinal tissues. In diseased tissues, MUSE revealed gene biomarkers for proximity to tumor region and heterogeneity of a…"
@@ -9794,6 +10201,7 @@ const DATA = [
   "note": "在线首发 2022-03",
   "added": "2026-11-06",
   "name": "CellTrek",
+  "dir": "切片整合与三维",
   "extra": [],
   "abs": "Single-cell RNA sequencing methods can profile the transcriptomes of single cells but cannot preserve spatial information. Conversely, spatial transcriptomics assays can profile spatial regions in tissue sections, but do not have single-cell resolution. Here, we developed a computational method called CellTrek that combines these two datasets to achieve single-cell spatial mapping through coembedding and metric learning approaches. We benchmarked CellTrek using simulation and in situ hybridization datasets, which demonstrated its accuracy and robustness. We then applied CellTrek to existing mouse brain and kidney datasets and showed that CellTrek can detect topological patterns of different cell types and cell states. We performed single-cell RNA sequencing and spatial transcriptomics experiments on two ductal carcinoma in situ tissues and applied CellTrek to identify tumor subclones tha…"
  },
@@ -9815,6 +10223,7 @@ const DATA = [
   "added": "2026-11-06",
   "new": true,
   "id": 165,
+  "dir": "综述",
   "extra": [],
   "fig": "figs/bbac245.jpg"
  },
@@ -9838,6 +10247,7 @@ const DATA = [
   "id": 164,
   "platform": "R",
   "model": "Machine learning",
+  "dir": "数据资源与实验设计",
   "extra": []
  },
  {
@@ -9857,6 +10267,7 @@ const DATA = [
   "note": "面向多重蛋白成像，方法可迁移到空间组学其他模态",
   "added": "2026-11-06",
   "name": "CELESTA",
+  "dir": "细胞组成解析",
   "extra": [],
   "abs": "Advances in multiplexed in situ imaging are revealing important insights in spatial biology. However, cell type identification remains a major challenge in imaging analysis, with most existing methods involving substantial manual assessment and subjective decisions for thousands of cells. We developed an unsupervised machine learning algorithm, CELESTA, which identifies the cell type of each cell, individually, using the cell's marker expression profile and, when needed, its spatial information. We demonstrate the performance of CELESTA on multiplexed immunofluorescence images of colorectal cancer and head and neck squamous cell carcinoma (HNSCC). Using the cell types identified by CELESTA, we identify tissue architecture associated with lymph node metastasis in HNSCC, and validate our findings in an independent cohort. By coupling our spatial analysis with single-cell RNA-sequencing dat…"
  },
@@ -9877,6 +10288,7 @@ const DATA = [
   "note": "在线首发 2022-05",
   "added": "2026-11-06",
   "name": "16 方法整合基准",
+  "dir": "预处理与质控",
   "extra": [],
   "abs": "Spatial transcriptomics approaches have substantially advanced our capacity to detect the spatial distribution of RNA transcripts in tissues, yet it remains challenging to characterize whole-transcriptome-level data for single cells in space. Addressing this need, researchers have developed integration methods to combine spatial transcriptomic data with single-cell RNA-seq data to predict the spatial distribution of undetected transcripts and/or perform cell type deconvolution of spots in histological sections. However, to date, no independent studies have comparatively analyzed these integration methods to benchmark their performance. Here we present benchmarking of 16 integration methods using 45 paired datasets (comprising both spatial transcriptomics and scRNA-seq data) and 32 simulated datasets. We found that Tangram, gimVI, and SpaGE outperformed other integration methods for predi…"
  },
@@ -9900,6 +10312,7 @@ const DATA = [
   "id": 192,
   "platform": "R",
   "model": "EM",
+  "dir": "表征学习与空间域",
   "extra": [],
   "fig": "figs/gkac219.jpg"
  },
@@ -9923,6 +10336,7 @@ const DATA = [
   "id": 166,
   "platform": "R",
   "model": "Statistics(pattern and spatial neighborhood)",
+  "dir": "预处理与质控",
   "extra": [],
   "fig": "figs/bbac116.jpg"
  },
@@ -9943,6 +10357,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-06",
   "name": "PASTE",
+  "dir": "切片整合与三维",
   "extra": [],
   "abs": "Spatial transcriptomics (ST) measures mRNA expression across thousands of spots from a tissue slice while recording the two-dimensional (2D) coordinates of each spot. We introduce probabilistic alignment of ST experiments (PASTE), a method to align and integrate ST data from multiple adjacent tissue slices. PASTE computes pairwise alignments of slices using an optimal transport formulation that models both transcriptional similarity and physical distances between spots. PASTE further combines pairwise alignments to construct a stacked 3D alignment of a tissue. Alternatively, PASTE can integrate multiple ST slices into a single consensus slice. We show that PASTE accurately aligns spots across adjacent slices in both simulated and real ST data, demonstrating the advantages of using both transcriptional similarity and spatial information. We further show that the PASTE integrated slice imp…"
  },
@@ -9963,6 +10378,7 @@ const DATA = [
   "note": "在线首发 2022-01",
   "added": "2026-11-06",
   "name": "cell2location",
+  "dir": "细胞组成解析",
   "extra": [],
   "starter": true,
   "abs": "Spatial transcriptomic technologies promise to resolve cellular wiring diagrams of tissues in health and disease, but comprehensive mapping of cell types in situ remains a challenge. Here we present сell2location, a Bayesian model that can resolve fine-grained cell types in spatial transcriptomic data and create comprehensive cellular maps of diverse tissues. Cell2location accounts for technical sources of variation and borrows statistical strength across locations, thereby enabling the integration of single-cell and spatial transcriptomics with higher sensitivity and resolution than existing tools. We assessed cell2location in three different tissues and show improved mapping of fine-grained cell types. In the mouse brain, we discovered fine regional astrocyte subtypes across the thalamus and hypothalamus. In the human lymph node, we spatially mapped a rare pre-germinal center B cell po…"
@@ -9984,6 +10400,7 @@ const DATA = [
   "note": "工具名未在标题中体现；在线首发 2021-11",
   "added": "2026-11-06",
   "name": "ST 超分辨",
+  "dir": "细胞组成解析",
   "extra": [],
   "abs": "Current methods for spatial transcriptomics are limited by low spatial resolution. Here we introduce a method that integrates spatial gene expression data with histological image data from the same tissue section to infer higher-resolution expression maps. Using a deep generative model, our method characterizes the transcriptome of micrometer-scale anatomical features and can predict spatial gene expression from histology images alone."
  },
@@ -10004,6 +10421,7 @@ const DATA = [
   "note": "在线首发 2021-02",
   "added": "2026-11-06",
   "name": "RCTD",
+  "dir": "细胞组成解析",
   "extra": [],
   "starter": true,
   "abs": "A limitation of spatial transcriptomics technologies is that individual measurements may contain contributions from multiple cells, hindering the discovery of cell-type-specific spatial patterns of localization and expression. Here, we develop robust cell type decomposition (RCTD), a computational method that leverages cell type profiles learned from single-cell RNA-seq to decompose cell type mixtures while correcting for differences across sequencing technologies. We demonstrate the ability of RCTD to detect mixtures and identify cell types on simulated datasets. Furthermore, RCTD accurately reproduces known cell type and subtype localization patterns in Slide-seq and Visium datasets of the mouse brain. Finally, we show how RCTD's recovery of cell type localization enables the discovery of genes within a cell type whose expression depends on spatial environment. Spatial mapping of cell …"
@@ -10027,6 +10445,7 @@ const DATA = [
   "added": "2026-11-06",
   "new": true,
   "extra": [],
+  "dir": "综述",
   "fig": "figs/s42003-022-03175-5.jpg",
   "abs": "The rapid development of spatial transcriptomics (ST) techniques has allowed the measurement of transcriptional levels across many genes together with the spatial positions of cells. This has led to an explosion of interest in computational methods and techniques for harnessing both spatial and transcriptional information in analysis of ST datasets. The wide diversity of approaches in aim, methodology and technology for ST provides great challenges in dissecting cellular functions in spatial contexts. Here, we synthesize and review the key problems in analysis of ST data and methods that are currently applied, while also expanding on open questions and areas of future development."
  },
@@ -10047,6 +10466,7 @@ const DATA = [
   "note": "在线首发 2021-10",
   "added": "2026-11-06",
   "name": "Baysor",
+  "dir": "预处理与质控",
   "extra": [],
   "abs": "Single-molecule spatial transcriptomics protocols based on in situ sequencing or multiplexed RNA fluorescent hybridization can reveal detailed tissue organization. However, distinguishing the boundaries of individual cells in such data is challenging and can hamper downstream analysis. Current methods generally approximate cells positions using nuclei stains. We describe a segmentation method, Baysor, that optimizes two-dimensional (2D) or three-dimensional (3D) cell boundaries considering joint likelihood of transcriptional composition and cell morphology. While Baysor can take into account segmentation based on co-stains, it can also perform segmentation based on the detected transcripts alone. To evaluate performance, we extend multiplexed error-robust fluorescence in situ hybridization (MERFISH) to incorporate immunostaining of cell boundaries. Using this and other benchmarks, we sho…"
  },
@@ -10068,6 +10488,7 @@ const DATA = [
   "added": "2026-11-06",
   "new": true,
   "id": 194,
+  "dir": "表征学习与空间域",
   "extra": [],
   "abs": "Isotope tracing has helped to determine the metabolic activities of organs. Methods to probe metabolic heterogeneity within organs are less developed. We couple stable-isotope-labeled nutrient infusion to matrix-assisted laser desorption ionization imaging mass spectrometry (iso-imaging) to quantitate metabolic activity in mammalian tissues in a spatially resolved manner. In the kidney, we visualize gluconeogenic flux and glycolytic flux in the cortex and medulla, respectively. Tricarboxylic acid cycle substrate usage differs across kidney regions; glutamine and citrate are used preferentially in the cortex and fatty acids are used in the medulla. In the brain, we observe spatial gradations in carbon inputs to the tricarboxylic acid cycle and glutamate under a ketogenic diet. In a carbohydrate-rich diet, glucose predominates throughout but in a ketogenic diet, 3-hydroxybutyrate contribut…"
  },
@@ -10091,6 +10512,7 @@ const DATA = [
   "id": 180,
   "platform": "Python",
   "model": "Contrastive learning scheme and deep Siamese convolutional neural network architecture",
+  "dir": "表征学习与空间域",
   "extra": []
  },
  {
@@ -10113,6 +10535,7 @@ const DATA = [
   "id": 178,
   "platform": "R",
   "model": "spatially aware manner",
+  "dir": "数据资源与实验设计",
   "extra": [],
   "fig": "figs/btac368.jpg"
  },
@@ -10133,6 +10556,7 @@ const DATA = [
   "note": "在线首发 2022-01",
   "added": "2026-11-06",
   "name": "MEFISTO",
+  "dir": "表征学习与空间域",
   "extra": [],
   "fig": "figs/s41592-021-01343-9.jpg",
   "abs": "Factor analysis is a widely used method for dimensionality reduction in genome biology, with applications from personalized health to single-cell biology. Existing factor analysis models assume independence of the observed samples, an assumption that fails in spatio-temporal profiling studies. Here we present MEFISTO, a flexible and versatile toolbox for modeling high-dimensional data when spatial or temporal dependencies between the samples are known. MEFISTO maintains the established benefits of factor analysis for multimodal data, but enables the performance of spatio-temporally informed dimensionality reduction, interpolation, and separation of smooth from non-smooth patterns of variation. Moreover, MEFISTO can integrate multiple related datasets by simultaneously identifying and aligning the underlying patterns of variation in a data-driven manner. To illustrate MEFISTO, we apply th…"
@@ -10154,6 +10578,7 @@ const DATA = [
   "note": "在线首发 2022-01",
   "added": "2026-11-06",
   "name": "Squidpy",
+  "dir": "数据资源与实验设计",
   "extra": [],
   "starter": true,
   "fig": "figs/s41592-021-01358-2.jpg",
@@ -10177,6 +10602,7 @@ const DATA = [
   "note": "",
   "added": "2026-12-12",
   "new": true,
+  "dir": "综述",
   "extra": []
  },
  {
@@ -10197,6 +10623,7 @@ const DATA = [
   "note": "",
   "added": "2026-12-12",
   "new": true,
+  "dir": "综述",
   "extra": []
  },
  {
@@ -10217,6 +10644,7 @@ const DATA = [
   "note": "",
   "added": "2026-12-12",
   "new": true,
+  "dir": "综述",
   "extra": []
  },
  {
@@ -10237,6 +10665,7 @@ const DATA = [
   "note": "",
   "added": "2026-12-12",
   "new": true,
+  "dir": "综述",
   "extra": [],
   "abs": "Deciphering the functional interactions of cells in tissues remains a major challenge. Here we describe DIALOGUE, a method to systematically uncover multicellular programs (MCPs)-combinations of coordinated cellular programs in different cell types that form higher-order functional units at the tissue level-from either spatial data or single-cell data obtained without spatial information. Tested on spatial datasets from the mouse hypothalamus, cerebellum, visual cortex and neocortex, DIALOGUE identified MCPs associated with animal behavior and recovered spatial properties when tested on unseen data while outperforming other methods and metrics. In spatial data from human lung cancer, DIALOGUE identified MCPs marking immune activation and tissue remodeling. Applied to single-cell RNA sequencing data across individuals or regions, DIALOGUE uncovered MCPs marking Alzheimer's disease, ulcera…"
  },
@@ -10258,6 +10687,7 @@ const DATA = [
   "note": "",
   "added": "2026-12-12",
   "new": true,
+  "dir": "综述",
   "extra": []
  },
  {
@@ -10278,6 +10708,7 @@ const DATA = [
   "note": "",
   "added": "2026-12-12",
   "new": true,
+  "dir": "综述",
   "extra": []
  },
  {
@@ -10298,6 +10729,7 @@ const DATA = [
   "note": "",
   "added": "2026-12-12",
   "new": true,
+  "dir": "综述",
   "extra": []
  },
  {
@@ -10318,6 +10750,7 @@ const DATA = [
   "note": "",
   "added": "2026-12-12",
   "new": true,
+  "dir": "综述",
   "extra": [],
   "abs": "Spatial transcriptomic technologies promise to resolve cellular wiring diagrams of tissues in health and disease, but comprehensive mapping of cell types in situ remains a challenge. Here we present сell2location, a Bayesian model that can resolve fine-grained cell types in spatial transcriptomic data and create comprehensive cellular maps of diverse tissues. Cell2location accounts for technical sources of variation and borrows statistical strength across locations, thereby enabling the integration of single-cell and spatial transcriptomics with higher sensitivity and resolution than existing tools. We assessed cell2location in three different tissues and show improved mapping of fine-grained cell types. In the mouse brain, we discovered fine regional astrocyte subtypes across the thalamus and hypothalamus. In the human lymph node, we spatially mapped a rare pre-germinal center B cell po…"
  },
@@ -10339,6 +10772,7 @@ const DATA = [
   "note": "",
   "added": "2026-12-12",
   "new": true,
+  "dir": "综述",
   "extra": []
  },
  {
@@ -10361,6 +10795,7 @@ const DATA = [
   "id": 179,
   "platform": "Python",
   "model": "Statistics(joint probabilistic likelihood function)",
+  "dir": "表征学习与空间域",
   "extra": [],
   "fig": "figs/btab704.jpg"
  },
@@ -10384,6 +10819,7 @@ const DATA = [
   "id": 167,
   "platform": "R",
   "model": "Statistics(empirical Bayes)",
+  "dir": "表征学习与空间域",
   "extra": []
  },
  {
@@ -10403,6 +10839,7 @@ const DATA = [
   "note": "在线首发 2021-10",
   "added": "2026-11-06",
   "name": "SpaGCN",
+  "dir": "空间差异与轨迹",
   "extra": [],
   "starter": true,
   "abs": "Recent advances in spatially resolved transcriptomics (SRT) technologies have enabled comprehensive characterization of gene expression patterns in the context of tissue microenvironment. To elucidate spatial gene expression variation, we present SpaGCN, a graph convolutional network approach that integrates gene expression, spatial location and histology in SRT data analysis. Through graph convolution, SpaGCN aggregates gene expression of each spot from its neighboring spots, which enables the identification of spatial domains with coherent expression and histology. The subsequent domain guided differential expression (DE) analysis then detects genes with enriched expression patterns in the identified domains. Analyzing seven SRT datasets using SpaGCN, we show it can detect genes with much more enriched spatial expression patterns than competing methods. Furthermore, genes detected by S…"
@@ -10424,6 +10861,7 @@ const DATA = [
   "note": "在线首发 2021-10",
   "added": "2026-11-06",
   "name": "Tangram",
+  "dir": "切片整合与三维",
   "extra": [],
   "starter": true,
   "fig": "figs/s41592-021-01264-7.jpg",
@@ -10446,6 +10884,7 @@ const DATA = [
   "note": "在线首发 2021-06",
   "added": "2026-11-06",
   "name": "BayesSpace",
+  "dir": "表征学习与空间域",
   "extra": [],
   "starter": true,
   "abs": "Recent spatial gene expression technologies enable comprehensive measurement of transcriptomic profiles while retaining spatial context. However, existing analysis methods do not address the limited resolution of the technology or use the spatial information efficiently. Here, we introduce BayesSpace, a fully Bayesian statistical method that uses the information from spatial neighborhoods for resolution enhancement of spatial transcriptomic data and for clustering analysis. We benchmark BayesSpace against current methods for spatial and non-spatial clustering and show that it improves identification of distinct intra-tissue transcriptional profiles from samples of the brain, melanoma, invasive ductal carcinoma and ovarian adenocarcinoma. Using immunohistochemistry and an in silico dataset constructed from scRNA-seq data, we show that BayesSpace resolves tissue structure that is not detec…"
@@ -10470,6 +10909,7 @@ const DATA = [
   "id": 195,
   "platform": "Python & MATLAB",
   "model": "statistical model",
+  "dir": "表征学习与空间域",
   "extra": [],
   "abs": "Spatial metabolomics can reveal intercellular heterogeneity and tissue organization. Here we report on the spatial single nuclear metabolomics (SEAM) method, a flexible platform combining high-spatial-resolution imaging mass spectrometry and a set of computational algorithms that can display multiscale and multicolor tissue tomography together with identification and clustering of single nuclei by their in situ metabolic fingerprints. We first applied SEAM to a range of wild-type mouse tissues, then delineated a consistent pattern of metabolic zonation in mouse liver. We further studied the spatial metabolic profile in the human fibrotic liver. We discovered subpopulations of hepatocytes with special metabolic features associated with their proximity to the fibrotic niche, and validated this finding by spatial transcriptomics with Geo-seq. These demonstrations highlighted SEAM's ability …"
  },
@@ -10491,6 +10931,7 @@ const DATA = [
   "note": "",
   "added": "2026-11-06",
   "new": true,
+  "dir": "细胞组成解析",
   "extra": [],
   "fig": "figs/s42003-021-02739-1.jpg",
   "abs": "Bulk RNA sequencing provides the opportunity to understand biology at the whole transcriptome level without the prohibitive cost of single cell profiling. Advances in spatial transcriptomics enable to dissect tissue organization and function by genome-wide gene expressions. However, the readout of both technologies is the overall gene expression across potentially many cell types without directly providing the information of cell type constitution. Although several in-silico approaches have been proposed to deconvolute RNA-Seq data composed of multiple cell types, many suffer a deterioration of performance in complex tissues. Here we present AdRoit, an accurate and robust method to infer the cell composition from transcriptome data of mixed cell types. AdRoit uses gene expression profiles obtained from single cell RNA sequencing as a reference. It employs an adaptive learning approach to…"
@@ -10513,6 +10954,7 @@ const DATA = [
   "added": "2026-11-06",
   "new": true,
   "id": 205,
+  "dir": "切片整合与三维",
   "extra": [],
   "fig": "figs/s41587-021-01006-2.jpg",
   "abs": "Molecular profiling of single cells has advanced our knowledge of the molecular basis of development. However, current approaches mostly rely on dissociating cells from tissues, thereby losing the crucial spatial context of regulatory processes. Here, we apply an image-based single-cell transcriptomics method, sequential fluorescence in situ hybridization (seqFISH), to detect mRNAs for 387 target genes in tissue sections of mouse embryos at the 8-12 somite stage. By integrating spatial context and multiplexed transcriptional measurements with two single-cell transcriptome atlases, we characterize cell types across the embryo and demonstrate that spatially resolved expression of genes not profiled by seqFISH can be imputed. We use this high-resolution spatial map to characterize fundamental steps in the patterning of the midbrain-hindbrain boundary (MHB) and the developing gut tube. We un…"
@@ -10537,6 +10979,7 @@ const DATA = [
   "id": 181,
   "platform": "Python",
   "model": "Simulate diffusion of individual transcripts",
+  "dir": "数据资源与实验设计",
   "extra": [],
   "fig": "figs/btab164.jpg"
  },
@@ -10559,6 +11002,7 @@ const DATA = [
   "new": true,
   "id": 169,
   "platform": "C++.",
+  "dir": "空间差异与轨迹",
   "extra": []
  },
  {
@@ -10581,6 +11025,7 @@ const DATA = [
   "id": 168,
   "platform": "Python",
   "model": "GCN",
+  "dir": "细胞组成解析",
   "extra": []
  },
  {
@@ -10601,6 +11046,7 @@ const DATA = [
   "added": "2026-11-06",
   "new": true,
   "id": 206,
+  "dir": "表征学习与空间域",
   "extra": [],
   "abs": "Several techniques are currently being developed for spatially resolved omics profiling, but each new method requires the setup of specific detection strategies or specialized instrumentation. Here we describe an imaging-free framework to localize high-throughput readouts within a tissue by cutting the sample into thin strips in a way that allows subsequent image reconstruction. We implemented this framework to transform a low-input RNA sequencing protocol into an imaging-free spatial transcriptomics technique (called STRP-seq) and validated it by profiling the spatial transcriptome of the mouse brain. We applied the technique to the brain of the Australian bearded dragon, Pogona vitticeps. Our results reveal the molecular anatomy of the telencephalon of this lizard, providing evidence for a marked regionalization of the reptilian pallium and subpallium. We expect that STRP-seq can be us…"
  },
@@ -10624,6 +11070,7 @@ const DATA = [
   "id": 196,
   "platform": "GUI",
   "model": "deep learning",
+  "dir": "预处理与质控",
   "extra": [],
   "abs": "Many biological applications require the segmentation of cell bodies, membranes and nuclei from microscopy images. Deep learning has enabled great progress on this problem, but current methods are specialized for images that have large training datasets. Here we introduce a generalist, deep learning-based segmentation method called Cellpose, which can precisely segment cells from a wide range of image types and does not require model retraining or parameter adjustments. Cellpose was trained on a new dataset of highly varied images of cells, containing over 70,000 segmented objects. We also demonstrate a three-dimensional (3D) extension of Cellpose that reuses the two-dimensional (2D) model and does not require 3D-labeled data. To support community contributions to the training data, we developed software for manual labeling and for curation of the automated results. Periodically retraini…"
  },
@@ -10647,6 +11094,7 @@ const DATA = [
   "id": 190,
   "platform": "Python",
   "model": "PRECISE",
+  "dir": "预处理与质控",
   "extra": [],
   "fig": "figs/gkaa740.jpg"
  },
@@ -10668,6 +11116,7 @@ const DATA = [
   "note": "",
   "added": "2026-12-12",
   "new": true,
+  "dir": "综述",
   "extra": []
  },
  {
@@ -10688,6 +11137,7 @@ const DATA = [
   "note": "",
   "added": "2026-12-12",
   "new": true,
+  "dir": "综述",
   "extra": []
  },
  {
@@ -10708,6 +11158,7 @@ const DATA = [
   "note": "",
   "added": "2026-12-12",
   "new": true,
+  "dir": "综述",
   "extra": []
  },
  {
@@ -10728,6 +11179,7 @@ const DATA = [
   "note": "",
   "added": "2026-12-12",
   "new": true,
+  "dir": "综述",
   "extra": []
  },
  {
@@ -10748,6 +11200,7 @@ const DATA = [
   "note": "",
   "added": "2026-12-12",
   "new": true,
+  "dir": "综述",
   "extra": []
  },
  {
@@ -10768,6 +11221,7 @@ const DATA = [
   "note": "",
   "added": "2026-12-12",
   "new": true,
+  "dir": "综述",
   "extra": []
  },
  {
@@ -10788,6 +11242,7 @@ const DATA = [
   "note": "",
   "added": "2026-12-12",
   "new": true,
+  "dir": "综述",
   "extra": []
  },
  {
@@ -10808,6 +11263,7 @@ const DATA = [
   "note": "",
   "added": "2026-12-12",
   "new": true,
+  "dir": "综述",
   "extra": []
  }
 ];
